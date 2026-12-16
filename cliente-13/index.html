@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bar-bearia do Mario | Jardim Ingá</title>
+<meta name="description" content="Barbearia de bairro no Jardim Ingá. Nota 5.0 no Google, aberta de segunda a domingo, estacionamento grátis.">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@600;700&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--green:#123d2e;--green2:#0b2a1f;--mustard:#e9b730;--cream:#fbf3df;--ink:#141414;--red:#c4402f}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:'Work Sans',sans-serif;background:var(--cream);color:var(--ink)}
+img{max-width:100%}
+.ph,.ph-fill{vertical-align:-.12em}
+.top{background:var(--mustard);color:var(--green2);font-weight:800;text-align:center;padding:10px 12px;font-size:14px;letter-spacing:1px}
+.hero{background:var(--green);color:var(--cream);display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding:70px 6vw}
+.sign{border:6px solid var(--mustard);border-radius:22px;padding:34px;position:relative}
+.sign::before{content:"";position:absolute;inset:8px;border:2px dashed rgba(233,183,48,.5);border-radius:14px;pointer-events:none}
+.small{font-family:Caveat,cursive;font-size:30px;color:var(--mustard)}
+h1{font-family:'Bebas Neue';font-size:clamp(64px,10vw,130px);line-height:.85;letter-spacing:2px}
+h1 span{color:var(--mustard)}
+.hero p{font-size:18px;margin:18px 0 26px;max-width:480px;opacity:.92}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--mustard);color:var(--green2);font-weight:800;padding:16px 26px;border-radius:999px;text-decoration:none;border:none;font:inherit;font-weight:800;cursor:pointer;font-size:16px}
+.btn.alt{background:transparent;color:var(--cream);border:2px solid var(--cream)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.photo{border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:linear-gradient(150deg,var(--mustard),var(--red));transform:rotate(2deg);box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+/* status de agora */
+.now{max-width:960px;margin:-40px auto 0;position:relative;background:#fff;border-radius:20px;box-shadow:0 14px 34px rgba(0,0,0,.12);padding:26px 30px;display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:center}
+.dot{width:18px;height:18px;border-radius:50%;background:#2fb36b;box-shadow:0 0 0 6px rgba(47,179,107,.2);animation:pulse 1.6s infinite}
+.dot.off{background:var(--red);box-shadow:0 0 0 6px rgba(196,64,47,.2);animation:none}
+@keyframes pulse{50%{box-shadow:0 0 0 12px rgba(47,179,107,0)}}
+.now b{font-size:20px;display:block}
+.now small{color:#555}
+section{padding:80px 6vw}
+h2{font-family:'Bebas Neue';font-size:clamp(44px,6vw,72px);letter-spacing:1px;color:var(--green);text-align:center}
+.sub{text-align:center;font-family:Caveat;font-size:28px;color:var(--red);margin-bottom:36px}
+/* cardápio de bar */
+.menu{max-width:820px;margin:auto;background:var(--green2);color:var(--cream);border-radius:20px;padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:10px 40px}
+.item{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed rgba(251,243,223,.25);padding:12px 0}
+.item b{color:var(--mustard);white-space:nowrap}
+.item span small{display:block;opacity:.65;font-size:13px}
+.note{grid-column:1/-1;text-align:center;opacity:.6;font-size:13px;margin-top:10px}
+/* horários */
+.week{max-width:820px;margin:auto;display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.week div{background:#fff;border-radius:14px;padding:14px 6px;text-align:center;border:2px solid transparent}
+.week div.today{border-color:var(--mustard);background:#fff7dc}
+.week b{display:block;font-family:'Bebas Neue';font-size:24px;color:var(--green)}
+.week span{font-size:13px}
+.perks{max-width:960px;margin:40px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.perks div{background:var(--green);color:var(--cream);border-radius:18px;padding:24px}
+.perks i{font-size:30px;color:var(--mustard)}
+.perks b{display:block;font-size:18px;margin:8px 0 4px}
+/* pedido */
+form{max-width:560px;margin:auto;background:#fff;border-radius:22px;padding:32px;box-shadow:0 14px 34px rgba(0,0,0,.1)}
+label{display:block;font-weight:600;margin:14px 0 6px}
+input,select{width:100%;padding:14px;border-radius:12px;border:2px solid #ddd;font:inherit;background:var(--cream)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;font-weight:400}
+.chips input{display:none}
+.chips span{display:inline-block;padding:10px 14px;border-radius:999px;border:2px solid var(--green);cursor:pointer}
+.chips input:checked+span{background:var(--green);color:var(--cream)}
+form .btn{width:100%;justify-content:center;margin-top:22px}
+.float{position:fixed;right:18px;bottom:18px;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:32px;box-shadow:0 8px 20px rgba(0,0,0,.25);text-decoration:none;z-index:9}
+footer{background:var(--green2);color:var(--cream);text-align:center;padding:40px 20px;font-size:14px;line-height:1.7}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:50px 6vw 80px}.photo{max-width:420px;transform:none}.menu{grid-template-columns:1fr}.perks{grid-template-columns:1fr}.week{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:600px){
+.top{font-size:12px}
+.sign{padding:24px 18px;border-width:4px}
+h1{font-size:clamp(56px,17vw,80px)}
+.hero p{font-size:16px}
+.btn{width:100%;justify-content:center}
+.now{margin:-40px 4vw 0;grid-template-columns:auto 1fr;padding:20px}
+.now .btn{grid-column:1/-1}
+section{padding:56px 5vw}
+.menu{padding:22px 16px}
+.item{font-size:15px}
+form{padding:22px 16px}
+.week{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+<body>
+<div class="top"><i class="ph-fill ph-star"></i> 5.0 no Google com 149 avaliações · aberto até domingo</div>
+
+<header class="hero">
+  <div class="sign">
+    <div class="small">a barbearia do bairro</div>
+    <h1>Bar-bearia<br><span>do Mario</span></h1>
+    <p>Corte, barba, cabelo afro e sobrancelha no capricho. Chega sem pressa, estaciona de graça e sai na régua.</p>
+    <div class="btns"><a class="btn" href="#pedido"><i class="ph ph-calendar-check"></i> Marcar meu horário</a><a class="btn alt" href="#cardapio">Ver o cardápio</a></div>
+  </div>
+  <div class="photo">
+    <!-- TROCAR: foto real da barbearia do Mario -->
+    <img src="https://images.unsplash.com/photo-1634480257305-7f4ca3582e6a?auto=format&fit=crop&w=900&q=70" alt="Barbeiro fazendo corte" onerror="this.remove()">
+  </div>
+</header>
+
+<div class="now" id="now">
+  <div class="dot" id="dot"></div>
+  <div><b id="st">Aberto agora</b><small id="hr">Hoje das 9h às 19h</small></div>
+  <a class="btn" href="#pedido">Garantir vaga</a>
+</div>
+
+<section id="cardapio">
+  <h2>O cardápio da casa</h2>
+  <div class="sub">é bar-bearia, então tem cardápio</div>
+  <div class="menu">
+    <div class="item"><span>Corte social<small>tesoura e máquina</small></span><b>R$ 35</b></div>
+    <div class="item"><span>Degradê<small>do zero ao topo</small></span><b>R$ 40</b></div>
+    <div class="item"><span>Cabelo afro<small>corte, desenho e finalização</small></span><b>R$ 45</b></div>
+    <div class="item"><span>Barba<small>toalha quente e navalha</small></span><b>R$ 30</b></div>
+    <div class="item"><span>Corte + barba<small>o combo mais pedido</small></span><b>R$ 60</b></div>
+    <div class="item"><span>Sobrancelha<small>com ou sem coloração</small></span><b>R$ 15</b></div>
+    <div class="item"><span>Corte infantil<small>paciência inclusa</small></span><b>R$ 30</b></div>
+    <div class="item"><span>Pigmentação<small>barba ou cabelo</small></span><b>R$ 25</b></div>
+    <div class="note">valores de exemplo · o Mario define os preços reais</div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <h2>Quando tem barbeiro</h2>
+  <div class="sub">de segunda a domingo</div>
+  <div class="week" id="week"></div>
+  <div class="perks">
+    <div><i class="ph ph-car"></i><b>Estacionamento grátis</b>Garagem pra você não rodar o quarteirão.</div>
+    <div><i class="ph ph-baby"></i><b>Boa pra criança</b>Corte infantil sem choro (ou com pouco).</div>
+    <div><i class="ph ph-credit-card"></i><b>Cartão e aproximação</b>Débito, crédito e celular.</div>
+  </div>
+</section>
+
+<section id="pedido" style="background:#f1e6c8">
+  <h2>Faça seu pedido</h2>
+  <div class="sub">a mensagem vai pronta pro WhatsApp</div>
+  <form onsubmit="return zap(this)">
+    <label>Seu nome</label><input name="n" required placeholder="Ex.: Rafael">
+    <label>O que vai ser?</label>
+    <div class="chips" id="sv"></div>
+    <label>Que dia?</label>
+    <select name="d" id="dias"></select>
+    <label>Período</label>
+    <div class="chips">
+      <label><input type="radio" name="p" value="Manhã" checked><span>Manhã</span></label>
+      <label><input type="radio" name="p" value="Tarde"><span>Tarde</span></label>
+      <label><input type="radio" name="p" value="Noite"><span>Noite</span></label>
+    </div>
+    <button class="btn"><i class="ph ph-whatsapp-logo"></i> Mandar pelo WhatsApp</button>
+  </form>
+</section>
+
+<footer>Bar-bearia do Mario · R. Alexandre Bening, 382 · Jardim Ingá, São Paulo · (11) 98302-7061<br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash)</footer>
+<a class="float" href="https://wa.me/5511983027061?text=Ol%C3%A1%2C%20Mario!%20Vi%20o%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" aria-label="WhatsApp"><i class="ph-fill ph-whatsapp-logo"></i></a>
+<script>
+const H=[[9,14],[9,18],[9,19],[9,19],[9,20],[9,20],[8,19]];/* dom..sáb */
+const N=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+const d=new Date(),w=d.getDay(),h=d.getHours()+d.getMinutes()/60,[a,b]=H[w];
+const open=h>=a&&h<b;
+document.getElementById('st').textContent=open?'Aberto agora':'Fechado agora';
+document.getElementById('hr').textContent='Hoje ('+N[w]+') das '+a+'h às '+b+'h';
+if(!open)document.getElementById('dot').classList.add('off');
+document.getElementById('week').innerHTML=H.map((x,i)=>`<div class="${i==w?'today':''}"><b>${N[i]}</b><span>${x[0]}h às ${x[1]}h</span></div>`).join('');
+const S=['Corte social','Degradê','Cabelo afro','Barba','Corte + barba','Sobrancelha','Corte infantil','Pigmentação'];
+document.getElementById('sv').innerHTML=S.map((s,i)=>`<label><input type="checkbox" name="s" value="${s}" ${i==0?'checked':''}><span>${s}</span></label>`).join('');
+const sel=document.getElementById('dias');
+for(let i=0;i<7;i++){const x=new Date();x.setDate(x.getDate()+i);sel.innerHTML+=`<option>${i==0?'Hoje':i==1?'Amanhã':N[x.getDay()]+' '+x.getDate()+'/'+(x.getMonth()+1)}</option>`}
+function zap(f){const v=new FormData(f);const s=v.getAll('s').join(', ')||'Corte';
+const t=`Olá, Mario! Pedido pelo site:\nNome: ${v.get('n')}\nServiço: ${s}\nDia: ${v.get('d')}\nPeríodo: ${v.get('p')}`;
+window.open('https://wa.me/5511983027061?text='+encodeURIComponent(t),'_blank');return false}
+</script>
+</body>
+</html>

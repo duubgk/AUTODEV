@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barbearia Los Novais | Clube de assinatura · Jd Maria Duarte</title>
+<meta name="description" content="Barbearia por assinatura no Jardim Maria Duarte. Degradê, moicano, mullet e barba na toalha quente. Nota 5.0 no Google.">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--green:#0e2a20;--green2:#163a2d;--gold:#d4a84b;--gold2:#f1d48a;--paper:#f6f1e6;--ink:#151515}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:'DM Sans',sans-serif;background:var(--green);color:var(--paper)}
+img{max-width:100%}
+.ph,.ph-fill{vertical-align:-.12em}
+.hero{min-height:88vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:60px 6vw;background:radial-gradient(circle at 80% 20%,#1f5240 0,transparent 55%)}
+.crest{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--gold);color:var(--gold);padding:8px 16px;border-radius:999px;font-size:13px;letter-spacing:2px;margin-bottom:22px}
+h1{font-family:Oswald;font-size:clamp(54px,8vw,108px);line-height:.95;text-transform:uppercase}
+h1 em{color:var(--gold);font-style:normal}
+.hero p{font-size:19px;opacity:.85;max-width:500px;margin:22px 0 30px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:var(--green);padding:16px 28px;border-radius:10px;text-decoration:none;font-weight:700;border:none;font:inherit;font-weight:700;cursor:pointer;font-size:16px}
+.btn.ghost{background:transparent;color:var(--paper);border:1px solid #4d6f62}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+/* cartão de membro */
+.card{aspect-ratio:1.6;max-width:500px;width:100%;margin:auto;border-radius:22px;padding:28px;background:linear-gradient(135deg,#1b4535,#0a1f17 60%,#2a5a46);border:1px solid rgba(212,168,75,.5);box-shadow:0 30px 60px rgba(0,0,0,.45);display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;transform:rotate(-4deg)}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(241,212,138,.18) 50%,transparent 70%);animation:shine 4s infinite}
+@keyframes shine{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.card .t{display:flex;justify-content:space-between;font-family:Oswald;letter-spacing:2px;color:var(--gold2)}
+.card .chip{width:52px;height:40px;border-radius:8px;background:linear-gradient(135deg,var(--gold2),var(--gold))}
+.card .name{font-family:Oswald;font-size:24px;letter-spacing:3px}
+.card small{opacity:.7;letter-spacing:2px}
+section{padding:84px 6vw}
+h2{font-family:Oswald;font-size:clamp(38px,5vw,64px);text-transform:uppercase;text-align:center}
+.lead{text-align:center;opacity:.8;max-width:620px;margin:12px auto 40px;font-size:17px}
+.light{background:var(--paper);color:var(--ink)}
+.light .lead{opacity:.75}
+/* planos */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1080px;margin:auto}
+.plan{background:#fff;border-radius:20px;padding:30px 26px;border:2px solid #e6dfcf;display:flex;flex-direction:column;cursor:pointer;transition:.15s}
+.plan.on{border-color:var(--gold);box-shadow:0 14px 30px rgba(212,168,75,.25)}
+.plan .tag{align-self:flex-start;background:var(--green);color:var(--gold2);font-size:12px;padding:5px 10px;border-radius:999px;letter-spacing:1px;margin-bottom:14px}
+.plan h3{font-family:Oswald;font-size:28px;text-transform:uppercase}
+.plan .pr{font-family:Oswald;font-size:42px;margin:10px 0;color:var(--green)}
+.plan .pr small{font-size:16px;opacity:.6}
+.plan ul{list-style:none;margin:10px 0 20px;flex:1}
+.plan li{padding:7px 0;border-bottom:1px solid #eee;font-size:15px}
+.plan li i{color:var(--gold)}
+.note{text-align:center;font-size:13px;opacity:.6;margin-top:16px}
+/* calculadora */
+.calc{max-width:720px;margin:auto;background:var(--green2);border-radius:22px;padding:34px;border:1px solid #2f5c4b}
+.calc label{display:block;font-weight:500;margin-bottom:10px}
+.calc input[type=range]{width:100%;accent-color:var(--gold)}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px;text-align:center}
+.res div{background:var(--green);border-radius:14px;padding:16px 10px}
+.res b{display:block;font-family:Oswald;font-size:28px;color:var(--gold2)}
+.res small{opacity:.7;font-size:13px}
+.cuts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:1080px;margin:auto}
+.cuts div{background:var(--green2);border-radius:16px;padding:22px;text-align:center}
+.cuts i{font-size:30px;color:var(--gold)}
+.cuts b{display:block;margin-top:10px;font-family:Oswald;font-size:20px;text-transform:uppercase}
+form{max-width:560px;margin:auto;background:#fff;color:var(--ink);border-radius:22px;padding:32px}
+form label{display:block;font-weight:700;margin:14px 0 6px}
+form input,form select{width:100%;padding:14px;border-radius:10px;border:1px solid #ccc;font:inherit}
+form .btn{width:100%;justify-content:center;margin-top:22px}
+footer{padding:40px 6vw;text-align:center;font-size:14px;opacity:.75;line-height:1.7}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.card{transform:none}.plans{grid-template-columns:1fr}.cuts{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){
+.hero{padding:44px 6vw;min-height:auto}
+h1{font-size:clamp(46px,14vw,66px)}
+.hero p{font-size:16px}
+.btn{width:100%;justify-content:center}
+.card{padding:20px}.card .name{font-size:18px}
+section{padding:56px 5vw}
+.plan{padding:24px 18px}
+.calc{padding:22px 16px}
+.res{grid-template-columns:1fr}
+form{padding:22px 16px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div>
+    <div class="crest"><i class="ph-fill ph-crown"></i> CLUBE LOS NOVAIS</div>
+    <h1>Corte em dia,<br><em>todo mês.</em></h1>
+    <p>Barbearia por assinatura no Jardim Maria Duarte. Você paga um valor fixo e corta quando precisar. Degradê, moicano, mullet e barba na toalha quente.</p>
+    <div class="btns"><a class="btn" href="#planos"><i class="ph ph-identification-card"></i> Ver os planos</a><a class="btn ghost" href="#avulso">Só um corte hoje</a></div>
+  </div>
+  <div class="card">
+    <div class="t"><span>LOS NOVAIS</span><span>★ 5.0 · 136</span></div>
+    <div class="chip"></div>
+    <div><small>MEMBRO DESDE 2026</small><div class="name">SEU NOME AQUI</div></div>
+  </div>
+</header>
+
+<section class="light" id="planos">
+  <h2>Escolha seu plano</h2>
+  <p class="lead">Toque no plano pra escolher. A mensagem vai pronta pro WhatsApp da barbearia.</p>
+  <div class="plans" id="plans"></div>
+  <p class="note">valores e regras de exemplo · a barbearia define os planos reais</p>
+</section>
+
+<section>
+  <h2>Vale a pena pra você?</h2>
+  <p class="lead">Arraste e veja quanto você gasta hoje cortando avulso.</p>
+  <div class="calc">
+    <label>Quantas vezes por mês você corta: <b id="qv">2</b></label>
+    <input type="range" min="1" max="4" value="2" id="q">
+    <div class="res">
+      <div><b id="av">R$ 80</b><small>avulso por mês</small></div>
+      <div><b id="pl">R$ 70</b><small>no plano Corte</small></div>
+      <div><b id="ec">R$ 10</b><small>de economia</small></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <h2>O que sai daqui</h2>
+  <p class="lead">Os cortes mais pedidos da casa.</p>
+  <div class="cuts">
+    <div><i class="ph ph-gradient"></i><b>Degradê</b></div>
+    <div><i class="ph ph-lightning"></i><b>Moicano fade</b></div>
+    <div><i class="ph ph-wave-sine"></i><b>Mullet</b></div>
+    <div><i class="ph ph-fire"></i><b>Barba quente</b></div>
+  </div>
+</section>
+
+<section class="light" id="avulso">
+  <h2>Marcar agora</h2>
+  <p class="lead">Assinatura ou corte avulso. Seg a sáb 9h às 19h, domingo 9h às 14h.</p>
+  <form onsubmit="return zap(this)">
+    <label>Seu nome</label><input name="n" required placeholder="Ex.: Lucas">
+    <label>O que você quer</label>
+    <select name="s" id="s"><option>Corte avulso</option><option>Corte + barba avulso</option><option>Corte infantil avulso</option><option>Assinar o plano Corte</option><option>Assinar o plano Completo</option><option>Assinar o plano Família</option></select>
+    <label>Quando</label>
+    <select name="d"><option>Hoje</option><option>Amanhã</option><option>Sábado</option><option>Domingo de manhã</option></select>
+    <button class="btn"><i class="ph ph-whatsapp-logo"></i> Mandar pelo WhatsApp</button>
+  </form>
+</section>
+
+<footer>Barbearia Los Novais · Estr. dos Mirandas, 99 · Jardim Maria Duarte, São Paulo · (11) 96504-0472<br>Site de demonstração feito pela AutoDev</footer>
+<script>
+const P=[['Corte',70,'mais procurado',['Cortes ilimitados no mês','Sobrancelha inclusa','Horário preferencial']],
+['Completo',110,'corte + barba',['Cortes e barbas ilimitados','Toalha quente sempre','Sobrancelha inclusa']],
+['Família',150,'pai + filho',['2 pessoas no mesmo plano','Cortes ilimitados pros dois','Agenda juntos']]];
+const box=document.getElementById('plans');
+box.innerHTML=P.map((p,i)=>`<div class="plan ${i==0?'on':''}" data-i="${i}"><span class="tag">${p[2].toUpperCase()}</span><h3>${p[0]}</h3><div class="pr">R$ ${p[1]}<small>/mês</small></div><ul>${p[3].map(x=>`<li><i class="ph ph-check"></i> ${x}</li>`).join('')}</ul><button class="btn" type="button">Quero esse</button></div>`).join('');
+box.querySelectorAll('.plan').forEach(e=>e.onclick=()=>{box.querySelectorAll('.plan').forEach(x=>x.classList.remove('on'));e.classList.add('on');
+document.getElementById('s').value='Assinar o plano '+P[e.dataset.i][0];document.getElementById('avulso').scrollIntoView({behavior:'smooth'})});
+const q=document.getElementById('q');q.oninput=()=>{const n=+q.value,a=n*40;document.getElementById('qv').textContent=n;
+document.getElementById('av').textContent='R$ '+a;document.getElementById('ec').textContent='R$ '+Math.max(0,a-70)};
+function zap(f){const v=new FormData(f);
+const t=`Olá, Los Novais! Vim pelo site.\nNome: ${v.get('n')}\nQuero: ${v.get('s')}\nQuando: ${v.get('d')}`;
+window.open('https://wa.me/5511965040472?text='+encodeURIComponent(t),'_blank');return false}
+</script>
+</body>
+</html>

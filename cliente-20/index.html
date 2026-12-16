@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pet Shop Shirley | Banho, tosa e ração · Jardim Olinda</title>
+<meta name="description" content="Banho, tosa na tesoura, tosa da raça, hidratação, ração e acessórios no Jardim Olinda. Leva e traz. Nota 4.9 no Google.">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--kraft:#e9d8bd;--paper:#fffaf1;--coral:#ff7a59;--mint:#57c2a8;--ink:#2d2622;--tape:rgba(255,226,140,.8)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:Rubik,sans-serif;background:var(--kraft);color:var(--ink);background-image:radial-gradient(rgba(0,0,0,.05) 1px,transparent 1px);background-size:5px 5px}
+img{max-width:100%}
+.ph,.ph-fill{vertical-align:-.12em}
+.hand{font-family:'Patrick Hand',cursive}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:70px 6vw}
+.hero .hand.k{font-size:28px;color:var(--coral)}
+h1{font-size:clamp(52px,8vw,104px);font-weight:800;line-height:.92;margin:10px 0 18px}
+h1 span{background:var(--mint);color:#fff;padding:0 12px;border-radius:12px;display:inline-block;transform:rotate(-2deg)}
+.hero p{font-size:18px;max-width:470px;margin-bottom:26px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--coral);color:#fff;padding:16px 26px;border-radius:14px;text-decoration:none;font-weight:800;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);font:inherit;font-weight:800;cursor:pointer;font-size:16px}
+.btn.m{background:var(--mint)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.polas{position:relative;height:440px}
+.pola{position:absolute;background:#fff;padding:12px 12px 46px;box-shadow:0 12px 24px rgba(0,0,0,.18);width:250px}
+.pola::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:26px;background:var(--tape);transform:translateX(-50%) rotate(-3deg)}
+.pola .ph-img{aspect-ratio:1;background:linear-gradient(135deg,var(--mint),var(--coral));overflow:hidden}
+.pola img{width:100%;height:100%;object-fit:cover;display:block}
+.pola p{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-family:'Patrick Hand';font-size:22px}
+section{padding:80px 6vw}
+h2{font-size:clamp(38px,5vw,62px);font-weight:800;text-align:center}
+.lead{text-align:center;max-width:600px;margin:10px auto 36px;font-size:17px}
+/* carteirinha */
+.idwrap{display:grid;grid-template-columns:1fr 1fr;gap:34px;max-width:1040px;margin:auto;align-items:start}
+.id{background:var(--paper);border:3px solid var(--ink);border-radius:22px;padding:24px;box-shadow:8px 8px 0 var(--ink);position:sticky;top:20px}
+.id .head{display:flex;justify-content:space-between;align-items:center;border-bottom:3px dashed var(--ink);padding-bottom:12px;margin-bottom:16px;font-weight:800}
+.id .row{display:flex;gap:18px;align-items:center}
+.id .face{width:96px;height:96px;border-radius:50%;background:var(--mint);display:grid;place-items:center;font-size:52px;color:#fff;flex:none;border:3px solid var(--ink)}
+.id .nm{font-family:'Patrick Hand';font-size:34px;line-height:1}
+.id dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin-top:16px;font-size:15px}
+.id dt{font-weight:800}
+.id .tot{margin-top:16px;background:var(--coral);color:#fff;border-radius:12px;padding:12px;font-weight:800;text-align:center}
+form.f{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:26px}
+label{display:block;font-weight:800;margin:14px 0 6px}
+input,select{width:100%;padding:13px;border-radius:12px;border:2px solid #d6c7ae;font:inherit;background:var(--paper)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;font-weight:600}
+.chips input{display:none}
+.chips span{display:inline-block;padding:9px 14px;border-radius:999px;border:2px solid var(--ink);cursor:pointer;background:var(--paper)}
+.chips input:checked+span{background:var(--ink);color:#fff}
+form .btn{width:100%;justify-content:center;margin-top:22px}
+.note{text-align:center;font-size:13px;opacity:.7;margin-top:14px}
+/* lojinha */
+.shop{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1080px;margin:auto}
+.shop div{background:var(--paper);border:3px solid var(--ink);border-radius:18px;padding:20px;text-align:center}
+.shop i{font-size:40px;color:var(--coral)}
+.shop b{display:block;margin:8px 0}
+.shop a{color:var(--ink);font-weight:800}
+footer{background:var(--ink);color:var(--paper);text-align:center;padding:40px 20px;font-size:14px;line-height:1.7}
+footer a{color:var(--tape)}
+@media(max-width:900px){.hero,.idwrap{grid-template-columns:1fr}.id{position:static}.shop{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){
+.hero{padding:46px 6vw}
+h1{font-size:clamp(46px,14vw,64px)}
+.hero p{font-size:16px}
+.btn{width:100%;justify-content:center;box-shadow:4px 4px 0 var(--ink)}
+.polas{height:330px}.pola{width:180px;padding:8px 8px 36px}.pola p{font-size:18px}
+section{padding:56px 5vw}
+.id{padding:18px;box-shadow:5px 5px 0 var(--ink)}.id .face{width:72px;height:72px;font-size:38px}.id .nm{font-size:28px}
+form.f{padding:18px}
+.shop{grid-template-columns:1fr 1fr;gap:12px}.shop div{padding:14px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div>
+    <div class="hand k">o cantinho dos pets do Jd. Olinda</div>
+    <h1>Pet Shop<br><span>Shirley</span></h1>
+    <p>Banho, tosa na tesoura, tosa da raça e hidratação, com leva e traz. E a ração e os mimos do seu pet no mesmo lugar.</p>
+    <div class="btns"><a class="btn" href="#carteirinha"><i class="ph ph-dog"></i> Agendar banho</a><a class="btn m" href="#loja"><i class="ph ph-shopping-bag"></i> Pedir ração</a></div>
+  </div>
+  <div class="polas">
+    <!-- TROCAR: fotos reais dos pets atendidos -->
+    <div class="pola" style="left:2%;top:20px;transform:rotate(-6deg)"><div class="ph-img"><img src="https://images.unsplash.com/photo-1597603413826-cd1c06b05222?auto=format&fit=crop&w=500&q=70" alt="Cachorro depois do banho" onerror="this.remove()"></div><p>cheirosinho!</p></div>
+    <div class="pola" style="right:2%;top:90px;transform:rotate(5deg)"><div class="ph-img"><img src="https://images.unsplash.com/photo-1709777571247-39ad71a2d86e?auto=format&fit=crop&w=500&q=70" alt="Cachorro arrumado" onerror="this.remove()"></div><p>tosa na tesoura</p></div>
+  </div>
+</header>
+
+<section id="carteirinha" style="background:var(--paper)">
+  <h2>Monte a carteirinha do seu pet</h2>
+  <p class="lead">Preencha ao lado e veja a carteirinha se formar. Ela vai inteira no WhatsApp, e ninguém precisa perguntar raça e porte de novo.</p>
+  <div class="idwrap">
+    <div class="id">
+      <div class="head"><span>CARTEIRINHA · PET SHOP SHIRLEY</span><i class="ph-fill ph-paw-print"></i></div>
+      <div class="row"><div class="face" id="fc"><i class="ph-fill ph-dog"></i></div><div><div class="nm" id="cn">Nome do pet</div><small id="ct">Tutor(a): seu nome</small></div></div>
+      <dl><dt>Espécie</dt><dd id="ce">Cachorro</dd><dt>Raça</dt><dd id="cr">—</dd><dt>Porte</dt><dd id="cp">Pequeno</dd><dt>Serviço</dt><dd id="cs">Banho</dd><dt>Leva e traz</dt><dd id="cl">Não</dd></dl>
+      <div class="tot" id="tt">A partir de R$ 50</div>
+    </div>
+    <form class="f" id="ff" onsubmit="return zap()">
+      <label>Nome do pet</label><input id="pn" required placeholder="Ex.: Thor">
+      <label>Seu nome</label><input id="tn" required placeholder="Ex.: Fernanda">
+      <label>É cachorro ou gato?</label>
+      <div class="chips"><label><input type="radio" name="e" value="Cachorro" checked><span>Cachorro</span></label><label><input type="radio" name="e" value="Gato"><span>Gato</span></label></div>
+      <label>Raça</label><input id="pr" placeholder="Ex.: Shih-tzu, vira-lata...">
+      <label>Porte</label>
+      <div class="chips"><label><input type="radio" name="p" value="Pequeno" checked><span>Pequeno</span></label><label><input type="radio" name="p" value="Médio"><span>Médio</span></label><label><input type="radio" name="p" value="Grande"><span>Grande</span></label></div>
+      <label>Serviço</label>
+      <select id="ps"><option>Banho</option><option>Banho + tosa higiênica</option><option>Tosa na tesoura</option><option>Tosa da raça</option><option>Tosa de verão</option><option>Banho + hidratação</option></select>
+      <label>Quer leva e traz?</label>
+      <div class="chips"><label><input type="radio" name="l" value="Não" checked><span>Não, eu levo</span></label><label><input type="radio" name="l" value="Sim"><span>Sim, busquem</span></label></div>
+      <label>Dia</label><select id="pd"><option>Amanhã</option><option>Esta semana</option><option>Sábado</option><option>Tanto faz</option></select>
+      <button class="btn"><i class="ph ph-whatsapp-logo"></i> Enviar carteirinha pelo WhatsApp</button>
+    </form>
+  </div>
+  <p class="note">valores de exemplo · a Shirley define os preços reais</p>
+</section>
+
+<section id="loja">
+  <h2>Ração e mimos</h2>
+  <p class="lead">Acabou a ração? Peça por aqui e combine a retirada ou a entrega.</p>
+  <div class="shop">
+    <div><i class="ph ph-bowl-food"></i><b>Ração para cães</b><a target="_blank" href="https://wa.me/5511964342851?text=Ol%C3%A1%2C%20Shirley!%20Vi%20o%20site%20e%20quero%20pedir%20ra%C3%A7%C3%A3o%20para%20cachorro.">Pedir</a></div>
+    <div><i class="ph ph-cat"></i><b>Ração para gatos</b><a target="_blank" href="https://wa.me/5511964342851?text=Ol%C3%A1%2C%20Shirley!%20Vi%20o%20site%20e%20quero%20pedir%20ra%C3%A7%C3%A3o%20para%20gato.">Pedir</a></div>
+    <div><i class="ph ph-bone"></i><b>Petiscos</b><a target="_blank" href="https://wa.me/5511964342851?text=Ol%C3%A1%2C%20Shirley!%20Vi%20o%20site%20e%20quero%20saber%20dos%20petiscos.">Pedir</a></div>
+    <div><i class="ph ph-bandaids"></i><b>Coleiras e acessórios</b><a target="_blank" href="https://wa.me/5511964342851?text=Ol%C3%A1%2C%20Shirley!%20Vi%20o%20site%20e%20quero%20ver%20acess%C3%B3rios.">Pedir</a></div>
+  </div>
+</section>
+
+<footer>Pet Shop Shirley · R. Canori, 136 · Jardim Olinda, São Paulo · (11) 96434-2851 · seg a sáb, 9h às 18h · <a href="https://instagram.com/petshopshirley">@petshopshirley</a><br>★ 4.9 no Google (126 avaliações) · Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash)</footer>
+<script>
+const base={'Banho':50,'Banho + tosa higiênica':65,'Tosa na tesoura':90,'Tosa da raça':95,'Tosa de verão':80,'Banho + hidratação':75},mult={'Pequeno':1,'Médio':1.3,'Grande':1.7};
+const $=id=>document.getElementById(id),r=n=>document.querySelector(`input[name=${n}]:checked`).value;
+function upd(){$('cn').textContent=$('pn').value||'Nome do pet';$('ct').textContent='Tutor(a): '+($('tn').value||'seu nome');
+$('ce').textContent=r('e');$('cr').textContent=$('pr').value||'—';$('cp').textContent=r('p');$('cs').textContent=$('ps').value;$('cl').textContent=r('l');
+$('fc').innerHTML=r('e')=='Gato'?'<i class="ph-fill ph-cat"></i>':'<i class="ph-fill ph-dog"></i>';
+$('tt').textContent='A partir de R$ '+Math.round(base[$('ps').value]*mult[r('p')]/5)*5}
+$('ff').addEventListener('input',upd);$('ff').addEventListener('change',upd);upd();
+function zap(){const t=`Olá, Shirley! Carteirinha pelo site:\nPet: ${$('pn').value} (${r('e')})\nRaça: ${$('pr').value||'não informada'}\nPorte: ${r('p')}\nServiço: ${$('ps').value}\nLeva e traz: ${r('l')}\nDia: ${$('pd').value}\nTutor(a): ${$('tn').value}`;
+window.open('https://wa.me/5511964342851?text='+encodeURIComponent(t),'_blank');return false}
+</script>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beatriz Gomes Beauty Studio | Sobrancelhas, cílios e lábios · Taboão da Serra</title>
+<meta name="description" content="Sobrancelhas, cílios e lábios no Jardim Oliveiras, Taboão da Serra. Seis anos de experiência e nota 5.0 no Google.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--bg:#f7efe7;--clay:#b5653f;--clay2:#8a4528;--olive:#5d6142;--ink:#2b211b;--soft:#ead9c8}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:Outfit,sans-serif;background:var(--bg);color:var(--ink);font-weight:300}
+img{max-width:100%}
+.ph,.ph-fill{vertical-align:-.12em}
+nav{display:flex;justify-content:space-between;align-items:center;padding:24px 6vw;font-weight:600;letter-spacing:2px;font-size:13px}
+nav a{color:var(--clay2);text-decoration:none}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:5vw;align-items:center;padding:20px 6vw 80px}
+h1{font-family:Fraunces;font-weight:400;font-size:clamp(50px,7.5vw,104px);line-height:.98;letter-spacing:-1px}
+h1 i{color:var(--clay)}
+.hero p{font-size:19px;max-width:480px;margin:24px 0 30px}
+.stats{display:flex;gap:34px;margin-top:34px;flex-wrap:wrap}
+.stats b{display:block;font-family:Fraunces;font-size:40px;color:var(--clay)}
+.stats span{font-size:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);padding:16px 28px;border-radius:4px;text-decoration:none;font-weight:600;border:none;font:inherit;font-weight:600;cursor:pointer;font-size:15px;letter-spacing:.5px}
+.btn.c{background:var(--clay)}
+.frame{aspect-ratio:4/5;border-radius:200px 200px 0 0;overflow:hidden;background:linear-gradient(180deg,var(--soft),var(--clay));border:1px solid var(--clay);padding:14px}
+.frame div{width:100%;height:100%;border-radius:190px 190px 0 0;overflow:hidden;background:linear-gradient(180deg,#d9b9a1,var(--clay2))}
+.frame img{width:100%;height:100%;object-fit:cover}
+section{padding:84px 6vw}
+h2{font-family:Fraunces;font-weight:400;font-size:clamp(40px,5.5vw,70px);text-align:center;line-height:1}
+h2 i{color:var(--clay)}
+.lead{text-align:center;max-width:600px;margin:14px auto 40px;font-size:17px}
+/* mapa do rosto */
+.map{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;max-width:1040px;margin:auto;align-items:center}
+.face{position:relative;max-width:340px;margin:auto;width:100%}
+.face svg{width:100%;height:auto;display:block}
+.spot{cursor:pointer;transition:.2s}
+.spot:hover,.spot.on{fill:var(--clay);fill-opacity:.35;stroke:var(--clay2);stroke-width:3}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.tabs button{background:transparent;border:1px solid var(--ink);padding:10px 18px;border-radius:999px;font:inherit;cursor:pointer;color:var(--ink)}
+.tabs button.on{background:var(--ink);color:var(--bg)}
+.panel h3{font-family:Fraunces;font-weight:400;font-size:38px;margin-bottom:6px}
+.panel>p{margin-bottom:18px}
+.opt{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--soft)}
+.opt b{font-weight:600;display:block}
+.opt small{opacity:.75}
+.opt .pr{font-family:Fraunces;font-size:22px;white-space:nowrap}
+.opt input{width:22px;height:22px;accent-color:var(--clay);flex:none}
+.opt label{display:flex;gap:14px;align-items:center;cursor:pointer;flex:1}
+.bag{margin-top:22px;background:var(--ink);color:var(--bg);border-radius:6px;padding:18px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.bag .btn{background:var(--clay)}
+.note{text-align:center;font-size:13px;opacity:.65;margin-top:16px}
+.care{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1080px;margin:auto}
+.care div{border-top:1px solid var(--ink);padding-top:20px}
+.care i{font-size:30px;color:var(--clay)}
+.care b{display:block;font-family:Fraunces;font-weight:400;font-size:24px;margin:10px 0 6px}
+.dark{background:var(--olive);color:var(--bg)}
+.dark .lead{opacity:.9}
+.when{max-width:560px;margin:auto;background:var(--bg);color:var(--ink);border-radius:6px;padding:30px}
+.when label{display:block;font-weight:600;margin:14px 0 6px}
+.when input,.when select{width:100%;padding:14px;border:1px solid #cbb6a2;border-radius:4px;font:inherit;background:#fff}
+.when .btn{width:100%;justify-content:center;margin-top:22px;background:var(--clay)}
+footer{padding:40px 6vw;text-align:center;font-size:14px;line-height:1.7}
+@media(max-width:900px){.hero,.map{grid-template-columns:1fr}.frame{max-width:380px;margin:auto}.care{grid-template-columns:1fr}}
+@media(max-width:600px){
+.hero{padding:10px 6vw 50px}
+h1{font-size:clamp(44px,13vw,62px)}
+.hero p{font-size:16px}
+.btn{width:100%;justify-content:center}
+.stats{gap:20px}.stats b{font-size:32px}
+section{padding:56px 5vw}
+.panel h3{font-size:30px}
+.opt .pr{font-size:18px}
+.face{max-width:240px}
+.when{padding:22px 16px}
+}
+</style>
+</head>
+<body>
+<nav><span>BEATRIZ GOMES · BEAUTY STUDIO</span><a href="#agendar">AGENDAR</a></nav>
+
+<header class="hero">
+  <div>
+    <h1>Seu olhar,<br><i>no ponto certo.</i></h1>
+    <p>Sobrancelhas, cílios e lábios feitos com calma e medida, no Jardim Oliveiras, em Taboão da Serra.</p>
+    <a class="btn" href="#rosto"><i class="ph ph-hand-pointing"></i> Escolher pelo rosto</a>
+    <div class="stats"><div><b>6 anos</b><span>de experiência</span></div><div><b>5.0</b><span>no Google (34)</span></div><div><b>3</b><span>áreas: olhos, sobrancelha, lábios</span></div></div>
+  </div>
+  <div class="frame"><div>
+    <!-- TROCAR: foto real de um trabalho da Beatriz -->
+    <img src="https://images.unsplash.com/photo-1728432757040-1579d710f607?auto=format&fit=crop&w=800&q=70" alt="Olho com cílios longos" onerror="this.remove()">
+  </div></div>
+</header>
+
+<section id="rosto" style="background:#fff">
+  <h2>Toque onde quer <i>cuidar</i></h2>
+  <p class="lead">Escolha a área no rosto, marque os serviços e mande tudo junto pelo WhatsApp.</p>
+  <div class="map">
+    <div class="face">
+      <svg viewBox="0 0 300 380" aria-label="Rosto">
+        <ellipse cx="150" cy="190" rx="118" ry="160" fill="#ead9c8" stroke="#2b211b" stroke-width="2"/>
+        <path d="M70 140 Q100 118 130 136" fill="none" stroke="#2b211b" stroke-width="6" stroke-linecap="round"/>
+        <path d="M170 136 Q200 118 230 140" fill="none" stroke="#2b211b" stroke-width="6" stroke-linecap="round"/>
+        <path d="M80 175 Q102 160 124 175 Q102 188 80 175Z" fill="#fff" stroke="#2b211b" stroke-width="2"/>
+        <path d="M176 175 Q198 160 220 175 Q198 188 176 175Z" fill="#fff" stroke="#2b211b" stroke-width="2"/>
+        <circle cx="102" cy="175" r="6" fill="#2b211b"/><circle cx="198" cy="175" r="6" fill="#2b211b"/>
+        <path d="M150 190 L140 240 Q150 246 160 240" fill="none" stroke="#2b211b" stroke-width="2"/>
+        <path d="M112 278 Q150 262 188 278 Q150 306 112 278Z" fill="#c98471" stroke="#2b211b" stroke-width="2"/>
+        <rect class="spot" data-t="0" x="58" y="108" width="184" height="44" rx="22" fill="#b5653f" fill-opacity=".08"/>
+        <rect class="spot" data-t="1" x="66" y="156" width="168" height="40" rx="20" fill="#b5653f" fill-opacity=".08"/>
+        <rect class="spot" data-t="2" x="100" y="256" width="100" height="44" rx="22" fill="#b5653f" fill-opacity=".08"/>
+      </svg>
+    </div>
+    <div>
+      <div class="tabs" id="tabs"><button data-t="0" class="on">Sobrancelha</button><button data-t="1">Cílios</button><button data-t="2">Lábios</button></div>
+      <div class="panel" id="panel"></div>
+      <div class="bag"><span id="bag">Nenhum serviço marcado</span><a class="btn" id="go" target="_blank" href="#"><i class="ph ph-whatsapp-logo"></i> Agendar estes</a></div>
+    </div>
+  </div>
+  <p class="note">serviços e valores de exemplo · a Beatriz define os preços reais</p>
+</section>
+
+<section>
+  <h2>Antes de vir</h2>
+  <p class="lead">Pequenas coisas que fazem o resultado durar mais.</p>
+  <div class="care">
+    <div><i class="ph ph-camera"></i><b>Traga referência</b>Uma foto do que você gosta ajuda muito no desenho.</div>
+    <div><i class="ph ph-drop-slash"></i><b>Sem maquiagem</b>Venha com a área limpa pra gente ver o seu natural.</div>
+    <div><i class="ph ph-calendar-check"></i><b>Marque o retorno</b>Manutenção no tempo certo mantém o desenho.</div>
+  </div>
+</section>
+
+<section class="dark" id="agendar">
+  <h2>Agendar</h2>
+  <p class="lead">Seg 10h às 20h · ter a sex 9h às 20h · sáb 9h às 19h</p>
+  <form class="when" onsubmit="return zap(this)">
+    <label>Seu nome</label><input name="n" required placeholder="Ex.: Larissa">
+    <label>Serviço</label><select name="s"><option>Design de sobrancelha</option><option>Sobrancelha com henna</option><option>Brow lamination</option><option>Lash lifting</option><option>Extensão de cílios</option><option>Hidratação de lábios</option><option>Quero uma avaliação</option></select>
+    <label>Primeira vez com a Beatriz?</label><select name="f"><option>Sim</option><option>Não, é retorno</option></select>
+    <label>Quando</label><select name="d"><option>Esta semana</option><option>Próxima semana</option><option>Sábado</option><option>Fim do dia</option></select>
+    <button class="btn"><i class="ph ph-whatsapp-logo"></i> Enviar pelo WhatsApp</button>
+  </form>
+</section>
+
+<footer>Beatriz Gomes Beauty Studio · R. Olímpia Tomás de Aquino, 402A · Jardim Oliveiras, Taboão da Serra · (11) 95116-3524<br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash)</footer>
+<script>
+const T=[['Sobrancelha','O desenho certo muda o rosto inteiro.',[['Design de sobrancelha','medida e pinça',40],['Design com henna','preenche as falhas',55],['Brow lamination','fios alinhados por semanas',120]]],
+['Cílios','Olhar aberto sem rímel.',[['Lash lifting','curvatura nos seus cílios',110],['Extensão fio a fio','efeito natural',150],['Tintura de cílios','fios mais escuros',30]]],
+['Lábios','Boca hidratada e com cor.',[['Hidratação labial','maciez na hora',50],['Revitalização com cor','cor leve e uniforme',90],['Esfoliação','tira as peles',30]]]];
+const sel=new Set();let cur=0;
+function draw(){const t=T[cur];document.getElementById('panel').innerHTML=`<h3>${t[0]}</h3><p>${t[1]}</p>`+t[2].map(o=>`<div class="opt"><label><input type="checkbox" ${sel.has(o[0])?'checked':''} data-n="${o[0]}" data-p="${o[2]}"><span><b>${o[0]}</b><small>${o[1]}</small></span></label><span class="pr">R$ ${o[2]}</span></div>`).join('');
+document.querySelectorAll('#panel input').forEach(i=>i.onchange=()=>{i.checked?sel.add(i.dataset.n):sel.delete(i.dataset.n);bag()});
+document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',+b.dataset.t==cur));
+document.querySelectorAll('.spot').forEach(s=>s.classList.toggle('on',+s.dataset.t==cur))}
+function price(n){for(const t of T)for(const o of t[2])if(o[0]==n)return o[2];return 0}
+function bag(){const l=[...sel];const tot=l.reduce((a,n)=>a+price(n),0);document.getElementById('bag').textContent=l.length?l.length+' serviço(s) · R$ '+tot:'Nenhum serviço marcado';
+document.getElementById('go').href='https://wa.me/5511951163524?text='+encodeURIComponent('Olá, Beatriz! Vi o site e quero agendar:\n'+(l.length?l.map(x=>'- '+x).join('\n'):'- uma avaliação'))}
+document.querySelectorAll('#tabs button,.spot').forEach(e=>e.addEventListener('click',()=>{cur=+e.dataset.t;draw()}));
+draw();bag();
+function zap(f){const v=new FormData(f);
+const t=`Olá, Beatriz! Quero agendar pelo site.\nNome: ${v.get('n')}\nServiço: ${v.get('s')}\nPrimeira vez: ${v.get('f')}\nQuando: ${v.get('d')}`;
+window.open('https://wa.me/5511951163524?text='+encodeURIComponent(t),'_blank');return false}
+</script>
+</body>
+</html>

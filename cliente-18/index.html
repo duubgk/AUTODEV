@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Milena Beauty Academy | Studio e cursos · Jardim Umarizal</title>
+<meta name="description" content="Unhas, lifting de cílios e design de sobrancelha no Jardim Umarizal. E cursos pra quem quer trabalhar com beleza.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--ink:#121019;--lilac:#b9a3ff;--lilac2:#ece6ff;--pink:#ff7eb6;--w:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--w);color:var(--ink)}
+img{max-width:100%}
+.ph,.ph-fill{vertical-align:-.12em}
+.top{background:var(--ink);color:var(--lilac);text-align:center;padding:10px;font-size:13px;letter-spacing:2px;font-weight:800}
+.split{display:grid;grid-template-columns:1fr 1fr;min-height:86vh}
+.side{padding:7vw 5vw;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.side.a{background:var(--lilac2)}
+.side.b{background:var(--ink);color:var(--w)}
+.side .num{font-family:Unbounded;font-size:13px;letter-spacing:3px;opacity:.6}
+.side h2{font-family:Unbounded;font-weight:800;font-size:clamp(40px,5.5vw,76px);line-height:.95;margin:16px 0}
+.side.b h2 span{color:var(--lilac)}
+.side p{font-size:17px;max-width:420px;margin-bottom:26px;opacity:.85}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:14px;border:none;font:inherit;font-weight:800;font-size:15px;cursor:pointer;text-decoration:none;background:var(--ink);color:var(--w);align-self:flex-start}
+.side.b .btn{background:var(--lilac);color:var(--ink)}
+.side img{position:absolute;right:-60px;bottom:-60px;width:300px;height:300px;object-fit:cover;border-radius:50%;opacity:.9}
+.logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:150px;height:150px;border-radius:50%;background:var(--pink);color:var(--ink);display:grid;place-items:center;text-align:center;font-family:Unbounded;font-weight:800;font-size:14px;line-height:1.2;z-index:2;box-shadow:0 0 0 10px var(--w);animation:spin 18s linear infinite}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.wrap{position:relative}
+section{padding:84px 6vw}
+h3.t{font-family:Unbounded;font-weight:800;font-size:clamp(32px,4.5vw,56px);margin-bottom:12px}
+.lead{max-width:620px;opacity:.75;font-size:17px;margin-bottom:36px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc div{border:2px solid var(--ink);border-radius:22px;padding:26px;transition:.2s}
+.svc div:hover{background:var(--lilac2);transform:translateY(-4px)}
+.svc i{font-size:34px;color:var(--pink)}
+.svc b{display:block;font-size:20px;margin:10px 0 6px}
+.svc ul{list-style:none;margin-top:12px}
+.svc li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid #e6e1f2;font-size:15px}
+.svc li b{display:inline;font-size:15px;margin:0;white-space:nowrap}
+.note{font-size:13px;opacity:.6;margin-top:14px}
+.dark{background:var(--ink);color:var(--w)}
+.courses{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.course{background:#1d1a28;border-radius:22px;padding:26px;border:1px solid #2e2a3d;display:flex;flex-direction:column}
+.course .lvl{align-self:flex-start;background:var(--lilac);color:var(--ink);font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px}
+.course h4{font-family:Unbounded;font-size:22px;margin:14px 0 10px}
+.course p{opacity:.75;flex:1}
+.course .meta{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;opacity:.85;margin:16px 0}
+.course .btn{background:var(--lilac);color:var(--ink);width:100%;justify-content:center}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s}
+.steps div{background:var(--lilac2);border-radius:18px;padding:22px}
+.steps div::before{counter-increment:s;content:counter(s);font-family:Unbounded;font-weight:800;font-size:34px;color:var(--pink)}
+.steps b{display:block;margin:6px 0 4px}
+form{max-width:600px;background:var(--lilac2);border-radius:24px;padding:32px}
+label{display:block;font-weight:800;margin:14px 0 6px}
+input,select{width:100%;padding:14px;border-radius:12px;border:2px solid #d6ccf5;font:inherit;background:#fff}
+form .btn{width:100%;justify-content:center;margin-top:22px}
+footer{padding:40px 6vw;font-size:14px;opacity:.75;line-height:1.7;text-align:center}
+footer a{color:inherit}
+@media(max-width:900px){.split{grid-template-columns:1fr}.logo{display:none}.svc,.courses{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){
+.top{font-size:11px;letter-spacing:1px}
+.side{padding:50px 6vw}
+.side h2{font-size:clamp(36px,11vw,52px)}
+.side p{font-size:16px}
+.side img{width:180px;height:180px;right:-50px;bottom:-50px;opacity:.5}
+.btn{width:100%;justify-content:center}
+section{padding:56px 5vw}
+.svc div,.course{padding:20px}
+.steps{grid-template-columns:1fr}
+form{padding:22px 16px}
+}
+</style>
+</head>
+<body>
+<div class="top">★ 4.8 NO GOOGLE · 148 AVALIAÇÕES · JARDIM UMARIZAL</div>
+
+<div class="wrap">
+  <div class="split">
+    <div class="side a">
+      <div class="num">01 · STUDIO</div>
+      <h2>Quero ser<br>atendida</h2>
+      <p>Unhas que duram, lifting de cílios e sobrancelha desenhada pro seu rosto.</p>
+      <a class="btn" href="#studio"><i class="ph ph-sparkle"></i> Ver serviços</a>
+      <!-- TROCAR: foto real de unhas feitas na Milena -->
+      <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=70" alt="Unhas decoradas" onerror="this.remove()">
+    </div>
+    <div class="side b">
+      <div class="num">02 · ACADEMY</div>
+      <h2>Quero<br><span>aprender</span></h2>
+      <p>Cursos práticos pra quem quer começar a ganhar dinheiro com beleza, com quem já faz isso todo dia.</p>
+      <a class="btn" href="#cursos"><i class="ph ph-graduation-cap"></i> Ver cursos</a>
+    </div>
+  </div>
+  <div class="logo">MILENA<br>BEAUTY<br>ACADEMY</div>
+</div>
+
+<section id="studio">
+  <h3 class="t">O studio</h3>
+  <p class="lead">Atendimento com hora marcada, terça a sábado das 8h às 18h e segunda das 11h às 18h.</p>
+  <div class="svc">
+    <div><i class="ph ph-hand-palm"></i><b>Unhas</b>Alongamento e manutenção que não descolam.<ul><li>Fibra de vidro<b>R$ 150</b></li><li>Banho de gel<b>R$ 90</b></li><li>Manutenção<b>R$ 90</b></li><li>Esmaltação em gel<b>R$ 60</b></li></ul></div>
+    <div><i class="ph ph-eye"></i><b>Cílios</b>Olhar aberto sem precisar de rímel.<ul><li>Lifting de cílios<b>R$ 120</b></li><li>Extensão fio a fio<b>R$ 150</b></li><li>Volume brasileiro<b>R$ 170</b></li></ul></div>
+    <div><i class="ph ph-smiley"></i><b>Sobrancelha</b>Desenho no formato do seu rosto.<ul><li>Design<b>R$ 40</b></li><li>Design com henna<b>R$ 55</b></li><li>Brow lamination<b>R$ 120</b></li></ul></div>
+  </div>
+  <p class="note">valores de exemplo · a Milena define os preços reais</p>
+</section>
+
+<section class="dark" id="cursos">
+  <h3 class="t">A academy</h3>
+  <p class="lead">Turmas pequenas, prática em modelo real e certificado. Escolha o curso e pergunte a próxima turma.</p>
+  <div class="courses" id="courses"></div>
+  <p class="note">cursos, carga horária e valores de exemplo</p>
+</section>
+
+<section>
+  <h3 class="t">Como funciona o curso</h3>
+  <div class="steps">
+    <div><b>Teoria rápida</b>O básico que você precisa saber, sem enrolação.</div>
+    <div><b>Demonstração</b>Você vê o passo a passo na sua frente.</div>
+    <div><b>Prática em modelo</b>Você faz, com a professora do lado.</div>
+    <div><b>Certificado</b>E dicas pra conseguir as primeiras clientes.</div>
+  </div>
+</section>
+
+<section style="padding-top:0" id="agendar">
+  <h3 class="t">Agendar ou perguntar</h3>
+  <form onsubmit="return zap(this)">
+    <label>Seu nome</label><input name="n" required placeholder="Ex.: Juliana">
+    <label>Você quer</label>
+    <select name="s" id="s"><option>Fazer as unhas</option><option>Lifting ou extensão de cílios</option><option>Design de sobrancelha</option><option>Saber da próxima turma de curso</option></select>
+    <label>Melhor dia</label>
+    <select name="d"><option>Esta semana</option><option>Próxima semana</option><option>Sábado</option><option>Tanto faz</option></select>
+    <button class="btn"><i class="ph ph-whatsapp-logo"></i> Enviar pelo WhatsApp</button>
+  </form>
+</section>
+
+<footer>Milena Beauty Academy SP · Av. Anacé, 829 · Jardim Umarizal, São Paulo · (11) 97743-9818 · <a href="https://instagram.com/milenabeautyacademy">@milenabeautyacademy</a><br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash)</footer>
+<script>
+const C=[['Iniciante','Alongamento em fibra','Do preparo da unha à finalização, pra sair atendendo.','2 dias','Material incluso'],
+['Iniciante','Lash lifting','Técnica rápida, procurada e que dá retorno logo.','1 dia','Kit incluso'],
+['Aperfeiçoamento','Design de sobrancelha','Medição, mapeamento e henna pra quem já atende.','1 dia','Certificado']];
+document.getElementById('courses').innerHTML=C.map(c=>`<div class="course"><span class="lvl">${c[0].toUpperCase()}</span><h4>${c[1]}</h4><p>${c[2]}</p><div class="meta"><span><i class="ph ph-clock"></i> ${c[3]}</span><span><i class="ph ph-package"></i> ${c[4]}</span></div><a class="btn" target="_blank" href="https://wa.me/5511977439818?text=${encodeURIComponent('Olá, Milena! Vi no site o curso de '+c[1]+'. Quando é a próxima turma e qual o valor?')}"><i class="ph ph-whatsapp-logo"></i> Quero saber a turma</a></div>`).join('');
+function zap(f){const v=new FormData(f);
+const t=`Olá, Milena! Vim pelo site.\nNome: ${v.get('n')}\nQuero: ${v.get('s')}\nMelhor dia: ${v.get('d')}`;
+window.open('https://wa.me/5511977439818?text='+encodeURIComponent(t),'_blank');return false}
+</script>
+</body>
+</html>

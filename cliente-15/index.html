@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taaz Barbearia | Jardim Umarizal</title>
+<meta name="description" content="Barbearia acolhedora no Jardim Umarizal. Espaço seguro e amigável para todas as pessoas. Barba na navalha e alisamento.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--bg:#0f0d17;--card:#1b1826;--txt:#f5f2ff;--muted:#aaa3c4;--a:#ff5f3c;--b:#a855f7;--c:#22d3ee}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:'Space Grotesk',sans-serif;background:var(--bg);color:var(--txt)}
+img{max-width:100%}
+.ph,.ph-fill{vertical-align:-.12em}
+.grad{background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 6vw}
+nav b{font-family:Syne;font-size:24px}
+nav a{color:var(--txt);text-decoration:none;border:1px solid #3a3550;padding:10px 18px;border-radius:999px;font-size:14px}
+.hero{padding:6vw 6vw 80px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1px solid #3a3550;border-radius:999px;padding:8px 16px;font-size:14px;margin-bottom:22px}
+h1{font-family:Syne;font-size:clamp(52px,8vw,112px);line-height:.92;letter-spacing:-2px}
+.hero p{color:var(--muted);font-size:19px;max-width:520px;margin:24px 0 30px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;border:none;font:inherit;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;color:#fff;background:linear-gradient(90deg,var(--a),var(--b))}
+.blob{aspect-ratio:1;border-radius:46% 54% 38% 62%/52% 40% 60% 48%;overflow:hidden;background:linear-gradient(135deg,var(--a),var(--b),var(--c));animation:morph 9s ease-in-out infinite;position:relative}
+.blob img{width:100%;height:100%;object-fit:cover;mix-blend-mode:luminosity;opacity:.85}
+@keyframes morph{50%{border-radius:60% 40% 55% 45%/40% 60% 40% 60%}}
+section{padding:80px 6vw}
+h2{font-family:Syne;font-size:clamp(36px,5vw,64px);letter-spacing:-1px;margin-bottom:14px}
+.lead{color:var(--muted);font-size:17px;max-width:620px;margin-bottom:36px}
+.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.promise div{background:var(--card);border-radius:22px;padding:28px;border:1px solid #2c2840}
+.promise i{font-size:34px}
+.promise b{display:block;font-size:20px;margin:12px 0 6px}
+.promise p{color:var(--muted)}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:960px}
+.svc div{display:flex;justify-content:space-between;gap:16px;align-items:center;background:var(--card);border-radius:16px;padding:20px 22px}
+.svc small{display:block;color:var(--muted)}
+.svc b{font-size:20px;white-space:nowrap}
+.note{color:var(--muted);font-size:13px;margin-top:14px}
+form{max-width:620px;background:var(--card);border-radius:26px;padding:34px;border:1px solid #2c2840}
+label{display:block;font-weight:600;margin:16px 0 8px}
+label small{color:var(--muted);font-weight:400}
+input,select{width:100%;padding:14px 16px;border-radius:14px;border:1px solid #3a3550;background:#0f0d17;color:var(--txt);font:inherit}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{margin:0;font-weight:400}
+.opts input{display:none}
+.opts span{display:inline-block;padding:10px 16px;border-radius:999px;border:1px solid #3a3550;cursor:pointer}
+.opts input:checked+span{background:linear-gradient(90deg,var(--a),var(--b));border-color:transparent}
+form .btn{width:100%;justify-content:center;margin-top:26px}
+.quote{max-width:820px;font-family:Syne;font-size:clamp(26px,3.4vw,40px);line-height:1.2}
+footer{border-top:1px solid #2c2840;padding:40px 6vw;color:var(--muted);font-size:14px;line-height:1.7}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.blob{max-width:380px;margin:auto}.promise,.svc{grid-template-columns:1fr}}
+@media(max-width:600px){
+nav a{padding:8px 12px;font-size:13px}
+.hero{padding:30px 6vw 50px}
+h1{font-size:clamp(46px,14vw,66px);letter-spacing:-1px}
+.hero p{font-size:16px}
+.btn{width:100%;justify-content:center}
+section{padding:56px 5vw}
+.svc div{padding:16px}.svc b{font-size:17px}
+form{padding:22px 16px}
+}
+</style>
+</head>
+<body>
+<nav><b>taaz<span class="grad">.</span></b><a href="#agenda">Agendar</a></nav>
+
+<header class="hero">
+  <div>
+    <div class="pill"><i class="ph-fill ph-star" style="color:var(--a)"></i> 5.0 no Google · 47 avaliações</div>
+    <h1>Seu corte,<br><span class="grad">do seu jeito.</span></h1>
+    <p>Barbearia no Jardim Umarizal onde todo mundo é bem-vindo, sem pergunta torta e sem olhar estranho. Barba na navalha, corte e alisamento.</p>
+    <a class="btn" href="#agenda"><i class="ph ph-calendar-plus"></i> Marcar meu horário</a>
+  </div>
+  <div class="blob">
+    <!-- TROCAR: foto real da Taaz -->
+    <img src="https://images.unsplash.com/photo-1672642150228-3fcd5826ec26?auto=format&fit=crop&w=900&q=70" alt="Corte na barbearia" onerror="this.remove()">
+  </div>
+</header>
+
+<section>
+  <h2>Aqui é <span class="grad">seguro.</span></h2>
+  <p class="lead">A Taaz é marcada no Google como espaço amigável LGBTQIA+ e seguro para pessoas trans. Isso merece estar em destaque, não escondido.</p>
+  <div class="promise">
+    <div><i class="ph ph-heart grad"></i><b>Respeito na cadeira</b><p>Você é chamado(a) pelo nome que escolher. Sempre.</p></div>
+    <div><i class="ph ph-users-three grad"></i><b>Pra todo mundo</b><p>Corte masculino, feminino, curto, longo, família inteira.</p></div>
+    <div><i class="ph ph-shield-check grad"></i><b>Sem constrangimento</b><p>Conta o que você quer e a gente faz. Simples assim.</p></div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <h2>Serviços</h2>
+  <div class="svc">
+    <div><span>Corte<small>qualquer estilo</small></span><b>R$ 40</b></div>
+    <div><span>Barba na navalha<small>toalha quente</small></span><b>R$ 30</b></div>
+    <div><span>Corte + barba<small>completo</small></span><b>R$ 65</b></div>
+    <div><span>Alisamento<small>progressiva masculina</small></span><b>R$ 80</b></div>
+    <div><span>Sobrancelha<small>na navalha ou pinça</small></span><b>R$ 15</b></div>
+    <div><span>Corte infantil<small>até 12 anos</small></span><b>R$ 30</b></div>
+  </div>
+  <p class="note">valores de exemplo · a Taaz define os preços reais</p>
+</section>
+
+<section id="agenda">
+  <h2>Agendar</h2>
+  <p class="lead">Preencha e a mensagem chega pronta no WhatsApp da Taaz. Seg a sáb, 9h30 às 20h.</p>
+  <form onsubmit="return zap(this)">
+    <label>Como prefere ser chamado(a)? <small>(o nome que você usa)</small></label>
+    <input name="n" required placeholder="Ex.: Alex">
+    <label>Pronome <small>(opcional)</small></label>
+    <div class="opts">
+      <label><input type="radio" name="p" value="ele/dele"><span>ele/dele</span></label>
+      <label><input type="radio" name="p" value="ela/dela"><span>ela/dela</span></label>
+      <label><input type="radio" name="p" value="elu/delu"><span>elu/delu</span></label>
+      <label><input type="radio" name="p" value="" checked><span>prefiro não dizer</span></label>
+    </div>
+    <label>Serviço</label>
+    <select name="s"><option>Corte</option><option>Barba na navalha</option><option>Corte + barba</option><option>Alisamento</option><option>Sobrancelha</option><option>Corte infantil</option></select>
+    <label>Quando</label>
+    <select name="d"><option>Hoje</option><option>Amanhã</option><option>Esta semana</option><option>Sábado</option></select>
+    <label>Algo que a gente deva saber? <small>(opcional)</small></label>
+    <input name="o" placeholder="Ex.: quero manter o comprimento">
+    <button class="btn"><i class="ph ph-whatsapp-logo"></i> Enviar pelo WhatsApp</button>
+  </form>
+</section>
+
+<section style="padding-top:0">
+  <p class="quote">"Barbearia boa é aquela que você sai melhor do que entrou. <span class="grad">Por fora e por dentro.</span>"</p>
+</section>
+
+<footer>Taaz Barbearia · R. Jaracatiá, 694 · Jardim Umarizal, São Paulo · (11) 95900-3141<br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash)</footer>
+<script>
+function zap(f){const v=new FormData(f);const p=v.get('p')?` (${v.get('p')})`:'';const o=v.get('o')?`\nObservação: ${v.get('o')}`:'';
+const t=`Olá, Taaz! Quero agendar pelo site.\nNome: ${v.get('n')}${p}\nServiço: ${v.get('s')}\nQuando: ${v.get('d')}${o}`;
+window.open('https://wa.me/5511959003141?text='+encodeURIComponent(t),'_blank');return false}
+</script>
+</body>
+</html>

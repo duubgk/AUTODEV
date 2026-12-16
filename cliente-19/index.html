@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio Minnelli Nails | Jardim Olinda</title>
+<meta name="description" content="Manicure, pedicure, unhas em gel, manicure masculina e depilação no Jardim Olinda. Nota 5.0 no Google.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--bg:#fff6f8;--ink:#2a1f2d;--pink:#ff5d8f;--mint:#7fdcc5;--butter:#ffe27a;--lav:#c9b6ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:Nunito,sans-serif;background:var(--bg);color:var(--ink)}
+img{max-width:100%}
+.ph,.ph-fill{vertical-align:-.12em}
+.hero{padding:70px 6vw 60px;text-align:center;position:relative;overflow:hidden}
+.drops span{position:absolute;border-radius:50% 50% 50% 0;transform:rotate(-45deg);opacity:.8;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{margin-top:-18px}}
+.badge{display:inline-flex;gap:8px;align-items:center;background:#fff;border-radius:999px;padding:8px 16px;font-weight:800;box-shadow:0 6px 16px rgba(255,93,143,.15)}
+h1{font-family:Fredoka;font-size:clamp(54px,9vw,120px);line-height:.9;margin:20px 0 8px;color:var(--pink)}
+h1 small{display:block;font-size:.34em;color:var(--ink);letter-spacing:6px}
+.hero p{font-size:19px;max-width:560px;margin:14px auto 28px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--pink);color:#fff;padding:16px 28px;border-radius:999px;text-decoration:none;font-weight:800;border:none;font:inherit;font-weight:800;cursor:pointer;font-size:16px;box-shadow:0 8px 0 #d63f71}
+.btn:active{transform:translateY(4px);box-shadow:0 4px 0 #d63f71}
+section{padding:80px 6vw}
+h2{font-family:Fredoka;font-size:clamp(38px,5vw,62px);text-align:center}
+.lead{text-align:center;max-width:580px;margin:10px auto 36px;font-size:17px;opacity:.8}
+/* provador de esmalte */
+.try{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:1000px;margin:auto;align-items:center}
+.hand{background:#fff;border-radius:40px;padding:40px 20px;display:flex;justify-content:center;align-items:flex-end;gap:14px;height:340px;box-shadow:0 20px 40px rgba(42,31,45,.08)}
+.finger{width:52px;background:#f2c9b0;border-radius:26px 26px 12px 12px;position:relative;display:flex;justify-content:center}
+.finger::before{content:"";position:absolute;top:10px;width:36px;height:50px;border-radius:18px 18px 10px 10px;background:var(--c,#ff5d8f);transition:.25s;box-shadow:inset -6px -6px 0 rgba(0,0,0,.08),inset 5px 5px 0 rgba(255,255,255,.35)}
+.sw{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.sw button{aspect-ratio:1;border-radius:50%;border:4px solid #fff;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.12)}
+.sw button.on{outline:3px solid var(--ink)}
+.cname{font-family:Fredoka;font-size:28px;margin:18px 0 6px}
+.fin{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 22px}
+.fin label input{display:none}
+.fin span{display:inline-block;padding:9px 14px;border-radius:999px;background:#fff;border:2px solid #f1d5de;cursor:pointer;font-weight:700}
+.fin input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink)}
+/* tabela em cards */
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:1080px;margin:auto}
+.svc div{border-radius:24px;padding:24px;color:var(--ink)}
+.svc i{font-size:32px}
+.svc b{display:block;font-family:Fredoka;font-size:22px;margin:8px 0 2px}
+.svc .p{font-weight:800;font-size:18px}
+.note{text-align:center;font-size:13px;opacity:.6;margin-top:16px}
+.men{max-width:1000px;margin:auto;background:var(--ink);color:#fff;border-radius:30px;padding:44px;display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center}
+.men i.big{font-size:70px;color:var(--mint)}
+.men h3{font-family:Fredoka;font-size:34px}
+.men .btn{background:var(--mint);color:var(--ink);box-shadow:0 8px 0 #4cb39a}
+form{max-width:560px;margin:auto;background:#fff;border-radius:28px;padding:32px;box-shadow:0 20px 40px rgba(42,31,45,.08)}
+label.l{display:block;font-weight:800;margin:14px 0 6px}
+input,select{width:100%;padding:14px;border-radius:14px;border:2px solid #f1d5de;font:inherit;background:var(--bg)}
+form .btn{width:100%;justify-content:center;margin-top:22px}
+footer{padding:40px 6vw;text-align:center;font-size:14px;opacity:.75;line-height:1.7}
+@media(max-width:900px){.try{grid-template-columns:1fr}.svc{grid-template-columns:repeat(2,1fr)}.men{grid-template-columns:1fr;text-align:center}}
+@media(max-width:600px){
+.hero{padding:50px 6vw 40px}
+h1{font-size:clamp(48px,15vw,70px)}
+.hero p{font-size:16px}
+.btn{width:100%;justify-content:center}
+section{padding:56px 5vw}
+.hand{height:260px;gap:8px;padding:30px 10px}.finger{width:40px}.finger::before{width:28px;height:40px}
+.svc{grid-template-columns:1fr}
+.men{padding:30px 20px}
+form{padding:22px 16px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="drops"><span style="width:40px;height:40px;background:var(--mint);left:8%;top:20%"></span><span style="width:26px;height:26px;background:var(--butter);right:12%;top:16%;animation-delay:1s"></span><span style="width:34px;height:34px;background:var(--lav);right:6%;bottom:20%;animation-delay:2s"></span><span style="width:22px;height:22px;background:var(--pink);left:14%;bottom:14%;animation-delay:3s"></span></div>
+  <div class="badge"><i class="ph-fill ph-star" style="color:var(--pink)"></i> 5.0 no Google · 27 avaliações</div>
+  <h1><small>STUDIO</small>Minnelli<br>Nails</h1>
+  <p>Unhas bem feitas no Jardim Olinda. Escolha a cor aqui no site e chegue com tudo decidido.</p>
+  <a class="btn" href="#provador"><i class="ph ph-paint-brush-broad"></i> Testar uma cor</a>
+</header>
+
+<section id="provador" style="padding-top:20px">
+  <h2>Provador de esmalte</h2>
+  <p class="lead">Toque nas cores e veja como fica. A cor escolhida vai junto na mensagem.</p>
+  <div class="try">
+    <div class="hand" id="hand"><div class="finger" style="height:170px"></div><div class="finger" style="height:220px"></div><div class="finger" style="height:240px"></div><div class="finger" style="height:210px"></div><div class="finger" style="height:150px"></div></div>
+    <div>
+      <div class="sw" id="sw"></div>
+      <div class="cname" id="cn">Rosa chiclete</div>
+      <div class="fin">
+        <label><input type="radio" name="fin" value="Esmalte comum" checked><span>Comum</span></label>
+        <label><input type="radio" name="fin" value="Esmaltação em gel"><span>Em gel</span></label>
+        <label><input type="radio" name="fin" value="Com decoração"><span>Com decoração</span></label>
+      </div>
+      <a class="btn" href="#agendar" onclick="document.getElementById('cor').value=cur"><i class="ph ph-calendar-heart"></i> Quero essa cor</a>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <h2>Serviços</h2>
+  <p class="lead">Sem tabela que quebra no celular: cada serviço no seu cartão.</p>
+  <div class="svc">
+    <div style="background:#ffd6e3"><i class="ph ph-hand"></i><b>Mão</b><span class="p">R$ 30</span></div>
+    <div style="background:#d3f5ec"><i class="ph ph-footprints"></i><b>Pé</b><span class="p">R$ 35</span></div>
+    <div style="background:#fff1bf"><i class="ph ph-sparkle"></i><b>Pé e mão</b><span class="p">R$ 60</span></div>
+    <div style="background:#e8e0ff"><i class="ph ph-drop"></i><b>Esmalte em gel</b><span class="p">R$ 60</span></div>
+    <div style="background:#e8e0ff"><i class="ph ph-star-four"></i><b>Alongamento</b><span class="p">R$ 140</span></div>
+    <div style="background:#ffd6e3"><i class="ph ph-flower"></i><b>Sobrancelha</b><span class="p">R$ 30</span></div>
+    <div style="background:#d3f5ec"><i class="ph ph-leaf"></i><b>Depilação</b><span class="p">a partir de R$ 20</span></div>
+    <div style="background:#fff1bf"><i class="ph ph-user"></i><b>Manicure masculina</b><span class="p">R$ 35</span></div>
+  </div>
+  <p class="note">valores de exemplo · o studio define os preços reais</p>
+</section>
+
+<section>
+  <div class="men">
+    <i class="ph ph-hand-fist big"></i>
+    <div><h3>Homem também cuida da mão</h3><p>Corte, lixa, cutícula e hidratação, sem esmalte se não quiser. Rápido e discreto.</p></div>
+    <a class="btn" target="_blank" href="https://wa.me/5511977212398?text=Ol%C3%A1!%20Vi%20no%20site%20que%20voc%C3%AAs%20fazem%20manicure%20masculina.%20Quero%20marcar."><i class="ph ph-whatsapp-logo"></i> Marcar</a>
+  </div>
+</section>
+
+<section id="agendar" style="padding-top:0">
+  <h2>Marcar horário</h2>
+  <p class="lead">Seg 9h às 17h · ter a qui 9h às 18h · sex e sáb 8h às 19h</p>
+  <form onsubmit="return zap(this)">
+    <label class="l">Seu nome</label><input name="n" required placeholder="Ex.: Camila">
+    <label class="l">Serviço</label>
+    <select name="s"><option>Pé e mão</option><option>Mão</option><option>Pé</option><option>Esmalte em gel</option><option>Alongamento</option><option>Sobrancelha</option><option>Depilação</option><option>Manicure masculina</option></select>
+    <label class="l">Cor escolhida</label><input name="c" id="cor" placeholder="Escolha no provador ou escreva aqui">
+    <label class="l">Quando</label>
+    <select name="d"><option>Hoje</option><option>Amanhã</option><option>Sexta</option><option>Sábado</option><option>Outro dia</option></select>
+    <button class="btn"><i class="ph ph-whatsapp-logo"></i> Enviar pelo WhatsApp</button>
+  </form>
+</section>
+
+<footer>Studio Minnelli Nails · R. Cardoso Moreira, 322 · Jardim Olinda, São Paulo · (11) 97721-2398<br>Site de demonstração feito pela AutoDev</footer>
+<script>
+const C=[['Rosa chiclete','#ff5d8f'],['Vermelho clássico','#c8102e'],['Nude','#e3b9a3'],['Branco leitoso','#f7f3ee'],['Lilás','#b99cff'],['Verde menta','#7fdcc5'],['Azul marinho','#1f2a5c'],['Vinho','#5c1a2b']];
+let cur='Rosa chiclete';
+const sw=document.getElementById('sw');
+sw.innerHTML=C.map((c,i)=>`<button type="button" aria-label="${c[0]}" style="background:${c[1]}" class="${i==0?'on':''}" data-i="${i}"></button>`).join('');
+sw.querySelectorAll('button').forEach(b=>b.onclick=()=>{sw.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');const c=C[b.dataset.i];
+document.querySelectorAll('.finger').forEach(f=>f.style.setProperty('--c',c[1]));cur=c[0]+' ('+document.querySelector('input[name=fin]:checked').value.toLowerCase()+')';document.getElementById('cn').textContent=c[0]});
+document.querySelectorAll('input[name=fin]').forEach(r=>r.onchange=()=>{cur=document.getElementById('cn').textContent+' ('+r.value.toLowerCase()+')'});
+function zap(f){const v=new FormData(f);const c=v.get('c')?`\nCor: ${v.get('c')}`:'';
+const t=`Olá, Minnelli! Quero marcar pelo site.\nNome: ${v.get('n')}\nServiço: ${v.get('s')}${c}\nQuando: ${v.get('d')}`;
+window.open('https://wa.me/5511977212398?text='+encodeURIComponent(t),'_blank');return false}
+</script>
+</body>
+</html>
