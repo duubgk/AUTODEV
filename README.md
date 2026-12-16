@@ -1,8 +1,8 @@
-# AUTO-DEMO
+# AUTODEV
 
 Sites de demonstração da AutoDev para comércios locais. Cada pasta `cliente-N` é um site de uma página (`index.html`). Fotos e preços são exemplos.
 
-Com o GitHub Pages ligado, cada site fica em `https://duubgk.github.io/AUTO-DEMO/cliente-N/`.
+Com o GitHub Pages ligado, cada site fica em `https://duubgk.github.io/AUTODEV/cliente-N/`.
 
 - [Cliente 1: Leo Cabeleireiro Barber Shop](cliente-1/)
 - [Cliente 2: Barbearia Del Grais](cliente-2/)
