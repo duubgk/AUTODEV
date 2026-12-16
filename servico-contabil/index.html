@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Classificação de extratos para escritórios de contabilidade | AutoDev</title>
+<meta name="description" content="Você manda o extrato do mês, eu devolvo cada linha classificada em débito e crédito, pronta pra importar no Domínio. Teste grátis com um mês de extrato.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--bg:#0b0b0d;--bg2:#141418;--card:#1a1a20;--line:#2a2a33;--wine:#8e1f33;--wine2:#b3304a;--txt:#f4f4f6;--muted:#a3a3ae;--ok:#3fbf7f;--warn:#e0a63a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:10;background:rgba(11,11,13,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.3px}
+.shield{width:30px;height:34px;background:var(--wine);clip-path:polygon(50% 0,100% 14%,100% 55%,50% 100%,0 55%,0 14%);display:grid;place-items:center;font:600 11px 'JetBrains Mono',monospace;color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--wine);color:#fff;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:12px;border:0;cursor:pointer;font-size:16px;transition:background .2s,transform .2s}
+.btn:hover{background:var(--wine2);transform:translateY(-1px)}
+.btn.ghost{background:transparent;border:1px solid var(--line)}
+.btn.sm{padding:9px 16px;font-size:14px}
+.hero{padding:72px 0 56px;background:radial-gradient(700px 380px at 85% 0%,rgba(142,31,51,.35),transparent 70%)}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:13px;color:var(--muted);border:1px solid var(--line);padding:6px 12px;border-radius:99px;margin-bottom:22px}
+h1{font-size:clamp(30px,5.4vw,52px);line-height:1.1;font-weight:800;max-width:780px}
+h1 em{font-style:normal;color:var(--wine2)}
+.lead{font-size:clamp(16px,2.2vw,19px);color:var(--muted);max-width:640px;margin:20px 0 30px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap}
+.chips{display:flex;gap:18px;flex-wrap:wrap;margin-top:34px;color:var(--muted);font-size:14px}
+.chips span{display:flex;align-items:center;gap:7px}
+.chips i{color:var(--ok);font-size:18px}
+section{padding:64px 0}
+h2{font-size:clamp(24px,3.6vw,36px);font-weight:800;line-height:1.2;margin-bottom:10px}
+.sub{color:var(--muted);margin-bottom:30px;max-width:640px}
+/* antes e depois */
+.demo{background:var(--bg2);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.demo-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 18px;border-bottom:1px solid var(--line)}
+.demo-top small{color:var(--muted)}
+.toggle{display:flex;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:4px}
+.toggle button{background:none;border:0;color:var(--muted);font:600 14px Inter,sans-serif;padding:8px 16px;border-radius:7px;cursor:pointer}
+.toggle button.on{background:var(--wine);color:#fff}
+.pane{display:none;padding:18px;overflow-x:auto}
+.pane.on{display:block}
+.raw{font:13px/1.9 'JetBrains Mono',monospace;color:#cfcfd6;white-space:pre;min-width:560px}
+.raw .h{color:var(--muted)}
+table{width:100%;border-collapse:collapse;min-width:720px;font-size:14px}
+th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);padding:10px;border-bottom:1px solid var(--line)}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.v{font-family:'JetBrains Mono',monospace;text-align:right;white-space:nowrap}
+td .c{display:block;font:12px 'JetBrains Mono',monospace;color:var(--muted)}
+tr.chk td{background:rgba(224,166,58,.08)}
+.pill{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;background:rgba(224,166,58,.18);color:var(--warn);margin-top:4px}
+.demo-foot{display:flex;gap:22px;flex-wrap:wrap;padding:14px 18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.demo-foot b{color:var(--txt)}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card i{font-size:30px;color:var(--wine2)}
+.card h3{font-size:18px;margin:12px 0 6px}
+.card p{color:var(--muted);font-size:15px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{position:relative;padding:24px 24px 24px 72px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:22px;top:22px;width:34px;height:34px;border-radius:10px;background:var(--wine);display:grid;place-items:center;font-weight:800}
+.step h3{font-size:17px;margin-bottom:4px}
+.step p{color:var(--muted);font-size:15px}
+.free{background:linear-gradient(135deg,#2a0d14,#150a0d);border:1px solid #4a1823;border-radius:22px;padding:40px;display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:center}
+.free ul{list-style:none;display:grid;gap:10px;margin-top:16px}
+.free li{display:flex;gap:10px;color:#e6dadd}
+.free li i{color:var(--ok);font-size:20px;flex-shrink:0;margin-top:2px}
+.free .box{background:rgba(0,0,0,.35);border-radius:16px;padding:24px;text-align:center}
+.free .big{font-size:44px;font-weight:800}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";color:var(--wine2);font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--muted);margin-top:10px;font-size:15px}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:14px;text-align:center}
+.float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:30px;box-shadow:0 8px 24px rgba(0,0,0,.4);z-index:20;text-decoration:none}
+@media(max-width:860px){.grid,.steps{grid-template-columns:1fr}.free{grid-template-columns:1fr;padding:28px}}
+@media(max-width:600px){
+  .wrap{padding:0 16px}
+  .hero{padding:48px 0 40px}
+  section{padding:46px 0}
+  .hero .acts .btn{width:100%}
+  header .btn span{display:none}
+  .demo-top{flex-direction:column;align-items:flex-start}
+  .toggle{width:100%}.toggle button{flex:1}
+  .free .btn{width:100%}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo"><div class="shield">&lt;/&gt;</div>AutoDev</div>
+    <!-- TROCAR_NUMERO: troque TROCAR_NUMERO pelo seu WhatsApp com 55 e DDD, só números (ex: 5511999998888) -->
+    <a class="btn sm" href="https://wa.me/TROCAR_NUMERO?text=Oi!%20Vi%20a%20p%C3%A1gina%20da%20classifica%C3%A7%C3%A3o%20de%20extratos%20e%20quero%20saber%20mais." target="_blank"><i class="ph ph-whatsapp-logo"></i><span>Falar no WhatsApp</span></a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="tag"><i class="ph ph-calculator"></i> Para escritórios de contabilidade</div>
+    <h1>Você manda o extrato. Eu devolvo <em>cada linha classificada</em>, pronta pra importar.</h1>
+    <p class="lead">Débito e crédito pela conta do seu plano de contas, numa planilha conferível e num arquivo pra importar no Domínio. Sua equipe deixa de digitar extrato e só revisa.</p>
+    <div class="acts">
+      <a class="btn" href="https://wa.me/TROCAR_NUMERO?text=Oi!%20Quero%20fazer%20o%20teste%20gr%C3%A1tis%20com%20um%20m%C3%AAs%20de%20extrato." target="_blank"><i class="ph-fill ph-whatsapp-logo"></i> Quero o teste grátis</a>
+      <a class="btn ghost" href="#exemplo"><i class="ph ph-eye"></i> Ver um exemplo</a>
+    </div>
+    <div class="chips">
+      <span><i class="ph-fill ph-check-circle"></i> Primeiro mês grátis</span>
+      <span><i class="ph-fill ph-check-circle"></i> Usa o seu plano de contas</span>
+      <span><i class="ph-fill ph-check-circle"></i> Linhas duvidosas vêm marcadas</span>
+    </div>
+  </div>
+</div>
+
+<section id="exemplo">
+  <div class="wrap">
+    <h2>Antes e depois</h2>
+    <p class="sub">Um pedaço de extrato de uma empresa de exemplo. Toque em "Depois" pra ver como ele volta pra você.</p>
+
+    <div class="demo">
+      <div class="demo-top">
+        <div><b>Padaria Exemplo Ltda</b><br><small>Banco Exemplo · setembro · dados fictícios</small></div>
+        <div class="toggle">
+          <button class="on" data-p="antes">Antes</button>
+          <button data-p="depois">Depois</button>
+        </div>
+      </div>
+
+      <div class="pane on" id="antes">
+<div class="raw"><span class="h">DATA   HISTÓRICO                          VALOR        </span>
+02/09  PIX RECEBIDO MARIA S              350,00 C
+03/09  PAGTO BOLETO ENERGIA              412,37 D
+05/09  TAR PACOTE SERVICOS                59,90 D
+05/09  PIX ENVIADO TRIGO BOM LTDA      2.180,00 D
+08/09  VENDAS CARTAO CREDITO           4.912,55 C
+10/09  PAGTO DAS SIMPLES NACIONAL      1.034,22 D
+12/09  TED SALARIO JOAO P              1.850,00 D
+15/09  RESGATE APLICACAO               3.000,00 C
+18/09  PIX RECEBIDO J. P. SILVA          780,00 C</div>
+      </div>
+
+      <div class="pane" id="depois">
+        <table>
+          <thead><tr><th>Data</th><th>Histórico</th><th>Débito</th><th>Crédito</th><th style="text-align:right">Valor</th></tr></thead>
+          <tbody>
+            <tr><td>02/09</td><td>Recebimento via Pix de Maria S.</td><td>Banco conta movimento<span class="c">1.1.1.02.001</span></td><td>Receita de vendas<span class="c">3.1.1.01.001</span></td><td class="v">350,00</td></tr>
+            <tr><td>03/09</td><td>Pagamento conta de energia</td><td>Energia elétrica<span class="c">4.2.1.03.002</span></td><td>Banco conta movimento<span class="c">1.1.1.02.001</span></td><td class="v">412,37</td></tr>
+            <tr><td>05/09</td><td>Tarifa do pacote de serviços</td><td>Tarifas bancárias<span class="c">4.3.1.01.004</span></td><td>Banco conta movimento<span class="c">1.1.1.02.001</span></td><td class="v">59,90</td></tr>
+            <tr><td>05/09</td><td>Pagamento ao fornecedor Trigo Bom Ltda</td><td>Fornecedores<span class="c">2.1.1.01.001</span></td><td>Banco conta movimento<span class="c">1.1.1.02.001</span></td><td class="v">2.180,00</td></tr>
+            <tr><td>08/09</td><td>Repasse de vendas no cartão de crédito</td><td>Banco conta movimento<span class="c">1.1.1.02.001</span></td><td>Cartões a receber<span class="c">1.1.2.03.001</span></td><td class="v">4.912,55</td></tr>
+            <tr><td>10/09</td><td>Pagamento do DAS do Simples Nacional</td><td>Simples Nacional a recolher<span class="c">2.1.3.01.001</span></td><td>Banco conta movimento<span class="c">1.1.1.02.001</span></td><td class="v">1.034,22</td></tr>
+            <tr><td>12/09</td><td>Pagamento de salário de João P.</td><td>Salários a pagar<span class="c">2.1.2.01.001</span></td><td>Banco conta movimento<span class="c">1.1.1.02.001</span></td><td class="v">1.850,00</td></tr>
+            <tr><td>15/09</td><td>Resgate de aplicação financeira</td><td>Banco conta movimento<span class="c">1.1.1.02.001</span></td><td>Aplicações financeiras<span class="c">1.1.1.03.001</span></td><td class="v">3.000,00</td></tr>
+            <tr class="chk"><td>18/09</td><td>Pix recebido de J. P. Silva<br><span class="pill">Pra você conferir: venda ou sócio?</span></td><td>Banco conta movimento<span class="c">1.1.1.02.001</span></td><td>A definir<span class="c">pergunta enviada</span></td><td class="v">780,00</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="demo-foot">
+        <span><b>9</b> linhas no extrato</span>
+        <span><b>8</b> classificadas</span>
+        <span><b>1</b> marcada pra conferir</span>
+        <span>Entrega: <b>planilha + arquivo pra importar</b></span>
+      </div>
+    </div>
+    <p class="note">Empresa, nomes, valores e contas são inventados, só pra mostrar o formato. No trabalho de verdade uso as contas do plano de contas do seu cliente.</p>
+  </div>
+</section>
+
+<section style="background:var(--bg2)">
+  <div class="wrap">
+    <h2>O que você recebe</h2>
+    <p class="sub">Tudo no formato que o seu escritório já usa.</p>
+    <div class="grid">
+      <div class="card"><i class="ph ph-table"></i><h3>Planilha conferível</h3><p>Cada linha do extrato com data, histórico, conta de débito e de crédito. Fácil de revisar antes de importar.</p></div>
+      <div class="card"><i class="ph ph-file-arrow-up"></i><h3>Arquivo pra importar</h3><p>Arquivo de lançamentos pronto pro Domínio. Usa outro sistema? Me fala qual e eu vejo o formato.</p></div>
+      <div class="card"><i class="ph ph-flag"></i><h3>Dúvidas separadas</h3><p>O que não dá pra saber só pelo extrato vem marcado, com a pergunta escrita. Nada é chutado.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <p class="sub">Sem sistema novo pra aprender. É tudo pelo WhatsApp ou e-mail.</p>
+    <div class="steps">
+      <div class="step"><h3>Você manda</h3><p>O extrato do mês (PDF ou planilha do banco) e o plano de contas da empresa.</p></div>
+      <div class="step"><h3>Eu classifico</h3><p>Cada linha vai pra conta certa. O que se repete todo mês eu guardo, então do segundo mês em diante fica mais rápido.</p></div>
+      <div class="step"><h3>Você revisa</h3><p>Recebe a planilha e o arquivo em até 2 dias úteis. Confere, responde as dúvidas e importa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="free">
+      <div>
+        <h2>Teste com um mês de extrato, de graça</h2>
+        <p style="color:#e6dadd">Escolhe uma empresa que dá trabalho todo mês e me manda um mês de extrato. Você só decide depois de ver o resultado.</p>
+        <ul>
+          <li><i class="ph-fill ph-check-circle"></i> Sem compromisso e sem contrato no teste</li>
+          <li><i class="ph-fill ph-check-circle"></i> Você vê o tempo que a sua equipe economiza</li>
+          <li><i class="ph-fill ph-check-circle"></i> Se não servir, é só me falar</li>
+        </ul>
+      </div>
+      <div class="box">
+        <div class="big">1 mês</div>
+        <p style="color:#e6dadd;margin-bottom:18px">de extrato classificado grátis</p>
+        <a class="btn" href="https://wa.me/TROCAR_NUMERO?text=Oi!%20Quero%20fazer%20o%20teste%20gr%C3%A1tis%20com%20um%20m%C3%AAs%20de%20extrato." target="_blank"><i class="ph-fill ph-whatsapp-logo"></i> Começar o teste</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <h2>Perguntas comuns</h2>
+    <p class="sub">&nbsp;</p>
+    <details><summary>E o sigilo dos dados do meu cliente?</summary><p>Os extratos ficam só comigo, não são repassados pra ninguém e eu apago os arquivos depois da entrega, se você preferir. Se quiser, assino um termo de confidencialidade.</p></details>
+    <details><summary>Preciso usar algum sistema novo?</summary><p>Não. Você manda os arquivos pelo WhatsApp ou e-mail e recebe de volta a planilha e o arquivo pra importar no sistema que já usa.</p></details>
+    <details><summary>E se uma linha não der pra classificar?</summary><p>Ela vem marcada na planilha com a pergunta. Você responde e eu ajusto, sem custo extra.</p></details>
+    <details><summary>Atende quantas empresas?</summary><p>Pode começar com uma só. Se gostar, vai mandando as outras.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">AutoDev · Classificação de extratos para escritórios de contabilidade · São Paulo<br>Exemplo com dados fictícios</div>
+</footer>
+
+<a class="float" href="https://wa.me/TROCAR_NUMERO?text=Oi!%20Vi%20a%20p%C3%A1gina%20da%20classifica%C3%A7%C3%A3o%20de%20extratos%20e%20quero%20saber%20mais." target="_blank" aria-label="WhatsApp"><i class="ph-fill ph-whatsapp-logo"></i></a>
+
+<script>
+document.querySelectorAll('.toggle button').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.toggle button').forEach(function(x){x.classList.toggle('on',x===b)});
+    document.querySelectorAll('.pane').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});
+  });
+});
+</script>
+</body>
+</html>
