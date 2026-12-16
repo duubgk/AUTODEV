@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Barbearia Del Grais | Jardim Maria Duarte</title>
+<meta name="description" content="Barbearia nota 5.0 no Google. Degradê, barba e acabamento na Rua Caratuba, 90. Escolha o horário e confirme pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#e10600;--led:#f5f7ff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#050505;color:#eaeaea;font-family:'Space Grotesk',sans-serif}
+.stripe{height:10px;background:repeating-linear-gradient(-45deg,var(--red) 0 18px,#fff 18px 36px,#0a2a8a 36px 54px,#fff 54px 72px);background-size:200% 100%;animation:mv 6s linear infinite}
+@keyframes mv{to{background-position:100% 0}}
+.hero{min-height:92vh;display:grid;place-items:center;text-align:center;padding:60px 20px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1494873446894-adbfecfc407a?auto=format&fit=crop&w=1600&q=60') center/cover;opacity:.28}
+.ledbox{position:relative;border:3px solid var(--led);border-radius:24px;padding:50px 6vw;box-shadow:0 0 12px #fff,0 0 40px rgba(255,255,255,.5),inset 0 0 20px rgba(255,255,255,.25);animation:flick 4s infinite}
+@keyframes flick{0%,92%,100%{opacity:1}93%{opacity:.6}95%{opacity:1}96%{opacity:.7}}
+.hero h1{font-family:Anton;font-size:clamp(54px,10vw,128px);letter-spacing:3px;text-shadow:0 0 18px rgba(255,255,255,.6)}
+.hero h1 span{color:var(--red);text-shadow:0 0 18px rgba(225,6,0,.8)}
+.stars{font-size:20px;margin:14px 0 6px;color:#ffd54a}
+.hero p{color:#bdbdbd;max-width:520px;margin:10px auto 28px;font-size:18px}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:16px 32px;border-radius:12px;font-weight:700;font-size:17px;border:0;cursor:pointer;transition:.2s}
+.btn:hover{transform:scale(1.05);box-shadow:0 0 30px rgba(225,6,0,.7)}
+.ghost{background:transparent;border:2px solid #fff;margin-left:10px}
+section{padding:90px 6vw;max-width:1200px;margin:auto}
+h2{font-family:Anton;font-size:clamp(40px,6vw,64px);letter-spacing:2px;margin-bottom:10px}
+.sub{color:#9a9a9a;margin-bottom:40px}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:2px;background:#222;border-radius:18px;overflow:hidden}
+.item{background:#0d0d0d;padding:30px;display:flex;justify-content:space-between;align-items:center;gap:10px;transition:.2s}
+.item:hover{background:#161616}
+.item h3{font-size:20px}.item small{color:#888}
+.item .p{font-family:Anton;font-size:30px;color:var(--red)}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:10px;margin:18px 0}
+.slots button{background:#111;border:1px solid #333;color:#fff;padding:14px 0;border-radius:10px;font:inherit;cursor:pointer}
+.slots button.on{background:#fff;color:#000;box-shadow:0 0 14px #fff}
+.days{display:flex;gap:10px;flex-wrap:wrap}
+.days button{flex:1;min-width:90px;background:#111;border:1px solid #333;color:#fff;padding:14px;border-radius:10px;font:inherit;cursor:pointer}
+.days button.on{border-color:var(--red);background:#2a0000}
+select,input{width:100%;padding:15px;background:#111;color:#fff;border:1px solid #333;border-radius:10px;font:inherit;margin-top:8px}
+.box{background:#0b0b0b;border:1px solid #222;border-radius:20px;padding:30px}
+.gal{display:grid;grid-template-columns:2fr 1fr;gap:14px;margin-top:20px}
+.gal div{border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#1a1a1a,#330000);min-height:260px;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.ig{position:absolute;bottom:12px;left:12px;background:rgba(0,0,0,.7);padding:6px 12px;border-radius:99px;font-size:13px}
+footer{text-align:center;padding:40px;color:#777;font-size:13px}
+.float{position:fixed;right:20px;bottom:20px;background:#25d366;color:#fff;padding:14px 20px;border-radius:99px;font-weight:700;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.5);z-index:9}
+@media(max-width:700px){.gal{grid-template-columns:1fr}.ghost{margin:12px 0 0}}
+</style>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>.ph,.ph-fill{vertical-align:-0.12em}</style>
+</head>
+<body>
+<div class="stripe"></div>
+<header class="hero">
+  <div class="ledbox">
+    <h1>DEL <span>GRAIS</span></h1>
+    <div class="stars">★★★★★ <b style="color:#fff">5.0</b> <span style="color:#aaa;font-size:15px">· 44 avaliações no Google</span></div>
+    <p>Barbearia no Jardim Maria Duarte. Degradê no capricho, barba desenhada e um ambiente que você vai querer voltar.</p>
+    <a class="btn" href="#horario">Escolher meu horário</a><a class="btn ghost" href="#servicos">Ver serviços</a>
+  </div>
+</header>
+<div class="stripe"></div>
+
+<section id="servicos">
+  <h2>CARDÁPIO</h2>
+  <p class="sub">Valores de exemplo. O dono define os preços reais.</p>
+  <div class="menu">
+    <div class="item"><div><h3>Corte degradê</h3><small>Navalhado e finalizado</small></div><div class="p">R$40</div></div>
+    <div class="item"><div><h3>Barba completa</h3><small>Toalha quente + óleo</small></div><div class="p">R$30</div></div>
+    <div class="item"><div><h3>Corte + barba</h3><small>Combo mais pedido</small></div><div class="p">R$60</div></div>
+    <div class="item"><div><h3>Pigmentação</h3><small>Disfarce de falhas</small></div><div class="p">R$25</div></div>
+    <div class="item"><div><h3>Sobrancelha</h3><small>Na navalha</small></div><div class="p">R$10</div></div>
+    <div class="item"><div><h3>Luzes / platinado</h3><small>Consulte</small></div><div class="p">+</div></div>
+  </div>
+</section>
+
+<section id="horario">
+  <h2>RESERVE SEU HORÁRIO</h2>
+  <p class="sub">Escolha o dia e a hora. A mensagem já vai pronta pro WhatsApp da barbearia.</p>
+  <div class="box">
+    <b>1. Dia</b>
+    <div class="days" id="days"></div>
+    <br><b>2. Horário</b>
+    <div class="slots" id="slots"></div>
+    <b>3. Serviço e nome</b>
+    <select id="srv"><option>Corte degradê</option><option>Barba completa</option><option>Corte + barba</option><option>Pigmentação</option><option>Sobrancelha</option></select>
+    <input id="nome" placeholder="Seu nome">
+    <br><br><button class="btn" onclick="send()">Confirmar pelo WhatsApp</button>
+  </div>
+</section>
+
+<section>
+  <h2>O AMBIENTE</h2>
+  <p class="sub">Luz de LED, parede preta e muito estilo.</p>
+  <div class="gal">
+    <!-- TROCAR: fotos reais da barbearia (Google Maps / dono) -->
+    <div><img src="https://images.unsplash.com/photo-1672642150228-3fcd5826ec26?auto=format&fit=crop&w=1000&q=70" alt="Corte na barbearia" onerror="this.remove()"><span class="ig">foto ilustrativa</span></div>
+    <div><img src="https://images.unsplash.com/photo-1621645582931-d1d3e6564943?auto=format&fit=crop&w=700&q=70" alt="Cadeira de barbeiro" onerror="this.remove()"><span class="ig">foto ilustrativa</span></div>
+  </div>
+  <p style="margin-top:30px;color:#aaa"><i class="ph-fill ph-map-pin"></i> Rua Caratuba, 90 – Jardim Maria Duarte, São Paulo</p>
+</section>
+
+<footer>Barbearia Del Grais · (11) 99382-0526<br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash)</footer>
+<a class="float" href="https://wa.me/5511993820526">WhatsApp</a>
+<script>
+const W='5511993820526';let dia,hora;
+const dn=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];const D=document.getElementById('days');
+for(let i=0;i<5;i++){const d=new Date();d.setDate(d.getDate()+i);const b=document.createElement('button');b.textContent=(i==0?'Hoje':i==1?'Amanhã':dn[d.getDay()])+' '+d.getDate()+'/'+(d.getMonth()+1);b.onclick=()=>{[...D.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');dia=b.textContent};D.appendChild(b)}
+const S=document.getElementById('slots');
+['09:00','10:00','11:00','13:00','14:00','15:00','16:00','17:00','18:00','19:00'].forEach(h=>{const b=document.createElement('button');b.textContent=h;b.onclick=()=>{[...S.children].forEach(x=>x.classList.remove('on'));b.classList.add('on');hora=h};S.appendChild(b)});
+function send(){if(!dia||!hora){alert('Escolha o dia e o horário');return}
+const t=`Olá! Vi o site da Del Grais e quero reservar:\n${document.getElementById('srv').value}\n${dia} às ${hora}\nNome: ${document.getElementById('nome').value||'-'}`;
+window.open('https://wa.me/'+W+'?text='+encodeURIComponent(t),'_blank')}
+</script>
+</body>
+</html>

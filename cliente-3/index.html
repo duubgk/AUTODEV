@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lopes Barbearia | Estrada dos Mirandas, 1108</title>
+<meta name="description" content="Barbearia clássica no Jardim Maria Duarte. Nota 5.0 no Google, aceita Pix e atende por ordem de chegada.">
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Courier+Prime:wght@400;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4ead6;--red:#9b1c1c;--wood:#4b2e1a;--ink:#231a12}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:Lora,serif;background-image:radial-gradient(rgba(0,0,0,.04) 1px,transparent 1px);background-size:6px 6px}
+header{background:var(--wood);color:var(--paper);text-align:center;padding:16px;font-family:'Courier Prime';letter-spacing:3px;font-size:13px}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:88vh}
+.hero .txt{padding:8vw 6vw;display:flex;flex-direction:column;justify-content:center}
+.est{font-family:'Courier Prime';color:var(--red);letter-spacing:4px;font-weight:700}
+h1{font-family:'Abril Fatface';font-size:clamp(56px,8vw,112px);line-height:.95;margin:16px 0}
+h1 i{color:var(--red);font-style:normal}
+.hero p{font-size:19px;max-width:460px;margin-bottom:30px}
+.pole{width:34px;height:140px;border-radius:17px;border:4px solid #c9a35a;background:repeating-linear-gradient(45deg,var(--red) 0 14px,#fff 14px 28px,#1d3c8f 28px 42px,#fff 42px 56px);background-size:100% 200%;animation:pole 3s linear infinite;margin-bottom:24px}
+@keyframes pole{to{background-position:0 100%}}
+.img{background:linear-gradient(160deg,var(--wood),var(--red));position:relative;overflow:hidden}
+.img img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;filter:sepia(.25)}
+.btn{display:inline-block;background:var(--red);color:var(--paper);padding:16px 30px;font-family:'Courier Prime';font-weight:700;text-decoration:none;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);transition:.15s;cursor:pointer;font-size:16px}
+.btn:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
+.badges{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.badges span{border:2px dashed var(--ink);padding:8px 14px;font-family:'Courier Prime';font-size:14px}
+section{padding:90px 6vw}
+h2{font-family:'Abril Fatface';font-size:clamp(40px,6vw,70px);text-align:center;margin-bottom:40px}
+.board{max-width:760px;margin:auto;background:#2b2b2b;color:#f1f1f1;border:18px solid var(--wood);border-radius:6px;padding:40px;box-shadow:0 20px 40px rgba(0,0,0,.3);font-family:'Courier Prime'}
+.board h3{text-align:center;font-size:26px;letter-spacing:4px;margin-bottom:24px;color:#f6d77a}
+.row{display:flex;align-items:baseline;gap:10px;font-size:20px;margin:14px 0}
+.row .dots{flex:1;border-bottom:2px dotted #888}
+.note{text-align:center;color:#aaa;font-size:13px;margin-top:20px}
+.ticket{max-width:520px;margin:auto;background:#fff;border:2px solid var(--ink);padding:34px;position:relative;font-family:'Courier Prime'}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:30px;height:30px;border-radius:50%;background:var(--paper);border:2px solid var(--ink)}
+.ticket::before{left:-17px}.ticket::after{right:-17px}
+.ticket h3{text-align:center;font-size:22px;border-bottom:2px dashed var(--ink);padding-bottom:14px;margin-bottom:18px}
+.ticket label{display:block;margin:12px 0 4px;font-weight:700}
+.ticket select,.ticket input{width:100%;padding:12px;border:2px solid var(--ink);font:inherit;background:var(--paper)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1000px;margin:auto;text-align:center}
+.three div{border:2px solid var(--ink);padding:28px;background:#fffaf0}
+.three b{display:block;font-family:'Abril Fatface';font-size:24px;margin:8px 0;color:var(--red)}
+footer{background:var(--wood);color:var(--paper);text-align:center;padding:40px;font-family:'Courier Prime';font-size:13px}
+footer a{color:#f6d77a}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.img{min-height:340px}.three{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>.ph,.ph-fill{vertical-align:-0.12em}</style>
+</head>
+<body>
+<header>✦ BARBEARIA TRADICIONAL · JARDIM MARIA DUARTE · SÃO PAULO ✦</header>
+<div class="hero">
+  <div class="txt">
+    <div class="pole"></div>
+    <div class="est">— DESDE O BAIRRO, PRO BAIRRO —</div>
+    <h1>Lopes <i>Barbearia</i></h1>
+    <p>Corte clássico, barba na toalha quente e aquele papo bom. Chegou, sentou, saiu na régua.</p>
+    <div><a class="btn" href="#comanda">Garantir meu horário</a></div>
+    <div class="badges"><span>★ 5.0 no Google (37)</span><span>Aceita Pix</span><span>Sem hora marcada também</span></div>
+  </div>
+  <div class="img">
+    <!-- TROCAR: foto real da barbearia (parede de tijolinho e cadeiras vermelhas) -->
+    <img src="https://images.unsplash.com/photo-1675599193990-33d71150902b?auto=format&fit=crop&w=1000&q=70" alt="Barbearia com parede de tijolos" onerror="this.remove()">
+  </div>
+</div>
+
+<section>
+  <h2>A Tabela da Casa</h2>
+  <div class="board">
+    <h3>~ SERVIÇOS ~</h3>
+    <div class="row">Corte tradicional<span class="dots"></span>R$ 35</div>
+    <div class="row">Degradê / navalhado<span class="dots"></span>R$ 40</div>
+    <div class="row">Barba toalha quente<span class="dots"></span>R$ 30</div>
+    <div class="row">Corte + barba<span class="dots"></span>R$ 60</div>
+    <div class="row">Corte infantil<span class="dots"></span>R$ 30</div>
+    <div class="row">Sobrancelha<span class="dots"></span>R$ 10</div>
+    <div class="note">valores de exemplo · o dono define os preços reais</div>
+  </div>
+</section>
+
+<section id="comanda">
+  <h2>Sua Comanda</h2>
+  <form class="ticket" onsubmit="return zap(this)">
+    <h3>LOPES BARBEARIA · Nº 1108</h3>
+    <label>Nome</label><input name="n" required>
+    <label>Serviço</label><select name="s"><option>Corte tradicional</option><option>Degradê / navalhado</option><option>Barba toalha quente</option><option>Corte + barba</option><option>Corte infantil</option></select>
+    <label>Quando</label><select name="d"><option>Hoje</option><option>Amanhã</option><option>Sábado</option><option>Outro dia</option></select>
+    <label>Tem foto do corte que quer?</label><select name="f"><option>Não, confio no barbeiro</option><option>Sim, vou mandar no WhatsApp</option></select>
+    <br><button class="btn" style="width:100%">Enviar comanda pelo WhatsApp</button>
+  </form>
+</section>
+
+<section style="padding-top:0">
+  <div class="three">
+    <div><i class="ph ph-scissors"></i><b>Tradição</b>Corte bem feito, do jeito clássico.</div>
+    <div><i class="ph ph-armchair"></i><b>Ambiente</b>Tijolinho, madeira e cadeira de barbeiro de verdade.</div>
+    <div><i class="ph ph-map-pin"></i><b>Perto de você</b>Estr. dos Mirandas, 1108 – Jd. Maria Duarte.</div>
+  </div>
+</section>
+
+<footer>Lopes Barbearia · (11) 94799-7137 · <a href="https://www.instagram.com/lopesbarbearia1108/">@lopesbarbearia1108</a><br><br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash)</footer>
+<script>
+function zap(f){const d=new FormData(f);const t=`Olá! Comanda pelo site\nNome: ${d.get('n')}\nServiço: ${d.get('s')}\nQuando: ${d.get('d')}\nFoto de referência: ${d.get('f')}`;window.open('https://wa.me/5511947997137?text='+encodeURIComponent(t),'_blank');return false}
+</script>
+</body>
+</html>

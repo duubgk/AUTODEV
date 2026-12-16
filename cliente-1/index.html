@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leo Cabeleireiro Barber Shop | Barbearia no Jardim Nossa Senhora</title>
+<meta name="description" content="Corte, degradê, barba e sobrancelha na Rua Taboas, 82. Agende pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1d1d20;--panel:#2a2a2f;--pink:#ff2f7a;--txt:#f2f2f2;--mut:#a7a7ae}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,sans-serif;background:var(--bg);color:var(--txt);overflow-x:hidden}
+a{color:inherit}
+.bebas{font-family:'Bebas Neue',sans-serif;letter-spacing:1px}
+nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:rgba(29,29,32,.85);backdrop-filter:blur(8px);z-index:10}
+nav b{font-family:'Bebas Neue';font-size:26px}nav b span{color:var(--pink)}
+.btn{display:inline-block;background:var(--pink);color:#fff;padding:14px 26px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-size:16px;box-shadow:0 0 0 0 rgba(255,47,122,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 16px rgba(255,47,122,0)}100%{box-shadow:0 0 0 0 rgba(255,47,122,0)}}
+.hero{min-height:100vh;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:4vw;padding:110px 5vw 60px;position:relative}
+.hero h1{font-family:'Bebas Neue';font-size:clamp(64px,11vw,150px);line-height:.85}
+.hero h1 em{font-style:normal;color:var(--pink);display:block;-webkit-text-stroke:2px var(--pink);color:transparent}
+.hero p{color:var(--mut);font-size:18px;margin:22px 0 30px;max-width:440px}
+.photo{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#ff2f7a,#3a3a44);transform:rotate(3deg);box-shadow:20px 20px 0 var(--pink)}
+.photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(.3) contrast(1.1)}
+.tag{position:absolute;left:-20px;bottom:40px;background:#fff;color:#111;padding:12px 18px;font-weight:800;transform:rotate(-6deg);border-radius:6px}
+.strip{background:var(--pink);padding:14px 0;overflow:hidden;white-space:nowrap;transform:rotate(-2deg);margin:20px -10px}
+.strip div{display:inline-block;font-family:'Bebas Neue';font-size:34px;animation:roll 18s linear infinite}
+@keyframes roll{to{transform:translateX(-50%)}}
+section{padding:90px 5vw}
+h2{font-family:'Bebas Neue';font-size:clamp(44px,7vw,80px);margin-bottom:30px}h2 span{color:var(--pink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:var(--panel);border-radius:16px;padding:26px;border:1px solid #3a3a42;transition:.25s}
+.card:hover{transform:translateY(-6px);border-color:var(--pink)}
+.card h3{font-size:20px;margin-bottom:6px}.card .p{font-family:'Bebas Neue';font-size:40px;color:var(--pink)}
+.card small{color:var(--mut)}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:var(--panel);padding:30px;border-radius:20px;display:grid;gap:14px}
+label{font-weight:600;font-size:14px;color:var(--mut)}
+select,input{width:100%;padding:14px;border-radius:10px;border:1px solid #444;background:#1d1d20;color:#fff;font-size:16px}
+.steps li{list-style:none;display:flex;gap:16px;margin-bottom:22px;font-size:18px}
+.steps b{font-family:'Bebas Neue';font-size:36px;color:var(--pink);line-height:1}
+.map{border-radius:20px;overflow:hidden;height:320px;border:3px solid var(--pink)}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(1) invert(.9)}
+footer{padding:40px 5vw;text-align:center;color:var(--mut);font-size:13px;border-top:1px solid #333}
+.float{position:fixed;right:20px;bottom:20px;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+@media(max-width:800px){.hero,.book{grid-template-columns:1fr}.photo{max-width:380px;margin:auto}}
+</style>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>.ph,.ph-fill{vertical-align:-0.12em}</style>
+</head>
+<body>
+<nav><b>LEO <span>BARBER</span></b><a class="btn" style="padding:10px 18px;animation:none" href="#agendar">Agendar</a></nav>
+
+<header class="hero">
+  <div>
+    <h1>Seu corte <em>na régua.</em></h1>
+    <p>Degradê, barba e sobrancelha no Jardim Nossa Senhora. Escolha o serviço, mande no WhatsApp e já sai com horário marcado.</p>
+    <a class="btn" href="#agendar">Quero agendar agora</a>
+  </div>
+  <div class="photo">
+    <!-- TROCAR: foto real do Leo cortando (pedir ao dono) -->
+    <img src="https://images.unsplash.com/photo-1634480257305-7f4ca3582e6a?auto=format&fit=crop&w=900&q=70" alt="Barbeiro fazendo corte" onerror="this.remove()">
+    <div class="tag"><i class="ph-fill ph-map-pin"></i> Rua Taboas, 82</div>
+  </div>
+</header>
+
+<div class="strip"><div>DEGRADÊ <i class="ph-fill ph-scissors"></i> BARBA <i class="ph-fill ph-scissors"></i> SOBRANCELHA <i class="ph-fill ph-scissors"></i> CORTE INFANTIL <i class="ph-fill ph-scissors"></i> PEZINHO <i class="ph-fill ph-scissors"></i> DEGRADÊ <i class="ph-fill ph-scissors"></i> BARBA <i class="ph-fill ph-scissors"></i> SOBRANCELHA <i class="ph-fill ph-scissors"></i> CORTE INFANTIL <i class="ph-fill ph-scissors"></i> PEZINHO <i class="ph-fill ph-scissors"></i>&nbsp;</div></div>
+
+<section id="servicos">
+  <h2>Serviços <span>&</span> valores</h2>
+  <div class="cards">
+    <div class="card"><h3>Corte degradê</h3><div class="p">R$ 35</div><small>Máquina + tesoura, acabamento na navalha</small></div>
+    <div class="card"><h3>Barba</h3><div class="p">R$ 25</div><small>Toalha quente e alinhamento</small></div>
+    <div class="card"><h3>Corte + barba</h3><div class="p">R$ 55</div><small>O combo mais pedido</small></div>
+    <div class="card"><h3>Sobrancelha</h3><div class="p">R$ 10</div><small>Na navalha ou pinça</small></div>
+  </div>
+  <p style="color:var(--mut);margin-top:16px;font-size:13px">* Valores de exemplo. O dono define os preços reais.</p>
+</section>
+
+<section id="agendar" style="background:#18181b">
+  <h2>Agende em <span>30 segundos</span></h2>
+  <div class="book">
+    <ol class="steps">
+      <li><b>1</b>Escolha o serviço e o dia</li>
+      <li><b>2</b>Toque em "Mandar no WhatsApp"</li>
+      <li><b>3</b>O Leo confirma seu horário</li>
+    </ol>
+    <form onsubmit="return zap(this)">
+      <label>Seu nome<input name="n" required placeholder="Ex: Lucas"></label>
+      <label>Serviço<select name="s"><option>Corte degradê</option><option>Barba</option><option>Corte + barba</option><option>Sobrancelha</option><option>Corte infantil</option></select></label>
+      <label>Dia<select name="d"><option>Hoje</option><option>Amanhã</option><option>Sábado</option><option>Outro dia</option></select></label>
+      <label>Período<select name="h"><option>Manhã</option><option>Tarde</option><option>Noite</option></select></label>
+      <button class="btn" style="animation:none">Mandar no WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section id="onde">
+  <h2>Onde <span>fica</span></h2>
+  <p style="margin-bottom:20px;color:var(--mut)">Rua Taboas, 82 – Jardim Nossa Senhora (Olaria), São Paulo</p>
+  <div class="map"><iframe loading="lazy" src="https://www.google.com/maps?q=Rua+Taboas,+82,+S%C3%A3o+Paulo&output=embed"></iframe></div>
+</section>
+
+<footer>Leo Cabeleireiro Barber Shop · (11) 94820-8760<br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash)</footer>
+<a class="float" href="https://wa.me/5511948208760" aria-label="WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+<script>
+function zap(f){const d=new FormData(f);const t=`Olá, Leo! Vi o site e quero agendar.\nNome: ${d.get('n')}\nServiço: ${d.get('s')}\nDia: ${d.get('d')} (${d.get('h')})`;window.open('https://wa.me/5511948208760?text='+encodeURIComponent(t),'_blank');return false}
+</script>
+</body>
+</html>

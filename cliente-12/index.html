@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fernanda Torres Nail Designer | Vila Andrade</title>
+<meta name="description" content="Nail designer no Terraço Empresarial Jardim Sul. Alongamento, nail art e esmaltação em gel. Nota 5.0 com 81 avaliações.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,600;1,500&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b0b0f;--silver:#d9dbe3;--pearl:#ffffff;--lilac:#e9e4ff;--acc:#9b8cff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Outfit,sans-serif;background:var(--pearl);color:var(--ink);font-weight:300}
+h1,h2,h3{font-family:'Bodoni Moda',serif;font-weight:600}
+.glit{background:radial-gradient(circle at 20% 30%,#fff 0 1px,transparent 2px),radial-gradient(circle at 70% 60%,#fff 0 1px,transparent 2px),radial-gradient(circle at 40% 80%,#fff 0 1.5px,transparent 2.5px),radial-gradient(circle at 85% 20%,#fff 0 1px,transparent 2px),linear-gradient(135deg,#1a1a22,#000);background-size:60px 60px,80px 80px,100px 100px,70px 70px,auto;color:#fff}
+.hero{min-height:94vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding:40px 6vw;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.12) 45%,transparent 60%);animation:sh 5s infinite;pointer-events:none}
+@keyframes sh{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.tag{display:inline-block;border:1px solid rgba(255,255,255,.4);border-radius:30px;padding:8px 18px;font-size:13px;letter-spacing:2px;margin-bottom:24px}
+.hero h1{font-size:clamp(54px,8vw,118px);line-height:.95}
+.hero h1 i{font-style:italic;font-weight:500;background:linear-gradient(90deg,#fff,var(--silver),var(--acc),#fff);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200%;animation:gl 4s linear infinite}
+@keyframes gl{to{background-position:200%}}
+.hero p{font-size:19px;margin:24px 0 34px;max-width:440px;opacity:.85;line-height:1.6}
+.btn{display:inline-block;background:#fff;color:var(--ink);padding:18px 36px;border-radius:60px;text-decoration:none;font-weight:700;letter-spacing:1px;border:0;cursor:pointer;font-family:inherit;font-size:15px;box-shadow:0 0 0 0 rgba(255,255,255,.6);animation:pu 2.4s infinite}
+@keyframes pu{70%{box-shadow:0 0 0 16px rgba(255,255,255,0)}}
+.hands{position:relative;height:560px}
+.nail{position:absolute;border-radius:200px 200px 30px 30px;overflow:hidden;background:linear-gradient(160deg,var(--silver),#8c8fa3);border:2px solid rgba(255,255,255,.3)}
+.nail img{width:100%;height:100%;object-fit:cover}
+.n1{width:58%;height:88%;right:0;top:4%}.n2{width:40%;height:56%;left:2%;bottom:0}
+.rate{position:absolute;left:8%;top:10%;background:#fff;color:var(--ink);padding:14px 20px;border-radius:20px;font-weight:700;z-index:2}
+section{padding:100px 6vw}
+.hd{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:46px;flex-wrap:wrap}
+.hd h2{font-size:clamp(40px,6vw,80px);line-height:.95}.hd h2 i{font-weight:500;color:var(--acc)}
+.hd p{max-width:380px;line-height:1.6}
+.arts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.art{border-radius:24px;overflow:hidden;cursor:pointer;position:relative;aspect-ratio:3/4;border:3px solid transparent;transition:.25s}
+.art.on{border-color:var(--acc);transform:translateY(-6px);box-shadow:0 20px 40px rgba(155,140,255,.3)}
+.art .sw{position:absolute;inset:0}
+.art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.art .nm{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(255,255,255,.92);border-radius:14px;padding:10px 12px;font-weight:500;font-size:14px;display:flex;justify-content:space-between}
+.art.on .nm:after{content:"✓";color:var(--acc);font-weight:700}
+.svc{background:var(--lilac)}
+.tbl{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sc{background:#fff;border-radius:24px;padding:30px;cursor:pointer;border:2px solid transparent}
+.sc.on{border-color:var(--ink)}
+.sc h3{font-size:28px;margin-bottom:8px}.sc p{font-size:15px;opacity:.7;line-height:1.6}.sc b{display:block;margin-top:16px;font-size:20px;font-weight:700}
+.final{text-align:center}
+.final h2{font-size:clamp(40px,6vw,74px);margin-bottom:16px}
+.sum{display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:20px 0 30px}
+.sum span{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);padding:10px 18px;border-radius:30px}
+.final input{padding:16px 22px;border-radius:40px;border:0;font:inherit;width:min(320px,90%);margin:6px}
+footer{background:var(--ink);color:#aaa;text-align:center;padding:36px 20px;font-size:14px;line-height:1.8}
+footer a{color:#fff}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hands{height:400px}.arts{grid-template-columns:1fr 1fr}.tbl{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>.ph,.ph-fill{vertical-align:-0.12em}</style>
+</head>
+<body>
+<header class="hero glit">
+  <div style="position:relative;z-index:1">
+    <div class="tag">NAIL DESIGNER · JARDIM SUL</div>
+    <h1>Unhas que <i>brilham</i> no seu dia.</h1>
+    <p>Alongamento, esmaltação em gel e nail art feitos à mão por Fernanda Torres. Escolha sua arte aqui e mande direto pelo WhatsApp.</p>
+    <a class="btn" href="#arte">Escolher minha nail art</a>
+  </div>
+  <div class="hands">
+    <div class="rate">★ 5.0 · 81 avaliações</div>
+    <!-- TROCAR: fotos reais das unhas (Instagram fetorresnails, ex: as brancas com glitter) -->
+    <div class="nail n1"><img src="https://images.unsplash.com/photo-1754799670312-8e7da8e40ad7?auto=format&fit=crop&w=800&q=70" alt="Nail art" onerror="this.remove()"></div>
+    <div class="nail n2"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=600&q=70" alt="Unhas decoradas" onerror="this.remove()"></div>
+  </div>
+</header>
+
+<section id="arte">
+  <div class="hd"><h2>Escolha sua <i>arte</i></h2><p>Toque na que você gostou. Ela vai junto na mensagem e você pode mandar sua própria referência também.</p></div>
+  <div class="arts" id="arts"></div>
+</section>
+
+<section class="svc">
+  <div class="hd"><h2>Técnica</h2><p>Valores de exemplo, a Fernanda define os preços reais.</p></div>
+  <div class="tbl" id="tbl">
+    <div class="sc on" data-n="Esmaltação em gel"><h3>Esmaltação em gel</h3><p>Brilho que dura semanas, sem descascar.</p><b>R$ 80</b></div>
+    <div class="sc" data-n="Alongamento"><h3>Alongamento</h3><p>Fibra ou molde F1, no formato que você quiser.</p><b>R$ 180</b></div>
+    <div class="sc" data-n="Manutenção"><h3>Manutenção</h3><p>Pra quem já tem alongamento e quer renovar.</p><b>R$ 120</b></div>
+  </div>
+</section>
+
+<section class="final glit">
+  <h2>Pronta pra brilhar?</h2>
+  <div class="sum"><span id="s1">—</span><span id="s2">—</span></div><br>
+  <input id="nm" placeholder="Seu nome"><input id="dt" type="date"><br><br>
+  <button class="btn" onclick="send()">Mandar pro WhatsApp</button>
+  <p style="margin-top:18px;opacity:.6;font-size:13px">Abre o WhatsApp com tudo escrito. Depois é só mandar a foto de referência, se tiver.</p>
+</section>
+<footer>Fernanda Torres Nail Designer · R. Aureliano Guimarães, 150 – Terraço Empresarial Jardim Sul, Vila Andrade, São Paulo<br>(11) 91870-0909 · <a href="https://www.instagram.com/fetorresnails/">@fetorresnails</a><br><small>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash)</small></footer>
+<script>
+const W='5511918700909';
+const A=[['Branca com glitter','linear-gradient(160deg,#fff,#e6e6f0)',null],['Francesinha','linear-gradient(160deg,#fbe9e7,#fff)','1519014816548-bf5fe059798b'],['Vermelho clássico','linear-gradient(160deg,#b3001b,#5a0010)','1457972729786-0411a3b2b626'],['Preto e dourado','linear-gradient(160deg,#111,#c9a34e)','1604654894610-df63bc536371'],['Azul e dourado','linear-gradient(160deg,#1d2b5a,#c9a34e)','1754799670312-8e7da8e40ad7'],['Nude minimalista','linear-gradient(160deg,#e8cfc2,#f6ebe4)',null],['Chrome prata','linear-gradient(160deg,#9aa0ad,#f4f5f8,#8a8f9c)',null],['Minha referência','repeating-linear-gradient(45deg,#e9e4ff 0 14px,#fff 14px 28px)',null]];
+let a=0;
+function draw(){const g=document.getElementById('arts');g.innerHTML='';A.forEach((x,i)=>{const d=document.createElement('div');d.className='art'+(i==a?' on':'');d.innerHTML=`<div class="sw" style="background:${x[1]}"></div>${x[2]?`<img src="https://images.unsplash.com/photo-${x[2]}?auto=format&fit=crop&w=500&q=70" alt="" onerror="this.remove()">`:''}<div class="nm">${x[0]}</div>`;d.onclick=()=>{a=i;draw()};g.appendChild(d)});sync()}
+document.querySelectorAll('.sc').forEach(s=>s.onclick=()=>{document.querySelectorAll('.sc').forEach(x=>x.classList.remove('on'));s.classList.add('on');sync()});
+function sync(){document.getElementById('s1').innerHTML='<i class="ph ph-hand"></i> '+A[a][0];document.getElementById('s2').innerHTML='<i class="ph-fill ph-sparkle"></i> '+document.querySelector('.sc.on').dataset.n}
+function send(){const t=`Oi Fernanda! Vi seu site e quero agendar\nNome: ${document.getElementById('nm').value||'-'}\nTécnica: ${document.querySelector('.sc.on').dataset.n}\nArte: ${A[a][0]}\nDia: ${document.getElementById('dt').value||'a combinar'}`;window.open('https://wa.me/'+W+'?text='+encodeURIComponent(t),'_blank')}
+draw();
+</script>
+</body>
+</html>

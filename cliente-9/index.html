@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pet Store Lipreri | Hotel, banho e táxi dog em Vila Andrade</title>
+<meta name="description" content="Hotelzinho pet, banho e tosa, táxi dog e pet móvel. Mais de 20 anos cuidando dos pets da Vila Andrade.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--terra:#c2573a;--teal:#1f6f6b;--cream:#fbf3e7;--dark:#22201d;--gold:#e8b04a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Work Sans',sans-serif;background:var(--cream);color:var(--dark)}
+h1,h2,h3{font-family:'Playfair Display',serif}
+.top{background:var(--teal);color:#fff;text-align:center;padding:10px;font-size:14px;letter-spacing:1px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 5vw;border-bottom:2px solid var(--dark)}
+.logo{font-family:'Playfair Display';font-weight:900;font-size:28px}.logo small{display:block;font-family:'Work Sans';font-size:11px;letter-spacing:4px;color:var(--terra)}
+nav a{background:var(--terra);color:#fff;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:800}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:76vh}
+.hero .t{padding:6vw 5vw;display:flex;flex-direction:column;justify-content:center}
+.since{display:inline-flex;align-items:center;gap:10px;font-weight:800;color:var(--terra);letter-spacing:2px;font-size:13px;margin-bottom:18px}
+.since:before{content:"";width:40px;height:2px;background:var(--terra)}
+.hero h1{font-size:clamp(46px,6vw,84px);line-height:1}
+.hero h1 i{color:var(--teal)}
+.hero p{font-size:18px;line-height:1.6;margin:22px 0 30px;max-width:480px}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.badges span{border:2px solid var(--dark);border-radius:30px;padding:8px 16px;font-weight:600;font-size:14px}
+.btn{display:inline-block;background:var(--dark);color:#fff;padding:18px 32px;border-radius:6px;text-decoration:none;font-weight:800;border:0;font-family:inherit;font-size:16px;cursor:pointer}
+.btn.t2{background:var(--terra)}
+.hero .img{background:linear-gradient(160deg,var(--gold),var(--terra));position:relative;overflow:hidden}
+.hero .img img{width:100%;height:100%;object-fit:cover}
+.key{position:absolute;bottom:30px;left:30px;background:var(--cream);padding:18px 22px;border-radius:6px;box-shadow:8px 8px 0 var(--dark);font-weight:800}
+.key b{font-family:'Playfair Display';font-size:34px;display:block;color:var(--terra)}
+section{padding:90px 5vw}
+.hd{text-align:center;margin-bottom:50px}.hd small{color:var(--terra);font-weight:800;letter-spacing:3px}
+.hd h2{font-size:clamp(38px,5vw,62px);margin-top:8px}
+.svcs{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:2px solid var(--dark);max-width:1150px;margin:auto}
+.sv{padding:34px 26px;border-right:2px solid var(--dark);background:#fff;transition:.2s}
+.sv:last-child{border-right:0}.sv:hover{background:var(--gold)}
+.sv .e{font-size:40px}.sv h3{font-size:26px;margin:12px 0 10px}.sv p{line-height:1.6;font-size:15px}
+.hotel{background:var(--teal);color:#fff}
+.hotel .hd small{color:var(--gold)}
+.ticket{max-width:900px;margin:auto;background:var(--cream);color:var(--dark);border-radius:14px;display:grid;grid-template-columns:2fr 1fr;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+.ticket .l{padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ticket label{font-size:12px;font-weight:800;letter-spacing:2px;color:var(--terra);display:block;margin-bottom:6px}
+.ticket input,.ticket select{width:100%;padding:14px;border:2px solid var(--dark);border-radius:6px;font:inherit;background:#fff}
+.ticket .full{grid-column:1/-1}
+.ticket .r{background:var(--terra);color:#fff;padding:36px 28px;display:flex;flex-direction:column;justify-content:space-between;border-left:3px dashed var(--cream)}
+.ticket .r h3{font-size:30px}.nights{font-family:'Playfair Display';font-size:64px;line-height:1}
+.ticket .r .btn{background:var(--dark);text-align:center}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px;max-width:1150px;margin:auto;height:420px}
+.gal div{background:linear-gradient(160deg,var(--gold),var(--terra));border-radius:6px;overflow:hidden;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal span{position:absolute;top:12px;left:12px;background:var(--cream);padding:4px 10px;font-size:12px;font-weight:600;border-radius:4px}
+footer{background:var(--dark);color:#ddd;padding:40px 5vw;text-align:center;line-height:1.8;font-size:14px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .img{height:340px}.svcs{grid-template-columns:1fr 1fr}.sv{border-bottom:2px solid var(--dark)}.ticket{grid-template-columns:1fr}.ticket .l{grid-template-columns:1fr}.gal{grid-template-columns:1fr;height:auto}.gal div{height:240px}}
+</style>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>.ph,.ph-fill{vertical-align:-0.12em}</style>
+</head>
+<body>
+<div class="top">Hotelzinho pet · Banho e tosa · Táxi dog · Pet móvel</div>
+<nav><div class="logo">Lipreri<small>PET STORE</small></div><a href="#hotel">Reservar</a></nav>
+<header class="hero">
+  <div class="t">
+    <div class="since">HÁ MAIS DE 20 ANOS NA VILA ANDRADE</div>
+    <h1>Vai viajar? Seu pet fica <i>em casa</i> com a gente.</h1>
+    <p>Hotelzinho, banho e tosa e táxi dog no mesmo lugar. Seu pet é cuidado por quem conhece o bairro e os bichos dele há duas décadas.</p>
+    <div class="badges"><span><i class="ph ph-bed"></i> Hotel pet</span><span><i class="ph ph-taxi"></i> Busca e entrega</span><span><i class="ph ph-van"></i> Banho em casa</span></div>
+    <div><a class="btn t2" href="#hotel">Reservar hospedagem</a> &nbsp; <a class="btn" href="https://wa.me/5511969617919?text=Oi!%20Vi%20o%20site%20e%20quero%20agendar%20um%20banho." target="_blank">Agendar banho</a></div>
+  </div>
+  <div class="img">
+    <!-- TROCAR: foto real de um pet de bandana ou do espaço do hotel -->
+    <img src="https://images.unsplash.com/photo-1782022491533-267c13b410bf?auto=format&fit=crop&w=1000&q=70" alt="Cachorros felizes" onerror="this.remove()">
+    <div class="key"><b>20+</b>anos cuidando de pets</div>
+  </div>
+</header>
+<section>
+  <div class="hd"><small>SERVIÇOS</small><h2>Tudo que seu pet precisa</h2></div>
+  <div class="svcs">
+    <div class="sv"><div class="e"><i class="ph ph-bed"></i></div><h3>Hotelzinho</h3><p>Diárias pra quando você viaja ou trabalha o dia todo. Seu pet com companhia e rotina.</p></div>
+    <div class="sv"><div class="e"><i class="ph ph-bathtub"></i></div><h3>Banho e tosa</h3><p>Banho, tosa e cuidado com unhas e ouvidos, com hora marcada.</p></div>
+    <div class="sv"><div class="e"><i class="ph ph-taxi"></i></div><h3>Táxi dog</h3><p>A gente busca e leva de volta. Ótimo pra quem não tem carro.</p></div>
+    <div class="sv"><div class="e"><i class="ph ph-van"></i></div><h3>Pet móvel</h3><p>Banho na porta da sua casa, sem seu pet sair do bairro.</p></div>
+  </div>
+</section>
+<section class="hotel" id="hotel">
+  <div class="hd"><small>RESERVA DO HOTELZINHO</small><h2>Faça o check-in do seu pet</h2></div>
+  <div class="ticket">
+    <div class="l">
+      <div><label>NOME DO PET</label><input id="pet" placeholder="Ex: Thor"></div>
+      <div><label>PORTE</label><select id="porte"><option>Pequeno</option><option>Médio</option><option>Grande</option></select></div>
+      <div><label>CHECK-IN</label><input id="in" type="date" onchange="calc()"></div>
+      <div><label>CHECK-OUT</label><input id="out" type="date" onchange="calc()"></div>
+      <div class="full"><label>PRECISA DE ALGO?</label><select id="extra"><option>Só hospedagem</option><option>Hospedagem + banho na saída</option><option>Hospedagem + táxi dog</option><option>Hospedagem + banho + táxi dog</option></select></div>
+    </div>
+    <div class="r">
+      <div><h3>Sua reserva</h3><div class="nights" id="nts">–</div><div>diárias</div></div>
+      <button class="btn" onclick="send()">Reservar no WhatsApp</button>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="hd"><small>HÓSPEDES</small><h2>Quem já passou por aqui</h2><p style="margin-top:10px;opacity:.7">Aqui entram as fotos reais dos pets (com bandana, decoração de Natal etc.).</p></div>
+  <div class="gal">
+    <div><img src="https://images.unsplash.com/photo-1581579186913-45ac3e6efe93?auto=format&fit=crop&w=900&q=70" alt="" onerror="this.remove()"><span>foto ilustrativa</span></div>
+    <div><img src="https://images.unsplash.com/photo-1597603413826-cd1c06b05222?auto=format&fit=crop&w=500&q=70" alt="" onerror="this.remove()"><span>foto ilustrativa</span></div>
+    <div><img src="https://images.unsplash.com/photo-1528846104175-4fd300ee59da?auto=format&fit=crop&w=500&q=70" alt="" onerror="this.remove()"><span>foto ilustrativa</span></div>
+  </div>
+</section>
+<footer>Pet Store Lipreri · R. João Simões de Souza, 247 – Vila Andrade, São Paulo · (11) 96961-7919<br><small>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash)</small></footer>
+<script>
+const W='5511969617919';
+function n(){const a=new Date(document.getElementById('in').value),b=new Date(document.getElementById('out').value);const d=Math.round((b-a)/864e5);return d>0?d:null}
+function calc(){document.getElementById('nts').textContent=n()||'–'}
+function send(){const t=`Oi! Vi o site da Lipreri e quero reservar o hotelzinho:\nPet: ${document.getElementById('pet').value||'-'} (${document.getElementById('porte').value})\nCheck-in: ${document.getElementById('in').value||'?'}\nCheck-out: ${document.getElementById('out').value||'?'}${n()?' ('+n()+' diárias)':''}\nExtra: ${document.getElementById('extra').value}`;window.open('https://wa.me/'+W+'?text='+encodeURIComponent(t),'_blank')}
+</script>
+</body>
+</html>

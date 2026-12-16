@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DaNilda Salão de Beleza | Jardim Novo Taboão</title>
+<meta name="description" content="Cabelo, unhas e sobrancelha em um só lugar. Nota 5.0 com 144 avaliações no Google. Monte seu dia de beleza e agende pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--blush:#f8dfe3;--rose:#d9708a;--black:#141214;--cream:#fffaf8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--black);font-family:Montserrat,sans-serif;font-weight:300}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:700}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 6vw}
+nav .logo{font-family:'Cormorant Garamond';font-size:30px;font-style:italic}
+nav .logo b{color:var(--rose)}
+nav a.c{border:1px solid var(--black);padding:10px 20px;border-radius:99px;text-decoration:none;color:inherit;font-weight:500;font-size:14px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:5vw;padding:40px 6vw 80px;align-items:center}
+.hero h1{font-size:clamp(52px,7vw,96px);line-height:1}
+.hero h1 em{color:var(--rose)}
+.hero p{font-size:18px;margin:24px 0 32px;max-width:460px;line-height:1.6}
+.rating{display:inline-flex;align-items:center;gap:10px;background:#fff;padding:10px 18px;border-radius:99px;box-shadow:0 6px 20px rgba(217,112,138,.2);margin-bottom:24px;font-weight:500}
+.rating b{color:#e0a100}
+.btn{display:inline-block;background:var(--black);color:#fff;padding:17px 34px;border-radius:99px;text-decoration:none;font-weight:700;border:0;font-size:15px;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--rose)}
+.collage{position:relative;height:560px}
+.collage .a,.collage .b{position:absolute;border-radius:200px 200px 20px 20px;overflow:hidden;background:linear-gradient(160deg,var(--blush),var(--rose));box-shadow:0 20px 50px rgba(0,0,0,.15)}
+.collage .a{width:62%;height:85%;right:0;top:0}
+.collage .b{width:46%;height:52%;left:0;bottom:0;border-radius:20px 20px 200px 200px;border:8px solid var(--cream)}
+.collage img{width:100%;height:100%;object-fit:cover}
+.flower{position:absolute;font-size:60px;left:18%;top:8%;animation:sp 9s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.band{background:var(--black);color:var(--blush);padding:22px;text-align:center;font-family:'Cormorant Garamond';font-size:26px;font-style:italic}
+section{padding:100px 6vw}
+h2{font-size:clamp(40px,5vw,64px);text-align:center;margin-bottom:12px}
+.lead{text-align:center;color:#6b5a60;margin-bottom:46px}
+.tabs{display:flex;justify-content:center;gap:10px;margin-bottom:34px;flex-wrap:wrap}
+.tabs button{border:1px solid var(--black);background:none;padding:12px 26px;border-radius:99px;font:inherit;font-weight:500;cursor:pointer}
+.tabs button.on{background:var(--black);color:#fff}
+.list{max-width:820px;margin:auto;display:grid;gap:14px}
+.svc{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;padding:22px 26px;border-radius:18px;border:1px solid #f0dde2;cursor:pointer;transition:.2s}
+.svc:hover{border-color:var(--rose)}
+.svc.sel{background:var(--blush);border-color:var(--rose)}
+.svc h3{font-size:24px}.svc small{color:#7b6b70}
+.svc .p{font-weight:700;white-space:nowrap}
+.check{width:26px;height:26px;border-radius:50%;border:2px solid var(--rose);display:grid;place-items:center;flex:none}
+.sel .check{background:var(--rose);color:#fff}
+.cart{position:sticky;bottom:16px;max-width:820px;margin:30px auto 0;background:var(--black);color:#fff;border-radius:20px;padding:20px 26px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.cart .btn{background:var(--rose)}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gal div{aspect-ratio:3/4;border-radius:20px;overflow:hidden;background:linear-gradient(160deg,var(--blush),#e9a9b8);position:relative}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal span{position:absolute;bottom:12px;left:12px;background:#fff;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:500}
+footer{background:var(--blush);text-align:center;padding:50px 20px;font-size:14px;line-height:1.8}
+footer a{color:var(--black);font-weight:700}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.collage{height:420px}.gal{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<nav><div class="logo">Da<b>Nilda</b></div><a class="c" href="#monte">Agendar</a></nav>
+<header class="hero">
+  <div>
+    <div class="rating"><b>★★★★★</b> 5.0 · 144 avaliações no Google</div>
+    <h1>Cabelo, unhas e <em>sobrancelha</em> num só lugar.</h1>
+    <p>No DaNilda você resolve tudo de uma vez, com carinho e capricho. Monte seu pacote de beleza aqui e a gente confirma pelo WhatsApp.</p>
+    <a class="btn" href="#monte">Montar meu dia de beleza ✿</a>
+  </div>
+  <div class="collage">
+    <span class="flower">✿</span>
+    <!-- TROCAR: fotos reais do salão e trabalhos (Instagram @danildasalao) -->
+    <div class="a"><img src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?auto=format&fit=crop&w=800&q=70" alt="Corte de cabelo feminino" onerror="this.remove()"></div>
+    <div class="b"><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=600&q=70" alt="Unhas rosa" onerror="this.remove()"></div>
+  </div>
+</header>
+<div class="band">“Beleza com carinho, do jeitinho que você gosta.”</div>
+
+<section id="monte">
+  <h2>Monte seu dia de beleza</h2>
+  <p class="lead">Toque nos serviços que você quer. Valores de exemplo, o salão define os preços reais.</p>
+  <div class="tabs" id="tabs"></div>
+  <div class="list" id="list"></div>
+  <div class="cart"><div><b id="qtd">0 serviços</b><br><small id="tot">Escolha acima</small></div><button class="btn" onclick="send()">Agendar pelo WhatsApp</button></div>
+</section>
+
+<section style="background:#fff">
+  <h2>Nossos trabalhos</h2>
+  <p class="lead">Aqui entram as fotos reais do Instagram do salão.</p>
+  <div class="gal">
+    <div><img src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?auto=format&fit=crop&w=600&q=70" alt="" onerror="this.remove()"><span>Cabelo</span></div>
+    <div><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=600&q=70" alt="" onerror="this.remove()"><span>Unhas</span></div>
+    <div><img src="https://images.unsplash.com/photo-1595475884562-073c30d45670?auto=format&fit=crop&w=600&q=70" alt="" onerror="this.remove()"><span>Ferramentas do salão</span></div>
+  </div>
+</section>
+
+<footer>DaNilda Salão de Beleza<br>Rua Cyro Maia de Carvalho, 296 – Jardim Novo Taboão, São Paulo<br>(11) 95748-4864 · <a href="https://www.instagram.com/danildasalao/">@danildasalao</a><br><small>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash)</small></footer>
+<script>
+const W='5511957484864';
+const S={'Cabelo':[['Corte feminino','Lavar, cortar e finalizar',60],['Escova','Lisa ou modelada',45],['Coloração','Raiz ou completa',120],['Hidratação','Tratamento profundo',70]],
+'Unhas':[['Mão','Cutilagem e esmaltação',30],['Pé','Cutilagem e esmaltação',35],['Pé + mão','O clássico',60],['Alongamento em gel','Com manutenção',150]],
+'Sobrancelha':[['Design','Com pinça',30],['Design com henna','Preenche falhas',45],['Buço','Cera',15]]};
+let cat='Cabelo',sel={};
+const T=document.getElementById('tabs'),L=document.getElementById('list');
+function draw(){T.innerHTML='';Object.keys(S).forEach(k=>{const b=document.createElement('button');b.textContent=k;if(k==cat)b.className='on';b.onclick=()=>{cat=k;draw()};T.appendChild(b)});
+L.innerHTML='';S[cat].forEach(([n,d,p])=>{const el=document.createElement('div');el.className='svc'+(sel[n]?' sel':'');el.innerHTML=`<div class="check">✓</div><div style="flex:1"><h3>${n}</h3><small>${d}</small></div><div class="p">R$ ${p}</div>`;el.onclick=()=>{sel[n]?delete sel[n]:sel[n]=p;draw()};L.appendChild(el)});
+const k=Object.keys(sel);document.getElementById('qtd').textContent=k.length+(k.length==1?' serviço':' serviços');document.getElementById('tot').textContent=k.length?'Total estimado: R$ '+k.reduce((a,x)=>a+sel[x],0):'Escolha acima'}
+function send(){const k=Object.keys(sel);if(!k.length){alert('Escolha pelo menos um serviço ✿');return}
+const t=`Oi! Vi o site do DaNilda e quero agendar:\n${k.map(x=>'• '+x).join('\n')}\nQual o melhor dia e horário?`;window.open('https://wa.me/'+W+'?text='+encodeURIComponent(t),'_blank')}
+draw();
+</script>
+</body>
+</html>
