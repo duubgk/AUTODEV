@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>House Barbearia | Parque Rebouças</title>
+<meta name="description" content="Barbearia no Parque Rebouças. Agende em 3 passos pelo WhatsApp. Nota 5,0 no Google.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;1,700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet"><style>
+:root{--sand:#f3e9dc;--terra:#c2553a;--wood:#6b4226;--ink:#2d2018}
+*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:Nunito,sans-serif;background:var(--sand);color:var(--ink)}
+.ph,.ph-fill{vertical-align:-.12em}a{color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;gap:10px;flex-wrap:wrap}
+.logo{display:flex;gap:10px;align-items:center;font-family:Fraunces;font-size:24px;font-weight:700;color:var(--wood)}
+.logo i{color:var(--terra);font-size:30px}
+.st{padding:6px 14px;border-radius:99px;font-size:13px;font-weight:700;background:#fff}.st.on{color:#2f7a45}.st.off{color:#b4412b}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center;padding:4vw 6vw 6vw}
+h1{font-family:Fraunces;font-size:clamp(48px,7vw,92px);line-height:1;color:var(--wood)}
+h1 em{color:var(--terra);font-style:italic}
+.hero p{font-size:19px;margin:20px 0 28px;color:#5e4a3d;max-width:480px}
+.house{position:relative;aspect-ratio:1;max-width:480px;margin-left:auto;width:100%}
+.house .roof{position:absolute;top:0;left:50%;transform:translateX(-50%);width:0;height:0;border-left:min(42vw,240px) solid transparent;border-right:min(42vw,240px) solid transparent;border-bottom:min(18vw,110px) solid var(--terra)}
+.house .wall{position:absolute;top:min(18vw,110px);left:8%;right:8%;bottom:0;background:var(--wood);border-radius:0 0 26px 26px;overflow:hidden}
+.house img{width:100%;height:100%;object-fit:cover;opacity:.92}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--terra);color:#fff;padding:15px 26px;border-radius:99px;font:inherit;font-weight:800;border:0;cursor:pointer;text-decoration:none}
+.btn.out{background:#fff;color:var(--terra)}
+section{padding:76px 6vw}
+h2{font-family:Fraunces;font-size:clamp(34px,5vw,54px);color:var(--wood);margin-bottom:8px}
+.lead{color:#7a6556;margin-bottom:30px;max-width:640px}
+.wiz{background:#fff;border-radius:28px;padding:30px;max-width:1000px;box-shadow:0 20px 50px #6b422618}
+.steps{display:flex;gap:10px;margin-bottom:24px;flex-wrap:wrap}.steps span{padding:8px 14px;border-radius:99px;background:var(--sand);font-weight:700;font-size:14px;color:#9b8473}.steps span.on{background:var(--wood);color:#fff}
+.pane{display:none}.pane.on{display:block}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.op{border:2px solid #eadccb;border-radius:18px;padding:16px;cursor:pointer;font-weight:700}
+.op small{display:block;font-weight:400;color:#8b7464}.op.on{border-color:var(--terra);background:#fdf1ec}
+.op.dis{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+.nav2{display:flex;justify-content:space-between;margin-top:22px;gap:10px;flex-wrap:wrap}
+input{width:100%;padding:14px;border-radius:14px;border:2px solid #eadccb;font:inherit;margin-bottom:12px}
+.resumo{background:var(--sand);border-radius:18px;padding:18px;line-height:1.8;margin-bottom:12px}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1000px}
+.rev div{background:#fff;border-radius:22px;padding:22px}.rev i{color:var(--terra);font-size:28px}.rev b{display:block;margin:10px 0 4px;font-size:18px}
+.hours{list-style:none;max-width:480px;background:#fff;border-radius:22px;padding:10px 22px}.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #f0e4d6}.hours li:last-child{border:0}.hours li.hoje{color:var(--terra);font-weight:800}.hours li.off b{color:#b4412b}
+footer{background:var(--wood);color:#e8d8c6;padding:34px 6vw;font-size:14px;line-height:1.7}footer b{color:#fff}
+@media(max-width:820px){.hero,.rev{grid-template-columns:1fr}.house{margin:0 auto}}
+@media(max-width:600px){.hero{padding:20px 6vw 40px}.hero p{font-size:16px}.btn{width:100%;justify-content:center}section{padding:52px 5vw}.wiz{padding:20px}.nav2 .btn{width:auto;flex:1}}</style>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+</head>
+<body>
+
+<nav><span class="logo"><i class="ph-fill ph-house-line"></i> House Barbearia</span><span class="st" data-status></span></nav>
+<header class="hero">
+  <div>
+    <h1>Corte bom é<br>como estar <em>em casa.</em></h1>
+    <p>No Parque Rebouças, com nota 5,0 no Google. Agende em 3 passos e chegue na hora certa, sem ficar esperando.</p>
+    <a class="btn" href="#agendar"><i class="ph ph-calendar-plus"></i> Agendar em 3 passos</a>
+  </div>
+  <!-- TROCAR: foto real da House -->
+  <div class="house"><div class="roof"></div><div class="wall"><img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=70" alt="Barbearia" loading="lazy" onerror="this.remove()"></div></div>
+</header>
+<section id="agendar">
+  <h2>Agende seu horário</h2>
+  <p class="lead">Terça-feira a casa fecha, então ela nem aparece pra escolher.</p>
+  <div class="wiz">
+    <div class="steps"><span class="on" id="s1">1. Serviço</span><span id="s2">2. Dia</span><span id="s3">3. Confirmar</span></div>
+    <div class="pane on" id="p1"><div class="opts" id="svcs"></div></div>
+    <div class="pane" id="p2"><div class="opts" id="dias"></div><div class="opts" id="per" style="margin-top:14px"></div></div>
+    <div class="pane" id="p3"><div class="resumo" id="res"></div><input id="nome" placeholder="Seu nome"></div>
+    <div class="nav2"><button class="btn out" id="voltar" onclick="ir(-1)"><i class="ph ph-arrow-left"></i> Voltar</button><button class="btn" id="seguir" onclick="ir(1)">Continuar <i class="ph ph-arrow-right"></i></button></div>
+  </div>
+</section>
+<section style="padding-top:0">
+  <div class="rev">
+    <div><i class="ph-fill ph-calendar-check"></i><b>Agendamento elogiado</b>Cliente comentou no Google que o agendamento funciona e o horário é respeitado.</div>
+    <div><i class="ph-fill ph-scissors"></i><b>O corte do Jubens</b>Tesoura, máquina, navalhado, cabelo comprido e militar.</div>
+    <div><i class="ph-fill ph-baby"></i><b>Pode trazer o filho</b>Ambiente tranquilo pra criança, cartão e aproximação.</div>
+  </div>
+</section>
+<section style="padding-top:0"><h2>Horários</h2><ul class="hours" data-horas></ul></section>
+<footer><b>House Barbearia</b> · R. Maniçoba, 933 · Parque Rebouças, São Paulo · (11) 99781-7141 · <a href="https://www.google.com/maps/search/?api=1&query=House+Barbearia+Rua+Mani%C3%A7oba+933&query_place_id=ChIJv9re0l_ze4QRFNKt1HOX_84" target="_blank" rel="noopener">Google Maps</a><br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash) · preços de exemplo</footer>
+<script>
+const WA='5511997817141',H={1: [[10, 20]], 2: [], 3: [[10, 20]], 4: [[10, 20]], 5: [[10, 20]], 6: [[9, 20]], 0: [[9, 14]]},DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+function zap(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')}
+function agoraSP(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const g=k=>p.find(x=>x.type==k).value;let h=+g('hour');if(h==24)h=0;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:h*60+ +g('minute')}}
+function aberto(){const n=agoraSP();return (H[n.d]||[]).some(([a,b])=>n.m>=a*60&&n.m<b*60)}
+function hh(x){const h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')}
+function faixa(d){const r=H[d]||[];return r.length?r.map(([a,b])=>hh(a)+' às '+hh(b)).join(', '):'Fechado'}
+function tabela(el){const t=agoraSP().d;el.innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==t?'hoje':''}${(H[d]||[]).length?'':' off'}"><span>${DIAS[d]}</span><b>${faixa(d)}</b></li>`).join('')}
+function proxDias(n){const out=[],t=new Date();for(let i=0;out.length<n&&i<21;i++){const x=new Date(t);x.setDate(t.getDate()+i);out.push(x)}return out}
+function fmt(x){return DIAS[x.getDay()]+', '+x.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}
+document.querySelectorAll('[data-status]').forEach(e=>{const a=aberto();e.textContent=a?'Aberto agora':'Fechado agora';e.classList.add(a?'on':'off')});
+document.querySelectorAll('[data-horas]').forEach(tabela);
+</script>
+<script>
+
+const S=[['Corte','tesoura ou máquina',40],['Corte + barba','o completo',70],['Barba','toalha quente',35],['Cabelo comprido','corte e finalização',55],['Militar','curtinho',35],['Infantil','até 12 anos',35]];
+let st=1,sv=null,dd=null,pp=null;
+const svcs=document.getElementById('svcs');svcs.innerHTML=S.map((s,i)=>`<div class="op" data-i="${i}">${s[0]} · R$ ${s[2]}<small>${s[1]}</small></div>`).join('');
+svcs.querySelectorAll('.op').forEach(e=>e.onclick=()=>{svcs.querySelectorAll('.op').forEach(x=>x.classList.remove('on'));e.classList.add('on');sv=S[e.dataset.i]});
+const dias=document.getElementById('dias');proxDias(8).forEach(x=>{const off=!(H[x.getDay()]||[]).length;const e=document.createElement('div');e.className='op'+(off?' dis':'');e.innerHTML=fmt(x)+'<small>'+(off?'fechado':faixa(x.getDay()))+'</small>';if(!off)e.onclick=()=>{dias.querySelectorAll('.op').forEach(y=>y.classList.remove('on'));e.classList.add('on');dd=fmt(x)};dias.appendChild(e)});
+const per=document.getElementById('per');['Manhã','Tarde','Fim do dia'].forEach(p=>{const e=document.createElement('div');e.className='op';e.textContent=p;e.onclick=()=>{per.querySelectorAll('.op').forEach(y=>y.classList.remove('on'));e.classList.add('on');pp=p};per.appendChild(e)});
+function show(){[1,2,3].forEach(i=>{document.getElementById('p'+i).classList.toggle('on',i==st);document.getElementById('s'+i).classList.toggle('on',i<=st)});
+document.getElementById('voltar').style.visibility=st==1?'hidden':'visible';
+document.getElementById('seguir').innerHTML=st==3?'<i class="ph ph-whatsapp-logo"></i> Enviar pelo WhatsApp':'Continuar <i class="ph ph-arrow-right"></i>';
+if(st==3)document.getElementById('res').innerHTML=`<b>Serviço:</b> ${sv[0]} (R$ ${sv[2]})<br><b>Dia:</b> ${dd}<br><b>Período:</b> ${pp||'qualquer horário'}`}
+function ir(k){if(k>0){if(st==1&&!sv)return alert('Escolha um serviço');if(st==2&&!dd)return alert('Escolha o dia');
+if(st==3){zap(`Olá! Vim pelo site da House Barbearia.\nNome: ${document.getElementById('nome').value||'-'}\nServiço: ${sv[0]}\nDia: ${dd}\nPeríodo: ${pp||'qualquer horário'}`);return}}
+st=Math.min(3,Math.max(1,st+k));show()}
+show();
+
+</script>
+</body>
+</html>

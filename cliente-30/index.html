@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Barbearia Novo Visual | Parque Regina</title>
+<meta name="description" content="Barbearia no Parque Regina há mais de 10 anos. Corte, barba, sobrancelha, luzes e produtos.">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:wght@400;700&family=DM+Serif+Display&display=swap" rel="stylesheet"><style>
+:root{--k:#111;--y:#ffe14d;--p:#ff4f8b;--w:#fffdf5}
+*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:'DM Sans',sans-serif;background:var(--w);color:var(--k)}
+.ph,.ph-fill{vertical-align:-.12em}a{color:inherit}
+.mast{border-bottom:4px solid var(--k);padding:14px 5vw;display:flex;justify-content:space-between;align-items:center;font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:700;gap:10px;flex-wrap:wrap}
+.st.on{color:#16803c}.st.off{color:#c0262d}
+.cover{display:grid;grid-template-columns:1.1fr .9fr;border-bottom:4px solid var(--k)}
+.cover .t{padding:5vw;border-right:4px solid var(--k)}
+.ed{font-size:13px;letter-spacing:3px;font-weight:700;background:var(--k);color:var(--y);display:inline-block;padding:6px 10px;margin-bottom:18px}
+h1{font-family:Anton;font-size:clamp(70px,11vw,160px);line-height:.88;text-transform:uppercase}
+h1 span{background:var(--y);padding:0 .1em}
+.cover p{font-family:'DM Serif Display';font-size:24px;line-height:1.35;margin:24px 0 28px;max-width:540px}
+.pic{position:relative;background:#222;min-height:420px;overflow:hidden}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .sticker{position:absolute;top:24px;right:24px;width:130px;height:130px;border-radius:50%;background:var(--p);color:#fff;display:grid;place-content:center;text-align:center;font-family:Anton;font-size:20px;line-height:1.05;transform:rotate(12deg);padding:10px}
+.pic .sticker b{font-size:42px;display:block}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--k);color:var(--y);padding:16px 26px;font:inherit;font-weight:700;border:0;cursor:pointer;text-decoration:none;font-size:16px}
+.btn.p{background:var(--p);color:#fff}
+section{padding:70px 5vw;border-bottom:4px solid var(--k)}
+h2{font-family:Anton;font-size:clamp(44px,6vw,80px);text-transform:uppercase;line-height:.95}
+.lead{font-family:'DM Serif Display';font-size:20px;margin:10px 0 30px;color:#444}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.item{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:2px solid var(--k);cursor:pointer}
+.item .ck{width:28px;height:28px;border:3px solid var(--k);display:grid;place-items:center;flex:none}
+.item.on .ck{background:var(--y)}.item.on .ck:after{content:"";width:10px;height:10px;background:var(--k)}
+.item b{flex:1;font-size:18px}.item small{display:block;font-weight:400;color:#666;font-size:14px}.item em{font-style:normal;font-family:Anton;font-size:22px}
+.prod{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pr{border:3px solid var(--k);padding:16px;text-align:center;cursor:pointer;background:#fff}
+.pr i{font-size:40px}.pr b{display:block;margin:8px 0 2px}.pr.on{background:var(--y)}
+.bag{position:sticky;bottom:0;background:var(--k);color:#fff;padding:16px 5vw;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;z-index:5}
+.bag b{color:var(--y);font-size:18px}
+.bag input{padding:12px;border:0;font:inherit;min-width:180px}
+.hours{list-style:none}.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:2px solid var(--k);font-weight:700}.hours li.hoje{background:var(--y)}
+.quote{font-family:'DM Serif Display';font-size:30px;line-height:1.3}
+footer{padding:30px 5vw 90px;font-size:14px;line-height:1.7}
+@media(max-width:860px){.cover,.cols{grid-template-columns:1fr}.cover .t{border-right:0;border-bottom:4px solid var(--k)}.prod{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.cover .t{padding:40px 5vw}.cover p{font-size:19px}.btn{width:100%;justify-content:center}section{padding:50px 5vw}.pic .sticker{width:100px;height:100px;font-size:15px}.pic .sticker b{font-size:30px}.bag input{min-width:0;width:100%}.bag .btn{width:100%}}</style>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+</head>
+<body>
+
+<div class="mast"><span>Barbearia Novo Visual</span><span class="st" data-status></span><span>Parque Regina · SP</span></div>
+<header class="cover">
+  <div class="t">
+    <span class="ed">EDIÇÃO ESPECIAL</span>
+    <h1>Novo<br><span>visual</span><br>todo mês.</h1>
+    <p>Corte moderno, barba, sobrancelha, luzes e relaxamento. Há mais de 10 anos no Parque Regina, com nota 4,8 e o Ismael na tesoura.</p>
+    <a class="btn" href="#monte"><i class="ph ph-list-checks"></i> Montar meu visual</a>
+  </div>
+  <!-- TROCAR: foto real da Novo Visual -->
+  <div class="pic"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=70" alt="Corte moderno" loading="lazy" onerror="this.remove()"><div class="sticker"><b>10+</b>ANOS NO BAIRRO</div></div>
+</header>
+<section id="monte">
+  <div class="cols">
+    <div><h2>Monte o visual</h2><p class="lead">Marque o que quer fazer. Dá pra juntar tudo numa visita.</p><div id="svcs"></div></div>
+    <div><h2>Leve pra casa</h2><p class="lead">Pomadas, gel e produtos da casa. Separe aqui e retire no dia.</p><div class="prod" id="prods"></div>
+      <h2 style="margin-top:50px">Horários</h2><ul class="hours" data-horas style="margin-top:16px"></ul></div>
+  </div>
+</section>
+<section style="background:var(--y)"><p class="quote">"Responder cada avaliação é o nosso jeito de cuidar do cliente." Agora o site faz o mesmo: tudo o que o cliente precisa saber, num link só.</p></section>
+<footer><b>Barbearia Novo Visual</b> · Rua Professor Leitão da Cunha, 823 · Parque Regina, São Paulo · (11) 95885-8909 · <a href="https://www.google.com/maps/search/?api=1&query=Barbearia+Novo+Visual&query_place_id=ChIJkaa4awlTzpQRkf22_WpBEsY" target="_blank" rel="noopener">Google Maps</a><br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash) · preços de exemplo</footer>
+<form class="bag" onsubmit="return enviar(this)"><span><b id="tot">Nada escolhido ainda</b></span><input name="n" placeholder="Seu nome" required><button class="btn p"><i class="ph ph-whatsapp-logo"></i> Agendar</button></form>
+<script>
+const WA='5511958858909',H={1: [[9, 19]], 2: [[9, 19]], 3: [[9, 19]], 4: [[9, 19]], 5: [[9, 19]], 6: [[8, 19]], 0: [[7, 12]]},DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+function zap(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')}
+function agoraSP(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const g=k=>p.find(x=>x.type==k).value;let h=+g('hour');if(h==24)h=0;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:h*60+ +g('minute')}}
+function aberto(){const n=agoraSP();return (H[n.d]||[]).some(([a,b])=>n.m>=a*60&&n.m<b*60)}
+function hh(x){const h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')}
+function faixa(d){const r=H[d]||[];return r.length?r.map(([a,b])=>hh(a)+' às '+hh(b)).join(', '):'Fechado'}
+function tabela(el){const t=agoraSP().d;el.innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==t?'hoje':''}${(H[d]||[]).length?'':' off'}"><span>${DIAS[d]}</span><b>${faixa(d)}</b></li>`).join('')}
+function proxDias(n){const out=[],t=new Date();for(let i=0;out.length<n&&i<21;i++){const x=new Date(t);x.setDate(t.getDate()+i);out.push(x)}return out}
+function fmt(x){return DIAS[x.getDay()]+', '+x.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}
+document.querySelectorAll('[data-status]').forEach(e=>{const a=aberto();e.textContent=a?'Aberto agora':'Fechado agora';e.classList.add(a?'on':'off')});
+document.querySelectorAll('[data-horas]').forEach(tabela);
+</script>
+<script>
+
+const S=[['Corte moderno','degradê, social ou tesoura',40],['Barba','desenho e toalha quente',35],['Sobrancelha','na navalha ou pinça',15],['Luzes','platinado ou reflexo',90],['Relaxamento','cabelo mais solto',60],['Corte infantil','criança bem-vinda',35]];
+const P=[['ph-drop','Pomada',30],['ph-flask','Gel fixador',20],['ph-sparkle','Óleo de barba',35]];
+const sv=document.getElementById('svcs');sv.innerHTML=S.map((s,i)=>`<div class="item" data-i="${i}"><span class="ck"></span><b>${s[0]}<small>${s[1]}</small></b><em>R$ ${s[2]}</em></div>`).join('');
+const pr=document.getElementById('prods');pr.innerHTML=P.map((p,i)=>`<div class="pr" data-i="${i}"><i class="ph ${p[0]}"></i><b>${p[1]}</b>R$ ${p[2]}</div>`).join('');
+document.querySelectorAll('.item,.pr').forEach(e=>e.onclick=()=>{e.classList.toggle('on');tot()});
+const ss=()=>[...sv.querySelectorAll('.on')].map(e=>S[e.dataset.i]),pp=()=>[...pr.querySelectorAll('.on')].map(e=>P[e.dataset.i]);
+function tot(){const a=ss(),b=pp(),t=a.reduce((x,y)=>x+y[2],0)+b.reduce((x,y)=>x+y[2],0);document.getElementById('tot').textContent=(a.length||b.length)?(a.length+' serviço(s), '+b.length+' produto(s) · R$ '+t):'Nada escolhido ainda'}
+function enviar(f){const v=new FormData(f),a=ss(),b=pp();zap(`Oi, vim pelo site e gostaria de marcar um horário.\nNome: ${v.get('n')}\nServiços: ${a.length?a.map(x=>x[0]).join(', '):'Corte'}`+(b.length?`\nSeparar pra retirar: ${b.map(x=>x[1]).join(', ')}`:''));return false}
+
+</script>
+</body>
+</html>

@@ -26,6 +26,16 @@ Com o GitHub Pages ligado, cada site fica em `https://duubgk.github.io/AUTODEV/c
 - [Cliente 20: Pet Shop Shirley](cliente-20/)
 - [Cliente 21: Pet Shop Cão Limpo](cliente-21/)
 - [Cliente 22: Beatriz Gomes Beauty Studio](cliente-22/)
+- [Cliente 23: Club 13 Barbearia](cliente-23/)
+- [Cliente 24: Nicão Barber](cliente-24/)
+- [Cliente 25: Dom do Corte](cliente-25/)
+- [Cliente 26: Rafa Barber Shop](cliente-26/)
+- [Cliente 27: Exclusiva Barbearia](cliente-27/)
+- [Cliente 28: House Barbearia](cliente-28/)
+- [Cliente 29: Barbearia Nova Era](cliente-29/)
+- [Cliente 30: Barbearia Novo Visual](cliente-30/)
+- [Cliente 31: Barber Shop (R. Cauaburi)](cliente-31/)
+- [Cliente 32: Edy Cabeleireiros & Barbeiros](cliente-32/)
 
 ## Cardápios de exemplo
 

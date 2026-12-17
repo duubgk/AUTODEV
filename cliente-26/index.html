@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rafa Barber Shop | Parque Rebouças</title>
+<meta name="description" content="Barbearia no Parque Rebouças. Calcule seu próximo corte e reserve pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,600;1,600&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet"><style>
+:root{--cream:#f4f0e6;--green:#1f3d2b;--brass:#b08d57;--ink:#22251f}
+*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:'Work Sans',sans-serif;background:var(--cream);color:var(--ink)}
+.ph,.ph-fill{vertical-align:-.12em}a{color:inherit}
+.bar{display:flex;justify-content:space-between;padding:20px 6vw;font-size:14px;letter-spacing:2px;text-transform:uppercase;gap:10px;flex-wrap:wrap}
+.bar b{font-family:Cormorant;font-size:24px;letter-spacing:1px;text-transform:none;color:var(--green)}
+.st.on{color:#2f7a45}.st.off{color:#a3412f}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:78vh}
+.hero .t{padding:6vw;display:flex;flex-direction:column;justify-content:center}
+.kick{color:var(--brass);letter-spacing:4px;font-size:13px;text-transform:uppercase;margin-bottom:16px}
+h1{font-family:Cormorant;font-weight:600;font-size:clamp(52px,7vw,96px);line-height:.95;color:var(--green)}
+h1 i{font-style:italic;color:var(--brass)}
+.hero p{font-size:18px;margin:22px 0 30px;max-width:470px;color:#4b4f45}
+.pic{background:linear-gradient(160deg,#2c4a37,#11241a);position:relative;overflow:hidden}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.25)}
+.pic .badge{position:absolute;right:24px;bottom:24px;background:var(--cream);padding:18px 20px;text-align:center;border-radius:50%;width:130px;height:130px;display:grid;place-content:center;font-family:Cormorant;color:var(--green)}
+.pic .badge b{font-size:34px;display:block;line-height:1}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--green);color:var(--cream);padding:15px 28px;border:0;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;letter-spacing:1px}
+.btn.b{background:var(--brass);color:#fff}
+section{padding:84px 6vw}
+h2{font-family:Cormorant;font-size:clamp(38px,5vw,60px);color:var(--green);margin-bottom:6px}
+.lead{color:#6b6e63;margin-bottom:34px;max-width:620px}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:5vw;background:#fff;padding:40px;border:1px solid #e2dccb;max-width:1050px}
+label{display:block;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:#7b7e72;margin:0 0 8px}
+input,select{width:100%;padding:14px;border:1px solid #d9d2bf;background:var(--cream);font:inherit;margin-bottom:18px}
+.freq{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}.freq span{padding:10px 16px;border:1px solid var(--green);cursor:pointer}.freq span.on{background:var(--green);color:var(--cream)}
+.res{background:var(--green);color:var(--cream);padding:34px;display:flex;flex-direction:column;justify-content:center}
+.res small{letter-spacing:3px;text-transform:uppercase;color:var(--brass)}
+.res .d{font-family:Cormorant;font-size:44px;margin:8px 0 6px}.res p{color:#c9d3c4;margin-bottom:22px}
+.list{max-width:800px;display:grid;gap:0}
+.it{display:grid;grid-template-columns:1fr auto;padding:20px 0;border-bottom:1px solid #ddd5c2}.it b{font-family:Cormorant;font-size:26px;color:var(--green)}.it span{color:#6b6e63;font-size:14px;display:block}.it em{font-style:normal;font-weight:600;font-size:18px}
+.hours{list-style:none;max-width:460px}.hours li{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #ddd5c2}.hours li.hoje{color:var(--brass);font-weight:700}.hours li.off b{color:#aaa}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+footer{background:var(--green);color:#c9d3c4;padding:36px 6vw;font-size:14px;line-height:1.7}footer b{color:var(--cream)}
+@media(max-width:820px){.hero,.calc,.split{grid-template-columns:1fr}.pic{min-height:340px}.calc{padding:24px}}
+@media(max-width:600px){.hero .t{padding:44px 6vw}.hero p{font-size:16px}.btn{width:100%;justify-content:center}section{padding:56px 6vw}.res .d{font-size:34px}}</style>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+</head>
+<body>
+
+<div class="bar"><b>Rafa Barber Shop</b><span class="st" data-status></span></div>
+<header class="hero">
+  <div class="t">
+    <div class="kick">Parque Rebouças · desde muitos cortes</div>
+    <h1>O corte de sempre, <i>no dia certo.</i></h1>
+    <p>Barbearia para quem gosta de sair alinhado. 71 avaliações no Google, nota 4,7. De terça a sábado, das 10h às 21h.</p>
+    <a class="btn" href="#lembrete"><i class="ph ph-clock-countdown"></i> Quando é meu próximo corte?</a>
+  </div>
+  <!-- TROCAR: foto real da Rafa Barber Shop -->
+  <div class="pic"><img src="https://images.unsplash.com/photo-1621645582931-d1d3e6564943?auto=format&fit=crop&w=1000&q=70" alt="Cadeira de barbeiro" loading="lazy" onerror="this.remove()"><div class="badge"><b>4,7</b>71 avaliações</div></div>
+</header>
+<section id="lembrete">
+  <h2>Seu próximo corte</h2>
+  <p class="lead">Diga quando cortou e de quanto em quanto tempo você gosta de cortar. A gente calcula o dia (pulando domingo e segunda, que é fechado) e você já reserva.</p>
+  <div class="calc">
+    <div>
+      <label>Último corte</label><input type="date" id="ult">
+      <label>Corto a cada</label><div class="freq" id="freq"><span data-d="15">15 dias</span><span data-d="21" class="on">3 semanas</span><span data-d="30">1 mês</span></div>
+      <label>Serviço</label><select id="svc"></select>
+    </div>
+    <div class="res"><small>Seu próximo corte</small><div class="d" id="prox">—</div><p id="obs">Escolha a data do último corte.</p><button class="btn b" onclick="reservar()"><i class="ph ph-whatsapp-logo"></i> Reservar esse dia</button></div>
+  </div>
+</section>
+<section style="background:#ece6d6">
+  <div class="split">
+    <div><h2>Serviços</h2><p class="lead">Preços de exemplo.</p><div class="list" id="lista"></div></div>
+    <div><h2>Horários</h2><p class="lead">Hora marcada é recomendada.</p><ul class="hours" data-horas></ul><p style="margin-top:22px;color:#6b6e63"><i class="ph ph-wheelchair"></i> Entrada acessível · <i class="ph ph-credit-card"></i> cartão e aproximação</p></div>
+  </div>
+</section>
+<footer><b>Rafa Barber Shop</b> · R. Clemente Rocha, 559 · Parque Rebouças, São Paulo · (11) 98401-0530 · <a href="https://www.google.com/maps/search/?api=1&query=Rafa+Barber+Shop&query_place_id=ChIJhSmQp_9TzpQRIDY8B5MgJfY" target="_blank" rel="noopener">Google Maps</a><br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash) · preços de exemplo</footer>
+<script>
+const WA='5511984010530',H={2: [[10, 21]], 3: [[10, 21]], 4: [[10, 21]], 5: [[10, 21]], 6: [[10, 21]], 1: [], 0: []},DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+function zap(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')}
+function agoraSP(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const g=k=>p.find(x=>x.type==k).value;let h=+g('hour');if(h==24)h=0;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:h*60+ +g('minute')}}
+function aberto(){const n=agoraSP();return (H[n.d]||[]).some(([a,b])=>n.m>=a*60&&n.m<b*60)}
+function hh(x){const h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')}
+function faixa(d){const r=H[d]||[];return r.length?r.map(([a,b])=>hh(a)+' às '+hh(b)).join(', '):'Fechado'}
+function tabela(el){const t=agoraSP().d;el.innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==t?'hoje':''}${(H[d]||[]).length?'':' off'}"><span>${DIAS[d]}</span><b>${faixa(d)}</b></li>`).join('')}
+function proxDias(n){const out=[],t=new Date();for(let i=0;out.length<n&&i<21;i++){const x=new Date(t);x.setDate(t.getDate()+i);out.push(x)}return out}
+function fmt(x){return DIAS[x.getDay()]+', '+x.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}
+document.querySelectorAll('[data-status]').forEach(e=>{const a=aberto();e.textContent=a?'Aberto agora':'Fechado agora';e.classList.add(a?'on':'off')});
+document.querySelectorAll('[data-horas]').forEach(tabela);
+</script>
+<script>
+
+const S=[['Corte','tesoura e máquina',45],['Corte + barba','o clássico completo',80],['Barba','toalha quente e navalha',40],['Degradê','acabamento fino',50],['Pezinho','manutenção entre cortes',15]];
+document.getElementById('lista').innerHTML=S.map(s=>`<div class="it"><div><b>${s[0]}</b><span>${s[1]}</span></div><em>R$ ${s[2]}</em></div>`).join('');
+const svc=document.getElementById('svc');S.forEach(s=>{const o=document.createElement('option');o.textContent=s[0];svc.appendChild(o)});
+let freq=21,alvo=null;const ult=document.getElementById('ult');
+const d0=new Date();d0.setDate(d0.getDate()-14);ult.value=d0.toISOString().slice(0,10);
+document.querySelectorAll('#freq span').forEach(s=>s.onclick=()=>{document.querySelectorAll('#freq span').forEach(x=>x.classList.remove('on'));s.classList.add('on');freq=+s.dataset.d;calc()});
+ult.onchange=calc;
+function calc(){if(!ult.value)return;const [y,m,d]=ult.value.split('-').map(Number);let x=new Date(y,m-1,d+freq);const hoje=new Date();hoje.setHours(0,0,0,0);let ajust='';
+if(x<hoje){x=new Date(hoje);ajust='Já passou do tempo! '}
+let pulou=false;while(!(H[x.getDay()]||[]).length){x.setDate(x.getDate()+1);pulou=true}
+alvo=x;document.getElementById('prox').textContent=fmt(x);document.getElementById('obs').textContent=ajust+(pulou?'Caía em dia fechado, passamos pro próximo dia aberto. ':'')+'Atendimento das 10h às 21h.'}
+calc();
+function reservar(){if(!alvo)calc();zap(`Olá! Vim pelo site da Rafa Barber Shop.\nQuero reservar: ${svc.value}\nDia: ${alvo?fmt(alvo):'a combinar'}\nQual horário tem livre?`)}
+
+</script>
+</body>
+</html>

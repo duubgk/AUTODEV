@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dom do Corte Barbearia | Parque Rebouças</title>
+<meta name="description" content="Barbearia no Parque Rebouças. Veja a galeria de cortes e marque pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Lato:wght@400;700&display=swap" rel="stylesheet"><style>
+:root{--navy:#0f1a33;--gold:#c9a24b;--ivory:#f7f3ea;--ink:#1b2440}
+*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:Lato,sans-serif;background:var(--ivory);color:var(--ink)}
+.ph,.ph-fill{vertical-align:-.12em}a{color:inherit}
+header{background:var(--navy);color:var(--ivory);text-align:center;padding:70px 6vw 90px;position:relative;overflow:hidden}
+header:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,#ffffff06 0 2px,transparent 2px 22px)}
+.crown{font-size:54px;color:var(--gold);position:relative}
+h1{font-family:Cinzel;font-size:clamp(46px,8vw,104px);letter-spacing:4px;position:relative;line-height:1}
+h1 small{display:block;font-size:.22em;letter-spacing:.6em;color:var(--gold);margin-top:14px}
+header p{max-width:560px;margin:24px auto 30px;font-size:18px;color:#d8d2c3;position:relative}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:var(--navy);padding:15px 28px;border-radius:2px;font:inherit;font-weight:700;letter-spacing:1px;border:0;cursor:pointer;text-decoration:none;text-transform:uppercase;font-size:14px;position:relative}
+.btn.dark{background:var(--navy);color:var(--gold)}
+.meta{display:flex;justify-content:center;gap:24px;flex-wrap:wrap;margin-top:26px;font-size:14px;color:#d8d2c3;position:relative}
+.st.on{color:#7ee2a0}.st.off{color:#f2a3a3}
+section{padding:80px 6vw;max-width:1200px;margin:0 auto}
+h2{font-family:Cinzel;font-size:clamp(30px,4.5vw,50px);text-align:center;margin-bottom:8px}
+.lead{text-align:center;color:#59607a;margin-bottom:34px}
+.filt{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.filt button{font:inherit;padding:10px 18px;border:1px solid var(--navy);background:transparent;border-radius:99px;cursor:pointer}
+.filt button.on{background:var(--navy);color:var(--gold)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.ph-card{position:relative;aspect-ratio:1;border-radius:6px;overflow:hidden;background:linear-gradient(150deg,var(--navy),#33406a);color:var(--ivory)}
+.ph-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph-card .lbl{position:absolute;inset:auto 0 0 0;padding:14px;background:linear-gradient(transparent,#0f1a33ee);display:flex;justify-content:space-between;align-items:end;gap:8px}
+.ph-card .lbl button{font:inherit;font-size:12px;background:var(--gold);color:var(--navy);border:0;padding:7px 10px;border-radius:2px;cursor:pointer;font-weight:700}
+.ph-card.hide{display:none}
+.calm{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;max-width:900px;margin:0 auto}
+.calm div{text-align:center;padding:14px 4px;border-radius:6px;font-size:13px;background:#ebe4d3}
+.calm div b{display:block;font-family:Cinzel;font-size:16px;margin-bottom:6px}
+.calm .q{background:#cfe8d5}.calm .c{background:#f3d0c8}
+.leg{text-align:center;font-size:13px;color:#59607a;margin-top:14px}
+.menu{max-width:760px;margin:0 auto}
+.row{display:flex;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px solid #e0d8c4}
+.row b{font-family:Cinzel}.row i{flex:1;border-bottom:1px dotted #b9ae92}.row span{font-weight:700}
+.hours{list-style:none;max-width:520px;margin:30px auto 0}.hours li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #e0d8c4}.hours li.hoje{font-weight:700;color:#8a6b20}
+.cta{background:var(--navy);color:var(--ivory);text-align:center;padding:70px 6vw}
+.cta h2{color:var(--gold)}
+footer{background:#0a1226;color:#9aa3bf;padding:34px 6vw;font-size:14px;line-height:1.7;text-align:center}footer b{color:var(--ivory)}
+@media(max-width:600px){header{padding:50px 6vw 60px}header p{font-size:16px}.btn{width:100%;justify-content:center}section{padding:56px 5vw}.calm{grid-template-columns:repeat(4,1fr)}.gal{grid-template-columns:1fr 1fr}.ph-card .lbl{flex-direction:column;align-items:flex-start}}</style>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+</head>
+<body>
+
+<header>
+  <div class="crown"><i class="ph-fill ph-crown-simple"></i></div>
+  <h1>Dom do Corte<small>BARBEARIA</small></h1>
+  <p>Agora dá pra ver o trabalho antes de ir. Escolha o corte na galeria, toque em "Quero igual" e a mensagem já vai pro WhatsApp.</p>
+  <a class="btn" href="#galeria"><i class="ph ph-images"></i> Ver os cortes</a>
+  <div class="meta"><span><i class="ph-fill ph-star"></i> 4,8 no Google</span><span><i class="ph ph-map-pin"></i> R. Cinco Irmãos, 199 · Pq. Rebouças</span><span class="st" data-status></span></div>
+</header>
+<section id="galeria">
+  <h2>Galeria</h2>
+  <p class="lead">Fotos ilustrativas. No site de vocês entram as fotos reais (no Google já são 49).</p>
+  <div class="filt"><button class="on" data-f="todos">Todos</button><button data-f="degrade">Degradê</button><button data-f="navalhado">Navalhado</button><button data-f="barba">Barba</button><button data-f="infantil">Infantil</button></div>
+  <!-- TROCAR: fotos reais dos cortes -->
+  <div class="gal"><div class="ph-card" data-t="degrade"><img src="https://images.unsplash.com/photo-1634480257305-7f4ca3582e6a?auto=format&fit=crop&w=600&q=70" alt="Degradê" loading="lazy" onerror="this.remove()"><div class="lbl"><b>Degradê</b><button onclick="quero('Degradê')">Quero igual</button></div></div><div class="ph-card" data-t="navalhado"><img src="https://images.unsplash.com/photo-1672642150228-3fcd5826ec26?auto=format&fit=crop&w=600&q=70" alt="Navalhado" loading="lazy" onerror="this.remove()"><div class="lbl"><b>Navalhado</b><button onclick="quero('Navalhado')">Quero igual</button></div></div><div class="ph-card" data-t="barba"><img src="https://images.unsplash.com/photo-1621645582931-d1d3e6564943?auto=format&fit=crop&w=600&q=70" alt="Barba desenhada" loading="lazy" onerror="this.remove()"><div class="lbl"><b>Barba desenhada</b><button onclick="quero('Barba desenhada')">Quero igual</button></div></div><div class="ph-card" data-t="degrade"><img src="https://images.unsplash.com/photo-1675599193990-33d71150902b?auto=format&fit=crop&w=600&q=70" alt="Low fade" loading="lazy" onerror="this.remove()"><div class="lbl"><b>Low fade</b><button onclick="quero('Low fade')">Quero igual</button></div></div><div class="ph-card" data-t="infantil"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=70" alt="Corte infantil" loading="lazy" onerror="this.remove()"><div class="lbl"><b>Corte infantil</b><button onclick="quero('Corte infantil')">Quero igual</button></div></div><div class="ph-card" data-t="barba"><img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=600&q=70" alt="Barba + toalha quente" loading="lazy" onerror="this.remove()"><div class="lbl"><b>Barba + toalha quente</b><button onclick="quero('Barba + toalha quente')">Quero igual</button></div></div><div class="ph-card" data-t="navalhado"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=70" alt="Risca na navalha" loading="lazy" onerror="this.remove()"><div class="lbl"><b>Risca na navalha</b><button onclick="quero('Risca na navalha')">Quero igual</button></div></div><div class="ph-card" data-t="degrade"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=600&q=70" alt="Mid fade" loading="lazy" onerror="this.remove()"><div class="lbl"><b>Mid fade</b><button onclick="quero('Mid fade')">Quero igual</button></div></div></div>
+</section>
+<section style="background:#efe8d8;max-width:none">
+  <h2>Fuja da fila</h2>
+  <p class="lead">Sexta e sábado à tarde lotam. Terça e quinta de manhã e domingo são mais tranquilos.</p>
+  <div class="calm"><div><b>Seg</b>normal</div><div class="q"><b>Ter</b>manhã livre</div><div><b>Qua</b>normal</div><div class="q"><b>Qui</b>manhã livre</div><div class="c"><b>Sex</b>tarde cheia</div><div class="c"><b>Sáb</b>dia cheio</div><div class="q"><b>Dom</b>tranquilo</div></div>
+  <p class="leg">Verde: mais tranquilo · Vermelho: mais movimento (segundo o Google)</p>
+</section>
+<section>
+  <h2>Serviços</h2><p class="lead">Preços de exemplo.</p>
+  <div class="menu" id="menu"></div>
+  <ul class="hours" data-horas></ul>
+</section>
+<div class="cta"><h2>Seu horário te espera</h2><p style="margin:10px 0 24px;color:#d8d2c3">Estacionamento, entrada acessível e cartão ou aproximação.</p><button class="btn" onclick="quero('')"><i class="ph ph-whatsapp-logo"></i> Marcar pelo WhatsApp</button></div>
+<footer><b>Dom do Corte Barbearia</b> · Rua Cinco Irmãos, 199 · Parque Rebouças, São Paulo · (11) 98210-8914 · <a href="https://www.google.com/maps/search/?api=1&query=Dom+Do+Corte+Barbearia&query_place_id=ChIJs_jyOzlTzpQRIfuwS5cC0GA" target="_blank" rel="noopener">Google Maps</a><br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash) · preços de exemplo</footer>
+<script>
+const WA='5511982108914',H={1: [[10, 21]], 2: [[10, 21]], 3: [[10, 21]], 4: [[10, 21]], 5: [[10, 21]], 6: [[10, 21]], 0: [[10, 17]]},DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+function zap(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')}
+function agoraSP(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const g=k=>p.find(x=>x.type==k).value;let h=+g('hour');if(h==24)h=0;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:h*60+ +g('minute')}}
+function aberto(){const n=agoraSP();return (H[n.d]||[]).some(([a,b])=>n.m>=a*60&&n.m<b*60)}
+function hh(x){const h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')}
+function faixa(d){const r=H[d]||[];return r.length?r.map(([a,b])=>hh(a)+' às '+hh(b)).join(', '):'Fechado'}
+function tabela(el){const t=agoraSP().d;el.innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==t?'hoje':''}${(H[d]||[]).length?'':' off'}"><span>${DIAS[d]}</span><b>${faixa(d)}</b></li>`).join('')}
+function proxDias(n){const out=[],t=new Date();for(let i=0;out.length<n&&i<21;i++){const x=new Date(t);x.setDate(t.getDate()+i);out.push(x)}return out}
+function fmt(x){return DIAS[x.getDay()]+', '+x.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}
+document.querySelectorAll('[data-status]').forEach(e=>{const a=aberto();e.textContent=a?'Aberto agora':'Fechado agora';e.classList.add(a?'on':'off')});
+document.querySelectorAll('[data-horas]').forEach(tabela);
+</script>
+<script>
+
+document.getElementById('menu').innerHTML=[['Corte',40],['Degradê',45],['Navalhado',45],['Barba',35],['Corte + barba',75],['Infantil',35],['Sobrancelha',15]].map(r=>`<div class="row"><b>${r[0]}</b><i></i><span>R$ ${r[1]}</span></div>`).join('');
+document.querySelectorAll('.filt button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filt button').forEach(x=>x.classList.remove('on'));b.classList.add('on');const f=b.dataset.f;document.querySelectorAll('.ph-card').forEach(c=>c.classList.toggle('hide',f!='todos'&&c.dataset.t!=f))});
+function quero(n){zap('Olá! Vim pelo site da Dom do Corte.'+(n?' Vi o corte "'+n+'" na galeria e quero igual.':'')+' Qual horário vocês têm?')}
+
+</script>
+</body>
+</html>

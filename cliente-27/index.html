@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Exclusiva Barbearia | Parque Rebouças</title>
+<meta name="description" content="Barbearia no Parque Rebouças. Escolha o barbeiro, o serviço e o dia, e marque pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet"><style>
+:root{--r:#e11d2e;--k:#0a0a0a;--w:#fafafa;--g:#9ca3af}
+*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:Barlow,sans-serif;background:var(--w);color:var(--k)}
+.ph,.ph-fill{vertical-align:-.12em}a{color:inherit}
+.hero{background:var(--k);color:var(--w);display:grid;grid-template-columns:1.2fr 1fr;min-height:86vh;position:relative;overflow:hidden}
+.hero .t{padding:6vw;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:1}
+.vip{display:inline-flex;gap:8px;align-items:center;align-self:flex-start;border:1px solid var(--r);color:var(--r);padding:6px 14px;letter-spacing:3px;font-size:13px;font-weight:700;margin-bottom:20px}
+h1{font-family:'Bebas Neue';font-size:clamp(80px,13vw,180px);line-height:.85;letter-spacing:1px}
+h1 span{color:var(--r)}
+.hero p{font-size:19px;color:#d4d4d4;max-width:480px;margin:20px 0 28px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--r);color:#fff;padding:16px 28px;font:inherit;font-weight:700;font-size:17px;border:0;cursor:pointer;text-decoration:none;clip-path:polygon(0 0,100% 0,94% 100%,0 100%);padding-right:40px}
+.img{position:relative;background:#222;clip-path:polygon(14% 0,100% 0,100% 100%,0 100%)}
+.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15)}
+.stat{display:flex;gap:34px;margin-top:34px;flex-wrap:wrap}.stat b{font-family:'Bebas Neue';font-size:44px;color:var(--r);display:block;line-height:1}.stat span{font-size:13px;color:var(--g);letter-spacing:1px}
+.st{font-size:13px;font-weight:700;letter-spacing:2px;position:absolute;top:22px;right:24px;z-index:2;padding:6px 12px;background:#000a}.st.on{color:#4ade80}.st.off{color:#f87171}
+section{padding:80px 6vw}
+h2{font-family:'Bebas Neue';font-size:clamp(48px,7vw,84px);line-height:.9}
+.lead{color:#555;margin:10px 0 34px;font-size:17px}
+.barbers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px}
+.bb{border:3px solid var(--k);padding:24px;cursor:pointer;position:relative;background:#fff;transition:.15s}
+.bb.on{background:var(--k);color:#fff}.bb.on .tag{background:var(--r)}
+.bb .av{width:70px;height:70px;border-radius:50%;background:var(--r);color:#fff;display:grid;place-items:center;font-family:'Bebas Neue';font-size:34px;margin-bottom:14px}
+.bb b{font-family:'Bebas Neue';font-size:34px;display:block}.bb span{font-size:15px;opacity:.75}
+.tag{position:absolute;top:14px;right:14px;background:var(--k);color:#fff;font-size:12px;padding:4px 8px;letter-spacing:1px}
+.svcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;max-width:1000px;margin:26px 0}
+.sv{border:2px solid #ddd;padding:16px;cursor:pointer;display:flex;justify-content:space-between;gap:10px;font-weight:600}
+.sv.on{border-color:var(--r);background:#fff1f2}
+.form{max-width:1000px;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:12px;align-items:end}
+label{font-size:13px;color:#666;display:block;margin-bottom:6px;font-weight:600}
+input,select{width:100%;padding:14px;border:2px solid #ddd;font:inherit}
+.fid{background:var(--k);color:#fff;display:grid;grid-template-columns:1fr 1.2fr;gap:5vw;align-items:center}
+.stamps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;background:#171717;padding:26px;border:2px dashed #444}
+.stamps div{aspect-ratio:1;border:2px solid #444;border-radius:50%;display:grid;place-items:center;font-size:24px;color:#444}
+.stamps div.ok{border-color:var(--r);color:var(--r)}.stamps div.gift{background:var(--r);color:#fff;border-color:var(--r)}
+.hours{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;max-width:1000px}
+.hours li{border-left:5px solid var(--k);padding:10px 14px;background:#f1f1f1}.hours li span{display:block;font-size:13px;color:#666}.hours li.hoje{border-color:var(--r);background:#fff1f2}
+footer{background:var(--k);color:var(--g);padding:34px 6vw;font-size:14px;line-height:1.7}footer b{color:#fff}
+@media(max-width:860px){.hero,.fid{grid-template-columns:1fr}.img{min-height:300px;clip-path:none}.barbers{grid-template-columns:1fr}.form{grid-template-columns:1fr}}
+@media(max-width:600px){.hero .t{padding:56px 6vw 40px}.hero p{font-size:16px}.btn{width:100%;justify-content:center;clip-path:none;padding-right:28px}section{padding:56px 6vw}.stamps{padding:16px;gap:8px}}</style>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <span class="st" data-status></span>
+  <div class="t">
+    <span class="vip"><i class="ph-fill ph-seal-check"></i> EXCLUSIVA</span>
+    <h1>Seu barbeiro.<br><span>Sua hora.</span></h1>
+    <p>Escolha com quem cortar, o serviço e o dia. Na Exclusiva, no Parque Rebouças, o pessoal elogia o Júnior e o Douglas.</p>
+    <a class="btn" href="#marcar"><i class="ph ph-user-circle-check"></i> Escolher meu barbeiro</a>
+    <div class="stat"><div><b>5,0</b><span>NO GOOGLE</span></div><div><b>380+</b><span>FOTOS DE CORTES</span></div><div><b>8h</b><span>ABRE CEDO</span></div></div>
+  </div>
+  <!-- TROCAR: foto real da Exclusiva -->
+  <div class="img"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1000&q=70" alt="Barbeiro trabalhando" loading="lazy" onerror="this.remove()"></div>
+</header>
+<section id="marcar">
+  <h2>1. Com quem?</h2>
+  <div class="barbers" style="margin-top:26px">
+    <div class="bb" data-b="Júnior"><span class="tag">BARBEIRO</span><div class="av">J</div><b>Júnior</b><span>Degradê e acabamento</span></div>
+    <div class="bb" data-b="Douglas"><span class="tag">BARBEIRO</span><div class="av">D</div><b>Douglas</b><span>Barba e navalha</span></div>
+    <div class="bb on" data-b="Quem estiver livre"><span class="tag">MAIS RÁPIDO</span><div class="av"><i class="ph ph-lightning"></i></div><b>Quem estiver livre</b><span>O primeiro horário vago</span></div>
+  </div>
+  <h2 style="margin-top:60px">2. O quê?</h2>
+  <div class="svcs" id="svcs"></div>
+  <h2>3. Quando?</h2>
+  <form class="form" style="margin-top:22px" onsubmit="return enviar(this)">
+    <div><label>Seu nome</label><input name="n" required></div>
+    <div><label>Dia</label><select name="d" id="dia"></select></div>
+    <div><label>Horário</label><select name="h"><option>Manhã (a partir das 8h)</option><option>Almoço</option><option>Tarde</option><option>Noite</option></select></div>
+    <button class="btn"><i class="ph ph-whatsapp-logo"></i> <span id="tot">Enviar</span></button>
+  </form>
+</section>
+<section class="fid">
+  <div><h2>Cartão fidelidade</h2><p class="lead" style="color:#bbb">Exemplo: a cada 9 cortes, o 10º é por conta da casa. O dono define a regra.</p></div>
+  <div class="stamps"><div class="ok"><i class="ph-fill ph-scissors"></i></div><div class="ok"><i class="ph-fill ph-scissors"></i></div><div class="ok"><i class="ph-fill ph-scissors"></i></div><div><i class="ph ph-scissors"></i></div><div><i class="ph ph-scissors"></i></div><div><i class="ph ph-scissors"></i></div><div><i class="ph ph-scissors"></i></div><div><i class="ph ph-scissors"></i></div><div><i class="ph ph-scissors"></i></div><div class="gift"><i class="ph-fill ph-gift"></i></div></div>
+</section>
+<section><h2>Horários</h2><p class="lead">Sábado vai até as 21h. Movimento maior: terça à noite, quarta de manhã e sábado o dia todo.</p><ul class="hours" data-horas></ul></section>
+<footer><b>Exclusiva Barbearia</b> · R. Castanho Mirim, 106 · Parque Rebouças, São Paulo · (11) 91607-3171 · <a href="https://www.google.com/maps/search/?api=1&query=Exclusiva+barbearia&query_place_id=ChIJkffYbz9VzpQR67AxcgtYhDY" target="_blank" rel="noopener">Google Maps</a><br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash) · preços de exemplo</footer>
+<script>
+const WA='5511916073171',H={1: [[8, 20]], 2: [[8, 20]], 3: [[8, 20]], 4: [[8, 20]], 5: [[8, 20]], 6: [[8, 21]], 0: [[9, 14]]},DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+function zap(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')}
+function agoraSP(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const g=k=>p.find(x=>x.type==k).value;let h=+g('hour');if(h==24)h=0;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:h*60+ +g('minute')}}
+function aberto(){const n=agoraSP();return (H[n.d]||[]).some(([a,b])=>n.m>=a*60&&n.m<b*60)}
+function hh(x){const h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')}
+function faixa(d){const r=H[d]||[];return r.length?r.map(([a,b])=>hh(a)+' às '+hh(b)).join(', '):'Fechado'}
+function tabela(el){const t=agoraSP().d;el.innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==t?'hoje':''}${(H[d]||[]).length?'':' off'}"><span>${DIAS[d]}</span><b>${faixa(d)}</b></li>`).join('')}
+function proxDias(n){const out=[],t=new Date();for(let i=0;out.length<n&&i<21;i++){const x=new Date(t);x.setDate(t.getDate()+i);out.push(x)}return out}
+function fmt(x){return DIAS[x.getDay()]+', '+x.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}
+document.querySelectorAll('[data-status]').forEach(e=>{const a=aberto();e.textContent=a?'Aberto agora':'Fechado agora';e.classList.add(a?'on':'off')});
+document.querySelectorAll('[data-horas]').forEach(tabela);
+</script>
+<script>
+
+const S=[['Corte',40],['Degradê',45],['Barba',35],['Corte + barba',70],['Bigode',15],['Infantil',35]];
+const sv=document.getElementById('svcs');sv.innerHTML=S.map((s,i)=>`<div class="sv" data-i="${i}"><span>${s[0]}</span><span>R$ ${s[1]}</span></div>`).join('');
+sv.querySelectorAll('.sv').forEach(e=>e.onclick=()=>{e.classList.toggle('on');tot()});
+let barb='Quem estiver livre';document.querySelectorAll('.bb').forEach(b=>b.onclick=()=>{document.querySelectorAll('.bb').forEach(x=>x.classList.remove('on'));b.classList.add('on');barb=b.dataset.b});
+const sel=()=>[...sv.querySelectorAll('.on')].map(e=>S[e.dataset.i]);
+function tot(){const p=sel();document.getElementById('tot').textContent=p.length?'Enviar · R$ '+p.reduce((a,x)=>a+x[1],0):'Enviar'}
+const dia=document.getElementById('dia');proxDias(7).forEach(x=>{const o=document.createElement('option');o.textContent=fmt(x);dia.appendChild(o)});
+function enviar(f){const v=new FormData(f),p=sel();zap(`Olá! Vim pelo site da Exclusiva.\nNome: ${v.get('n')}\nBarbeiro: ${barb}\nServiço: ${p.length?p.map(x=>x[0]).join(', '):'Corte'}\nDia: ${v.get('d')}\nHorário: ${v.get('h')}`);return false}
+
+</script>
+</body>
+</html>

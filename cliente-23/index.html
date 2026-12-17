@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Club 13 Barbearia | Jardim Umarizal</title>
+<meta name="description" content="Barbearia no Jardim Umarizal. Navalhado, militar e vintage. Hora marcada de segunda a sexta.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet"><style>
+:root{--felt:#0d0d0d;--gold:#d4af37;--cream:#f5efe0;--red:#b3262e}
+*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:Inter,sans-serif;background:var(--felt);color:var(--cream)}
+.ph,.ph-fill{vertical-align:-.12em}
+a{color:inherit}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;border-bottom:1px solid #2a2a2a;font-size:14px;gap:10px;flex-wrap:wrap}
+.top b{font-family:'Playfair Display';font-size:20px;color:var(--gold)}
+.pill{padding:6px 12px;border-radius:99px;font-weight:600;font-size:13px}.pill.on{background:#1f5f2e}.pill.off{background:#5a1a1e}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:5vw;align-items:center;padding:7vw 6vw}
+.big{font-family:'Playfair Display';font-size:clamp(120px,20vw,260px);line-height:.8;color:var(--gold);position:relative}
+.big small{display:block;font-size:.17em;letter-spacing:.5em;color:var(--cream);margin-top:14px}
+.hero p{font-size:19px;color:#cfc6b0;max-width:520px;margin:24px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#111;padding:15px 26px;border-radius:8px;font-weight:700;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.card{background:var(--cream);color:#111;border-radius:18px;aspect-ratio:3/4;position:relative;overflow:hidden;box-shadow:0 30px 60px #0008;transform:rotate(3deg)}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .c{position:absolute;font-family:'Playfair Display';font-size:46px;font-weight:700;color:var(--red);line-height:1;text-align:center;background:var(--cream);padding:10px 12px;border-radius:10px}
+.card .c1{top:14px;left:14px}.card .c2{bottom:14px;right:14px;transform:rotate(180deg)}
+.today{margin:0 6vw;border:1px solid var(--gold);border-radius:16px;padding:26px;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center}
+.today i{font-size:44px;color:var(--gold)}.today h3{font-family:'Playfair Display';font-size:26px}.today p{color:#cfc6b0}
+section{padding:80px 6vw}
+h2{font-family:'Playfair Display';font-size:clamp(36px,5vw,56px);color:var(--gold);margin-bottom:8px}
+.lead{color:#a9a08a;margin-bottom:34px}
+.deck{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.svc{background:#161616;border:1px solid #2e2e2e;border-radius:14px;padding:22px;cursor:pointer;transition:.15s;position:relative}
+.svc:hover{border-color:var(--gold)}.svc.on{border-color:var(--gold);background:#221d0d}
+.svc .s{font-size:26px;color:var(--gold)}.svc b{display:block;font-size:18px;margin:10px 0 4px}.svc span{color:#a9a08a;font-size:14px}
+.svc .p{position:absolute;top:20px;right:20px;font-weight:700}
+form{margin-top:30px;background:#161616;border-radius:16px;padding:24px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;align-items:end}
+label{font-size:13px;color:#a9a08a;display:block;margin-bottom:6px}
+input,select{width:100%;padding:13px;border-radius:8px;border:1px solid #333;background:#0d0d0d;color:var(--cream);font:inherit}
+#aviso{grid-column:1/-1;color:var(--gold);font-size:15px;min-height:1em}
+form .btn{grid-column:1/-1;justify-content:center}
+.hours{list-style:none;max-width:520px}.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed #333}
+.hours li.hoje{color:var(--gold);font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+.quote{font-family:'Playfair Display';font-size:24px;line-height:1.4;border-left:3px solid var(--gold);padding-left:20px;color:#e9dfc6}
+footer{border-top:1px solid #2a2a2a;padding:36px 6vw;font-size:14px;color:#8d8570;line-height:1.7}footer b{color:var(--cream)}
+@media(max-width:820px){.hero,.two{grid-template-columns:1fr}.card{max-width:300px;margin:0 auto}.today{grid-template-columns:1fr;text-align:center}form{grid-template-columns:1fr}}
+@media(max-width:600px){.hero{padding:48px 6vw}.hero p{font-size:16px}.btn{width:100%;justify-content:center}section{padding:56px 6vw}.today{margin:0 4vw;padding:20px}}</style>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+</head>
+<body>
+
+<div class="top"><b>Club 13</b><span class="pill" data-status></span><span><i class="ph ph-map-pin"></i> R. Maniçoba, 31 B · Jd. Umarizal</span></div>
+<header class="hero">
+  <div>
+    <div class="big">13<small>BARBEARIA</small></div>
+    <p>Corte navalhado, militar e estilo vintage no Jardim Umarizal. Nota 4,8 com 84 avaliações no Google, e o pessoal sempre elogia o Maciel.</p>
+    <a class="btn" href="#marcar"><i class="ph ph-calendar-check"></i> Marcar horário</a>
+    <a class="btn ghost" href="#horarios" style="margin-left:8px">Ver horários</a>
+  </div>
+  <!-- TROCAR: foto real da Club 13 -->
+  <div class="card"><img src="https://images.unsplash.com/photo-1634480257305-7f4ca3582e6a?auto=format&fit=crop&w=800&q=70" alt="Barbeiro fazendo corte" loading="lazy" onerror="this.remove()"><span class="c c1">13<br>♠</span><span class="c c2">13<br>♠</span></div>
+</header>
+<div class="today" id="hoje"><i class="ph ph-cards"></i><div><h3 id="hojeT"></h3><p id="hojeP"></p></div><a class="btn" href="#marcar" id="hojeB">Marcar</a></div>
+<section>
+  <h2>Escolha suas cartas</h2>
+  <p class="lead">Toque em um ou mais serviços. O total aparece na hora.</p>
+  <div class="deck" id="deck"></div>
+  <form id="marcar" onsubmit="return enviar(this)">
+    <div><label>Seu nome</label><input name="n" required placeholder="Ex: Rafael"></div>
+    <div><label>Dia</label><select name="d" id="dia"></select></div>
+    <div><label>Período</label><select name="h"><option>Manhã</option><option>Tarde</option><option>Noite (até 20h)</option></select></div>
+    <div id="aviso"></div>
+    <button class="btn"><i class="ph ph-whatsapp-logo"></i> <span id="tot">Escolha um serviço</span></button>
+  </form>
+</section>
+<section id="horarios" style="background:#121212">
+  <div class="two">
+    <div><h2>Horários</h2><p class="lead">Segunda a sexta com hora marcada. Fim de semana é por ordem de chegada.</p><ul class="hours" data-horas></ul></div>
+    <div><h2>O clube</h2><p class="quote">Ambiente de família, criança bem-vinda e pagamento no cartão ou por aproximação. Terça à tarde e quarta enchem rápido: marque antes.</p></div>
+  </div>
+</section>
+<footer><b>Club 13 Barbearia</b> · R. Maniçoba, 31 B · Jardim Umarizal, São Paulo · (11) 98522-7395 · <a href="https://www.google.com/maps/search/?api=1&query=Club+13+Barbearia&query_place_id=ChIJA1awQQBUzpQRSMv2SWVGDa0" target="_blank" rel="noopener">Abrir no Google Maps</a><br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash) · preços de exemplo</footer>
+<script>
+const WA='5511985227395',H={1: [[10, 20]], 2: [[10, 20]], 3: [[10, 20]], 4: [[10, 20]], 5: [[10, 20]], 6: [[10, 18]], 0: [[9, 13]]},DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+function zap(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')}
+function agoraSP(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const g=k=>p.find(x=>x.type==k).value;let h=+g('hour');if(h==24)h=0;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:h*60+ +g('minute')}}
+function aberto(){const n=agoraSP();return (H[n.d]||[]).some(([a,b])=>n.m>=a*60&&n.m<b*60)}
+function hh(x){const h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')}
+function faixa(d){const r=H[d]||[];return r.length?r.map(([a,b])=>hh(a)+' às '+hh(b)).join(', '):'Fechado'}
+function tabela(el){const t=agoraSP().d;el.innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==t?'hoje':''}${(H[d]||[]).length?'':' off'}"><span>${DIAS[d]}</span><b>${faixa(d)}</b></li>`).join('')}
+function proxDias(n){const out=[],t=new Date();for(let i=0;out.length<n&&i<21;i++){const x=new Date(t);x.setDate(t.getDate()+i);out.push(x)}return out}
+function fmt(x){return DIAS[x.getDay()]+', '+x.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}
+document.querySelectorAll('[data-status]').forEach(e=>{const a=aberto();e.textContent=a?'Aberto agora':'Fechado agora';e.classList.add(a?'on':'off')});
+document.querySelectorAll('[data-horas]').forEach(tabela);
+</script>
+<script>
+
+const S=[['♠','Corte','tesoura ou máquina',40],['♥','Navalhado','acabamento na navalha',45],['♦','Barba','toalha quente',35],['♣','Corte + barba','o combo da casa',70],['♠','Militar','curto e alinhado',35],['♥','Vintage','topete, risca e pomada',50]];
+const deck=document.getElementById('deck');
+deck.innerHTML=S.map((s,i)=>`<div class="svc" data-i="${i}"><span class="s">${s[0]}</span><span class="p">R$ ${s[3]}</span><b>${s[1]}</b><span>${s[2]}</span></div>`).join('');
+const sel=()=>[...deck.querySelectorAll('.on')].map(e=>S[e.dataset.i]);
+deck.querySelectorAll('.svc').forEach(e=>e.onclick=()=>{e.classList.toggle('on');tot()});
+function tot(){const p=sel();document.getElementById('tot').textContent=p.length?'Pedir '+p.map(x=>x[1]).join(' + ')+' · R$ '+p.reduce((a,x)=>a+x[3],0):'Escolha um serviço'}
+const dia=document.getElementById('dia');
+proxDias(8).forEach(x=>{const o=document.createElement('option');o.value=x.getDay();o.textContent=fmt(x)+((x.getDay()%6==0)?' (ordem de chegada)':'');dia.appendChild(o)});
+dia.onchange=()=>{const w=+dia.value;document.getElementById('aviso').textContent=(w==0||w==6)?'Fim de semana não tem agendamento: é só chegar ('+faixa(w)+'). Se quiser, mande a mensagem pra saber como está o movimento.':''};
+function enviar(f){const v=new FormData(f),p=sel(),w=+dia.value;const s=p.length?p.map(x=>x[1]).join(', '):'Corte';
+zap(`Olá! Vim pelo site da Club 13.\nNome: ${v.get('n')}\nServiço: ${s}\nDia: ${dia.options[dia.selectedIndex].text}\nPeríodo: ${v.get('h')}`+((w==0||w==6)?'\n(Sei que fim de semana é por ordem de chegada, queria saber o movimento.)':''));return false}
+(function(){const d=agoraSP().d,we=(d==0||d==6);document.getElementById('hojeT').textContent='Hoje: '+(we?'por ordem de chegada':'com hora marcada');
+document.getElementById('hojeP').textContent=DIAS[d]+', '+faixa(d)+'. '+(we?'Sem agendamento: é só aparecer.':'Garanta seu horário pelo WhatsApp em 1 minuto.');
+if(we)document.getElementById('hojeB').textContent='Ver serviços'})();
+
+</script>
+</body>
+</html>

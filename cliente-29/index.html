@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Barbearia Nova Era | Jardim Rebouças</title>
+<meta name="description" content="Barbearia nova no Jardim Rebouças. Abre às 6h de segunda a quinta. Marque pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet"><style>
+:root{--d:#0b1d2a;--o:#ff8a3d;--y:#ffd166;--t:#2ec4b6;--w:#f8fbfc}
+*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:Sora,sans-serif;background:var(--w);color:var(--d)}
+.ph,.ph-fill{vertical-align:-.12em}a{color:inherit}
+.hero{min-height:88vh;background:linear-gradient(180deg,#0b1d2a 0%,#193a52 45%,#ff8a3d 85%,#ffd166 100%);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:70px 6vw 120px;position:relative;overflow:hidden}
+.sun{position:absolute;bottom:-140px;left:50%;transform:translateX(-50%);width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,#ffe8a3,#ffb347 60%,transparent 70%)}
+.new{background:var(--t);color:var(--d);font-weight:700;font-size:13px;padding:7px 14px;border-radius:99px;letter-spacing:2px;margin-bottom:22px;position:relative}
+h1{font-size:clamp(50px,9vw,120px);line-height:.95;font-weight:800;position:relative}
+h1 span{color:var(--y)}
+.hero p{font-size:19px;max-width:580px;margin:22px 0 30px;color:#e3eef5;position:relative}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--d);color:#fff;padding:16px 28px;border-radius:16px;font:inherit;font-weight:700;border:0;cursor:pointer;text-decoration:none;position:relative}
+.btn.o{background:var(--o)}
+.st{position:absolute;top:20px;right:24px;font-size:13px;padding:6px 12px;border-radius:99px;background:#ffffff1f}.st.on{color:#7cf2b0}.st.off{color:#ffb3a7}
+section{padding:80px 6vw}
+h2{font-size:clamp(34px,5vw,56px);font-weight:800;margin-bottom:8px}
+.lead{color:#4e6474;margin-bottom:32px;max-width:640px}
+.early{display:grid;grid-template-columns:1fr 1.2fr;gap:5vw;align-items:center;max-width:1100px}
+.clock{background:var(--d);color:#fff;border-radius:30px;padding:34px;text-align:center}
+.clock .big{font-size:clamp(60px,10vw,110px);font-weight:800;color:var(--y);line-height:1}
+.clock p{color:#a9c2d4;margin-top:10px}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}
+.slot{padding:14px 6px;border-radius:14px;border:2px solid #d4e3ea;text-align:center;font-weight:700;cursor:pointer}
+.slot.on{background:var(--o);border-color:var(--o);color:#fff}
+label{font-size:13px;color:#4e6474;display:block;margin:12px 0 6px;font-weight:600}
+input,select{width:100%;padding:14px;border-radius:12px;border:2px solid #d4e3ea;font:inherit}
+.svcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;max-width:1100px}
+.svc{background:#fff;border-radius:22px;padding:22px;border:1px solid #e3edf1}
+.svc i{font-size:30px;color:var(--t)}.svc b{display:block;font-size:18px;margin:10px 0 4px}.svc span{color:#4e6474;font-size:14px}.svc em{font-style:normal;font-weight:800;display:block;margin-top:10px}
+.promo{background:linear-gradient(90deg,var(--o),var(--y));border-radius:30px;padding:40px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;max-width:1100px}
+.promo h3{font-size:30px}
+.hours{list-style:none;max-width:520px}.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #e3edf1}.hours li.hoje{color:var(--o);font-weight:800}.hours li.off b{color:#9aa9b3}
+.rate{max-width:1100px;margin-top:40px;background:var(--d);color:#fff;border-radius:30px;padding:34px;display:flex;gap:20px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+footer{background:var(--d);color:#a9c2d4;padding:34px 6vw;font-size:14px;line-height:1.7}footer b{color:#fff}
+@media(max-width:820px){.early,.promo{grid-template-columns:1fr}}
+@media(max-width:600px){.hero{padding:60px 6vw 100px}.hero p{font-size:16px}.btn{width:100%;justify-content:center}section{padding:56px 6vw}.slots{grid-template-columns:repeat(3,1fr)}.promo,.rate{padding:24px}}</style>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <span class="st" data-status></span><div class="sun"></div>
+  <span class="new">NOVA NO BAIRRO</span>
+  <h1>Corte às <span>6 da manhã.</span></h1>
+  <p>A Barbearia Nova Era abre cedo, de segunda a quinta, pra você sair alinhado antes do trabalho. Na R. Clemente Rocha, no Jardim Rebouças.</p>
+  <a class="btn" href="#cedo"><i class="ph ph-sun-horizon"></i> Pegar horário cedo</a>
+</header>
+<section id="cedo">
+  <div class="early">
+    <div class="clock"><div class="big">06:00</div><p>Seg a qui, das 6h às 13h<br>Sexta, das 8h às 19h</p></div>
+    <form onsubmit="return enviar(this)">
+      <h2>Antes do trabalho</h2>
+      <p class="lead">Escolha o dia e um horário da manhã. Chega, corta e sai sem atraso.</p>
+      <label>Dia</label><select id="dia"></select>
+      <label>Horário</label><div class="slots" id="slots"></div>
+      <label>Serviço</label><select id="svc"></select>
+      <label>Seu nome</label><input name="n" required>
+      <button class="btn o" style="margin-top:18px"><i class="ph ph-whatsapp-logo"></i> Reservar pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+<section style="background:#eef5f8">
+  <h2>Serviços</h2><p class="lead">Atendimento com hora marcada e tratamento especial. Preços de exemplo.</p>
+  <div class="svcs" id="svcs"></div>
+</section>
+<section>
+  <div class="promo"><div><h3>Primeira visita?</h3><p>Exemplo de oferta de inauguração: barba de cortesia no primeiro corte. O dono define a oferta.</p></div><button class="btn" onclick="zap('Olá! Vim pelo site da Nova Era. É minha primeira vez, quero marcar um horário.')">Quero estrear</button></div>
+  <div style="margin-top:60px"><h2>Horários</h2><ul class="hours" data-horas></ul></div>
+  <div class="rate"><div><b style="font-size:22px">Já cortou aqui?</b><br><span style="color:#a9c2d4">Barbearia nova cresce com avaliação. Deixe a sua no Google.</span></div><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=Barbearia+nova+Era+Rua+Clemente+Rocha+101b&query_place_id=ChIJBRMy8dRTzpQRIvMYtBkBLzU" target="_blank" rel="noopener"><i class="ph ph-star"></i> Avaliar no Google</a></div>
+</section>
+<footer><b>Barbearia Nova Era</b> · R. Clemente Rocha, 101b · Jardim Rebouças, São Paulo · (11) 95446-6311<br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash) · preços de exemplo</footer>
+<script>
+const WA='5511954466311',H={1: [[6, 13]], 2: [[6, 13]], 3: [[6, 13]], 4: [[6, 13]], 5: [[8, 19]], 6: [], 0: []},DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+function zap(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')}
+function agoraSP(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const g=k=>p.find(x=>x.type==k).value;let h=+g('hour');if(h==24)h=0;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:h*60+ +g('minute')}}
+function aberto(){const n=agoraSP();return (H[n.d]||[]).some(([a,b])=>n.m>=a*60&&n.m<b*60)}
+function hh(x){const h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')}
+function faixa(d){const r=H[d]||[];return r.length?r.map(([a,b])=>hh(a)+' às '+hh(b)).join(', '):'Fechado'}
+function tabela(el){const t=agoraSP().d;el.innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==t?'hoje':''}${(H[d]||[]).length?'':' off'}"><span>${DIAS[d]}</span><b>${faixa(d)}</b></li>`).join('')}
+function proxDias(n){const out=[],t=new Date();for(let i=0;out.length<n&&i<21;i++){const x=new Date(t);x.setDate(t.getDate()+i);out.push(x)}return out}
+function fmt(x){return DIAS[x.getDay()]+', '+x.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}
+document.querySelectorAll('[data-status]').forEach(e=>{const a=aberto();e.textContent=a?'Aberto agora':'Fechado agora';e.classList.add(a?'on':'off')});
+document.querySelectorAll('[data-horas]').forEach(tabela);
+</script>
+<script>
+
+const S=[['ph-scissors','Corte','tesoura ou máquina',35],['ph-razor-blade','Navalhado','acabamento na navalha',40],['ph-fire','Barba com toalha quente','relaxa antes do dia',35],['ph-shield-star','Militar','curto, rápido e alinhado',30],['ph-wind','Alisamento','cabelo mais fácil de arrumar',60],['ph-star','Corte + barba','o combo do dia',65]];
+document.getElementById('svcs').innerHTML=S.map(s=>`<div class="svc"><i class="ph ${s[0]}"></i><b>${s[1]}</b><span>${s[2]}</span><em>R$ ${s[3]}</em></div>`).join('');
+const svc=document.getElementById('svc');S.forEach(s=>{const o=document.createElement('option');o.textContent=s[1];svc.appendChild(o)});
+const dia=document.getElementById('dia');const ds=proxDias(10).filter(x=>(H[x.getDay()]||[]).length);
+ds.forEach((x,i)=>{const o=document.createElement('option');o.value=i;o.textContent=fmt(x)+' ('+faixa(x.getDay())+')';dia.appendChild(o)});
+let slot=null;function slots(){const x=ds[+dia.value||0];const [a]=H[x.getDay()][0];const el=document.getElementById('slots');el.innerHTML='';slot=null;
+for(let m=a*60;m<a*60+150;m+=30){const t=String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');const e=document.createElement('div');e.className='slot';e.textContent=t;e.onclick=()=>{el.querySelectorAll('.slot').forEach(y=>y.classList.remove('on'));e.classList.add('on');slot=t};el.appendChild(e)}}
+dia.onchange=slots;slots();
+function enviar(f){const v=new FormData(f);zap(`Olá! Vim pelo site da Nova Era.\nNome: ${v.get('n')}\nServiço: ${svc.value}\nDia: ${dia.options[dia.selectedIndex].text}\nHorário: ${slot||'o mais cedo possível'}`);return false}
+
+</script>
+</body>
+</html>

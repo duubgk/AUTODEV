@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Edy Cabeleireiros & Barbeiros | Jardim Maria Duarte</title>
+<meta name="description" content="Cabeleireiros e barbeiros no Jardim Maria Duarte. Escolha o horário exato e confirme pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"><style>
+:root{--t:#0f766e;--t2:#14b8a6;--m:#ecfdf8;--k:#0b2b29;--c:#fb7185}
+*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:Poppins,sans-serif;background:#fff;color:var(--k)}
+.ph,.ph-fill{vertical-align:-.12em}a{color:inherit}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;gap:10px;flex-wrap:wrap}
+.logo{font-weight:700;font-size:20px}.logo span{color:var(--t)}
+.st{padding:6px 12px;border-radius:99px;font-size:13px;font-weight:600}.st.on{background:#d1fae5;color:#065f46}.st.off{background:#ffe4e6;color:#9f1239}
+.hero{margin:0 4vw;border-radius:34px;background:linear-gradient(135deg,var(--t),var(--t2));color:#fff;display:grid;grid-template-columns:1.1fr .9fr;overflow:hidden}
+.hero .t{padding:5vw}
+.tag{display:inline-block;background:#ffffff26;padding:7px 14px;border-radius:99px;font-size:13px;margin-bottom:18px}
+h1{font-size:clamp(44px,6.5vw,86px);line-height:1;font-weight:700}
+.hero p{font-size:18px;margin:20px 0 28px;color:#ccfbf1;max-width:480px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--t);padding:15px 26px;border-radius:14px;font:inherit;font-weight:700;border:0;cursor:pointer;text-decoration:none}
+.btn.d{background:var(--t);color:#fff}
+.pic{position:relative;min-height:380px}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .q{position:absolute;left:18px;bottom:18px;right:18px;background:#fff;color:var(--k);border-radius:18px;padding:16px;display:flex;gap:12px;align-items:center;font-size:14px}
+.pic .q i{font-size:30px;color:var(--c)}
+section{padding:80px 6vw}
+h2{font-size:clamp(32px,4.5vw,52px);font-weight:700;margin-bottom:8px}
+.lead{color:#4b6b68;margin-bottom:30px;max-width:640px}
+.agenda{display:grid;grid-template-columns:1fr 1.3fr;gap:30px;max-width:1150px}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.day{border:2px solid #d5efe9;border-radius:16px;padding:12px 6px;text-align:center;cursor:pointer;font-size:14px}
+.day b{display:block;font-size:20px}.day.on{background:var(--t);border-color:var(--t);color:#fff}
+.times{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px;max-height:300px;overflow:auto;padding:4px}
+.tm{border:2px solid #d5efe9;border-radius:12px;padding:10px 4px;text-align:center;cursor:pointer;font-weight:600}
+.tm.on{background:var(--c);border-color:var(--c);color:#fff}.tm.past{opacity:.3;pointer-events:none}
+.card{background:var(--m);border-radius:24px;padding:24px}
+label{font-size:13px;color:#4b6b68;display:block;margin:14px 0 6px;font-weight:600}
+input,select{width:100%;padding:13px;border-radius:12px;border:2px solid #d5efe9;font:inherit;background:#fff}
+.who{display:flex;gap:8px;flex-wrap:wrap}.who span{padding:10px 14px;border-radius:99px;border:2px solid #d5efe9;cursor:pointer;background:#fff;font-size:14px}.who span.on{border-color:var(--t);background:var(--t);color:#fff}
+.sum{margin-top:18px;font-weight:600}
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1150px}
+.vals div{border-radius:24px;padding:26px;background:var(--m)}.vals i{font-size:34px;color:var(--t)}.vals b{display:block;font-size:19px;margin:10px 0 6px}
+.hours{list-style:none;max-width:500px}.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #d5efe9}.hours li.hoje{color:var(--t);font-weight:700}
+footer{background:var(--k);color:#a7c4c0;padding:34px 6vw;font-size:14px;line-height:1.7}footer b{color:#fff}
+@media(max-width:860px){.hero,.agenda,.vals{grid-template-columns:1fr}}
+@media(max-width:600px){.hero{margin:0 3vw;border-radius:24px}.hero .t{padding:40px 6vw}.hero p{font-size:16px}.btn{width:100%;justify-content:center}section{padding:52px 5vw}.days{grid-template-columns:repeat(3,1fr)}.card{padding:18px}}</style>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+</head>
+<body>
+
+<nav><span class="logo">Edy <span>cabeleireiros &amp; barbeiros</span></span><span class="st" data-status></span></nav>
+<header class="hero">
+  <div class="t">
+    <span class="tag"><i class="ph-fill ph-star"></i> 4,8 com 51 avaliações no Google</span>
+    <h1>Hora marcada.<br>Sem espera.</h1>
+    <p>Escolha o dia e o horário exato. Você chega, senta e é atendido. Corte masculino, feminino e infantil no Jardim Maria Duarte.</p>
+    <a class="btn" href="#agenda"><i class="ph ph-clock"></i> Ver horários livres</a>
+  </div>
+  <!-- TROCAR: foto real do Edy -->
+  <div class="pic"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=900&q=70" alt="Salão" loading="lazy" onerror="this.remove()"><div class="q"><i class="ph-fill ph-heart"></i><span>Nossa missão: cuidar da sua autoestima e da sua qualidade de vida.</span></div></div>
+</header>
+<section id="agenda">
+  <h2>Escolha seu horário</h2>
+  <p class="lead">Cada dia tem um horário diferente, e a agenda já mostra certinho. Os horários são sugestões: a confirmação vem pelo WhatsApp.</p>
+  <div class="agenda">
+    <div><div class="days" id="days"></div><label>Horários do dia</label><div class="times" id="times"></div></div>
+    <form class="card" onsubmit="return enviar(this)">
+      <label style="margin-top:0">Pra quem?</label><div class="who" id="who"><span class="on">Homem</span><span>Mulher</span><span>Criança</span></div>
+      <label>Serviço</label><select id="svc"></select>
+      <label>Seu nome</label><input name="n" required>
+      <div class="sum" id="sum">Escolha um horário ao lado.</div>
+      <button class="btn d" style="margin-top:16px;width:100%;justify-content:center"><i class="ph ph-whatsapp-logo"></i> Confirmar pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+<section style="background:#f7fffd">
+  <div class="vals">
+    <div><i class="ph ph-wheelchair"></i><b>Acessível</b>Estacionamento e banheiro com acessibilidade.</div>
+    <div><i class="ph ph-users-three"></i><b>Pra família toda</b>Cabeleireiros e barbeiros no mesmo lugar, criança bem-vinda.</div>
+    <div><i class="ph ph-credit-card"></i><b>Pague como quiser</b>Crédito, débito e aproximação.</div>
+  </div>
+  <div style="margin-top:60px"><h2>Horários</h2><ul class="hours" data-horas></ul></div>
+</section>
+<footer><b>Edy cabeleireiros &amp; barbeiros</b> · Rua José Maria Pinto Zilli, 389 · Jardim Maria Duarte, São Paulo · (11) 97594-2540 · <a href="https://www.google.com/maps/search/?api=1&query=Edy+cabeleireiros+%26+barbeiros&query_place_id=ChIJy7v8RQNUzpQRNFBC_4B0mqA" target="_blank" rel="noopener">Google Maps</a><br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash) · preços de exemplo</footer>
+<script>
+const WA='5511975942540',H={1: [[8, 19.5]], 2: [[9, 18]], 3: [[8, 20]], 4: [[8, 20]], 5: [[8, 20]], 6: [[9, 17.5]], 0: [[9, 13]]},DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+function zap(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')}
+function agoraSP(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const g=k=>p.find(x=>x.type==k).value;let h=+g('hour');if(h==24)h=0;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:h*60+ +g('minute')}}
+function aberto(){const n=agoraSP();return (H[n.d]||[]).some(([a,b])=>n.m>=a*60&&n.m<b*60)}
+function hh(x){const h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')}
+function faixa(d){const r=H[d]||[];return r.length?r.map(([a,b])=>hh(a)+' às '+hh(b)).join(', '):'Fechado'}
+function tabela(el){const t=agoraSP().d;el.innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==t?'hoje':''}${(H[d]||[]).length?'':' off'}"><span>${DIAS[d]}</span><b>${faixa(d)}</b></li>`).join('')}
+function proxDias(n){const out=[],t=new Date();for(let i=0;out.length<n&&i<21;i++){const x=new Date(t);x.setDate(t.getDate()+i);out.push(x)}return out}
+function fmt(x){return DIAS[x.getDay()]+', '+x.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}
+document.querySelectorAll('[data-status]').forEach(e=>{const a=aberto();e.textContent=a?'Aberto agora':'Fechado agora';e.classList.add(a?'on':'off')});
+document.querySelectorAll('[data-horas]').forEach(tabela);
+</script>
+<script>
+
+const SV={Homem:[['Corte masculino',40],['Barba',30],['Corte + barba',65],['Sobrancelha',15]],Mulher:[['Corte feminino',60],['Escova',45],['Hidratação',70],['Progressiva',150]],Criança:[['Corte infantil',35]]};
+let who='Homem',dsel=null,tsel=null;const svc=document.getElementById('svc');
+function fill(){svc.innerHTML=SV[who].map(s=>`<option>${s[0]} · R$ ${s[1]}</option>`).join('')}fill();
+document.querySelectorAll('#who span').forEach(s=>s.onclick=()=>{document.querySelectorAll('#who span').forEach(x=>x.classList.remove('on'));s.classList.add('on');who=s.textContent;fill()});
+const days=document.getElementById('days'),ds=proxDias(8);
+ds.forEach((x,i)=>{const e=document.createElement('div');e.className='day'+(i==0?' on':'');e.innerHTML=DIAS[x.getDay()].slice(0,3)+'<b>'+x.getDate()+'</b>';e.onclick=()=>{days.querySelectorAll('.day').forEach(y=>y.classList.remove('on'));e.classList.add('on');pick(i)};days.appendChild(e)});
+function pick(i){dsel=ds[i];tsel=null;const el=document.getElementById('times');el.innerHTML='';const n=agoraSP();
+(H[dsel.getDay()]||[]).forEach(([a,b])=>{for(let m=a*60;m<=b*60-30;m+=30){const t=String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');const e=document.createElement('div');e.className='tm'+((i==0&&m<=n.m)?' past':'');e.textContent=t;e.onclick=()=>{el.querySelectorAll('.tm').forEach(y=>y.classList.remove('on'));e.classList.add('on');tsel=t;sum()};el.appendChild(e)}});sum()}
+function sum(){document.getElementById('sum').textContent=tsel?fmt(dsel)+' às '+tsel:'Escolha um horário ao lado.'}
+pick(0);
+function enviar(f){const v=new FormData(f);zap(`Olá! Vim pelo site do Edy.\nNome: ${v.get('n')}\nPra: ${who}\nServiço: ${svc.value}\nQuero: ${tsel?fmt(dsel)+' às '+tsel:fmt(dsel)+' (horário a combinar)'}\nEsse horário está livre?`);return false}
+
+</script>
+</body>
+</html>
