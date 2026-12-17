@@ -26,3 +26,18 @@ Com o GitHub Pages ligado, cada site fica em `https://duubgk.github.io/AUTODEV/c
 - [Cliente 20: Pet Shop Shirley](cliente-20/)
 - [Cliente 21: Pet Shop Cão Limpo](cliente-21/)
 - [Cliente 22: Beatriz Gomes Beauty Studio](cliente-22/)
+
+## Cardápios de exemplo
+
+Cada pasta `cardapio-N` é um cardápio online de exemplo (pedido pelo WhatsApp e QR code). Pratos, fotos e preços são exemplos.
+
+- [Cardápio 1: Florenza Italian](cardapio-1/)
+- [Cardápio 2: Capazzo Forno a Lenha](cardapio-2/)
+- [Cardápio 3: Restaurante Dona Maria](cardapio-3/)
+- [Cardápio 4: Sabor Mineiro Marmitex](cardapio-4/)
+- [Cardápio 5: Espeto do Japa](cardapio-5/)
+- [Cardápio 6: Pastelaria Renascer](cardapio-6/)
+- [Cardápio 7: Restaurante do Jô](cardapio-7/)
+- [Cardápio 8: Pastel do Tio Binha](cardapio-8/)
+- [Cardápio 9: Burger Ype Art](cardapio-9/)
+- [Cardápio 10: Braz Burger Campo Limpo](cardapio-10/)

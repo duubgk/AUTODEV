@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Restaurante do Jô | Cardápio</title>
+<meta name="description" content="Cardápio de Restaurante do Jô, restaurante no Jardim Umarizal. Peça pelo WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--bg:#f2f8f3;--ink:#16301f;--acc:#1f9d55;--acc2:#f4a259;--card:#ffffff;--soft:#dff0e4}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:'Nunito Sans',sans-serif;background:var(--bg);color:var(--ink);line-height:1.45;padding-bottom:90px}
+.ph,.ph-fill{vertical-align:-.12em}
+.demo{background:var(--ink);color:var(--bg);text-align:center;font-size:13px;padding:8px 12px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:60px 6vw}
+.kicker{font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:13px;color:var(--acc);margin-bottom:10px}
+h1{font-family:Fredoka,sans-serif;font-size:clamp(52px,8vw,100px);line-height:.95}
+.hero p{font-size:18px;margin:18px 0 24px;max-width:520px;opacity:.9}
+.status{display:inline-flex;align-items:center;gap:10px;font-weight:700;margin-bottom:18px;background:var(--card);color:var(--ink);padding:8px 14px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.1)}
+.dot{width:12px;height:12px;border-radius:50%;background:#22b35e;box-shadow:0 0 0 5px rgba(34,179,94,.2)}
+.dot.off{background:#d23b2d;box-shadow:0 0 0 5px rgba(210,59,45,.2)}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--acc);color:#fff;font-weight:800;padding:15px 24px;border-radius:999px;text-decoration:none;border:2px solid transparent;font-family:inherit;font-size:16px;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
+.photo{aspect-ratio:1/1;overflow:hidden;background:linear-gradient(140deg,var(--acc),var(--acc2));display:grid;place-items:center;max-width:460px;width:100%;justify-self:center}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo .fb{font-size:110px;color:#fff;opacity:.85}
+.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:0 6vw 30px;max-width:1100px;margin:auto}
+.perks div{background:var(--card);border-radius:18px;padding:20px;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.perks i{font-size:28px;color:var(--acc)} .perks b{display:block;margin:6px 0 2px} .perks small{opacity:.75}
+section{padding:50px 6vw;max-width:1100px;margin:auto}
+h2{font-family:Fredoka,sans-serif;font-size:clamp(34px,5vw,54px);text-align:center;margin-bottom:6px}
+.sub{text-align:center;opacity:.75;margin-bottom:26px}
+.daily{max-width:640px;margin:0 auto 30px;border-radius:22px;padding:24px;text-align:center;background:var(--card)}
+.daily .tag{font-weight:800;color:var(--acc);text-transform:uppercase;letter-spacing:.1em;font-size:13px}
+.daily h3{font-family:Fredoka,sans-serif;font-size:34px;margin:6px 0}
+.daily .btn{margin-top:14px}
+.search{max-width:520px;margin:0 auto 24px;display:flex;align-items:center;gap:10px;background:var(--card);border-radius:999px;padding:12px 18px;border:2px solid var(--acc2)}
+.search input{border:none;background:transparent;color:var(--ink);font:inherit;font-size:16px;width:100%;outline:none}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.cat{background:var(--card);border-radius:18px;padding:22px}
+.cat h3{font-family:Fredoka,sans-serif;font-size:26px;margin-bottom:8px;padding-bottom:6px}
+.item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dashed rgba(127,127,127,.35)}
+.item:last-child{border-bottom:none}
+.item span{flex:1} .item small{display:block;opacity:.7;font-size:14px}
+.item b{white-space:nowrap;font-size:17px}
+.add{width:38px;height:38px;border-radius:50%;border:none;background:var(--acc);color:#fff;font-size:20px;cursor:pointer;flex:none;display:grid;place-items:center}
+.note{text-align:center;opacity:.65;font-size:13px;margin-top:18px}
+.builder{max-width:720px;margin:auto;background:var(--card);border-radius:22px;padding:26px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.grp{margin-bottom:18px} .grp > b{display:block;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;padding:9px 14px;border-radius:999px;border:2px solid var(--acc);font-size:15px}
+.chips input:checked+span{background:var(--acc);color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--acc2)}
+.btotal{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;border-top:2px solid var(--soft);padding-top:16px;margin-top:6px}
+.btotal b{font-size:22px}
+.qr{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;max-width:720px;margin:auto;background:var(--card);border-radius:22px;padding:26px}
+#qrbox{background:#fff;padding:12px;border-radius:12px;width:184px;height:184px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.info div{background:var(--card);border-radius:18px;padding:20px}
+.info ul{list-style:none} .info li{display:flex;justify-content:space-between;padding:4px 0;gap:10px}
+.info li.today{font-weight:800;color:var(--acc)}
+footer{text-align:center;padding:30px 20px;font-size:14px;opacity:.8}
+/* carrinho */
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:20;display:none;align-items:center;justify-content:space-between;gap:12px;background:var(--ink);color:var(--bg);border-radius:18px;padding:12px 14px 12px 18px;box-shadow:0 12px 30px rgba(0,0,0,.3);max-width:640px;margin:auto}
+.bar.show{display:flex} .bar .btn{padding:12px 18px}
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:30;display:none;align-items:flex-end;justify-content:center}
+.sheet.show{display:flex}
+.panel{background:var(--bg);color:var(--ink);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:22px}
+.panel h3{font-family:Fredoka,sans-serif;font-size:28px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.panel .x{background:none;border:none;font-size:26px;cursor:pointer;color:var(--ink)}
+.line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px dashed rgba(127,127,127,.35)}
+.line small{display:block;opacity:.7}
+.qty{display:flex;align-items:center;gap:8px} .qty button{width:30px;height:30px;border-radius:50%;border:2px solid var(--acc);background:transparent;color:var(--ink);cursor:pointer;font-size:16px}
+.panel label{display:block;font-weight:700;margin:12px 0 4px}
+.panel input,.panel select,.panel textarea{width:100%;padding:12px;border-radius:12px;border:2px solid rgba(127,127,127,.4);font:inherit;background:var(--card);color:var(--ink)}
+.panel .btn{width:100%;margin-top:16px}
+.wa{position:fixed;right:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:30px;text-decoration:none;z-index:15;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+body.hascart .wa{bottom:88px}
+@media print{body *{visibility:hidden}#qrprint,#qrprint *{visibility:visible}#qrprint{position:fixed;inset:0;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#fff;color:#000;font-family:sans-serif}}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding:40px 6vw}.photo{max-width:340px}.menu,.info,.perks{grid-template-columns:1fr}.qr{grid-template-columns:1fr;justify-items:center;text-align:center}}
+@media(max-width:600px){h1{font-size:clamp(46px,15vw,70px)}.hero p{font-size:16px}.btns .btn{width:100%}section{padding:36px 5vw}.cat,.builder{padding:18px 14px}.item b{font-size:16px}.perks{padding:0 5vw 20px}}
+
+.hero h1{color:var(--acc)} .hero h1 em{color:var(--ink);font-style:normal}
+.photo{border-radius:999px 999px 30px 30px}
+.cat{border-radius:22px;box-shadow:0 8px 24px rgba(22,48,31,.08)} .cat h3{color:var(--acc)}
+.vr{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.vr span{background:#fff;border:2px solid var(--acc);color:var(--acc);border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px}</style>
+</head>
+<body>
+<div class="demo">Cardápio de exemplo feito pela AutoDev. Pratos, fotos e preços são de exemplo.</div>
+<header class="hero">
+  <div>
+    <div class="kicker">Almoço na Avenida Anacé</div>
+    <h1>Restaurante<br><em>do Jô</em></h1>
+    <p>Almoço de segunda a sábado e aceita vale-refeição. A página mostra o prato do dia e o trabalhador pede pelo WhatsApp sem perder a hora do almoço.</p>
+    <div class="status"><span class="dot" id="dot"></span><span id="st">Vendo o horário...</span></div>
+    <div class="btns"><a class="btn" href="#cardapio"><i class="ph ph-book-open-text"></i> Ver cardápio</a><a class="btn alt" id="hwa" href="#"><i class="ph ph-whatsapp-logo"></i> Chamar no WhatsApp</a></div>
+    <div class="vr"><span>Alelo</span><span>Pluxee</span><span>Cartão</span><span>Pix</span></div>
+  </div>
+  <!-- TROCAR: foto real do comércio -->
+  <div class="photo"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=900&q=70" alt="Foto de exemplo" loading="lazy" onerror="this.outerHTML='<i class=&quot;ph-fill ph-fork-knife fb&quot;></i>'"></div>
+</header>
+<div class="perks"><div><i class="ph ph-ticket"></i><b>Aceita VR e VA</b><small>Alelo, Pluxee e cartão</small></div><div><i class="ph ph-clock"></i><b>Das 11h às 16h</b><small>Segunda a sábado</small></div><div><i class="ph ph-lightning"></i><b>Pede e já sai pronto</b><small>Bom pra quem tem pouco tempo</small></div></div>
+<section id="cardapio">
+  <h2>Cardápio</h2><p class="sub">Toque no + pra colocar no pedido</p>
+  <div class="daily" id="daily"></div>
+  <div class="menu"><div class="cat"><h3>Pratos do dia a dia</h3><div class="item" data-q="contra-filé acebolado arroz, feijão, fritas e salada"><span>Contra-filé acebolado<small>Arroz, feijão, fritas e salada</small></span><b>R$ 26,00</b><button class="add" aria-label="Adicionar Contra-filé acebolado" data-n="Contra-filé acebolado" data-p="26"><i class="ph ph-plus"></i></button></div><div class="item" data-q="filé de frango arroz, feijão, legumes e salada"><span>Filé de frango<small>Arroz, feijão, legumes e salada</small></span><b>R$ 22,00</b><button class="add" aria-label="Adicionar Filé de frango" data-n="Filé de frango" data-p="22"><i class="ph ph-plus"></i></button></div><div class="item" data-q="parmegiana de frango arroz, fritas e salada"><span>Parmegiana de frango<small>Arroz, fritas e salada</small></span><b>R$ 27,00</b><button class="add" aria-label="Adicionar Parmegiana de frango" data-n="Parmegiana de frango" data-p="27"><i class="ph ph-plus"></i></button></div><div class="item" data-q="omelete arroz, feijão e salada"><span>Omelete<small>Arroz, feijão e salada</small></span><b>R$ 19,00</b><button class="add" aria-label="Adicionar Omelete" data-n="Omelete" data-p="19"><i class="ph ph-plus"></i></button></div></div><div class="cat"><h3>Porções extras</h3><div class="item" data-q="batata frita meia porção"><span>Batata frita<small>Meia porção</small></span><b>R$ 10,00</b><button class="add" aria-label="Adicionar Batata frita" data-n="Batata frita" data-p="10"><i class="ph ph-plus"></i></button></div><div class="item" data-q="ovo frito unidade"><span>Ovo frito<small>Unidade</small></span><b>R$ 3,00</b><button class="add" aria-label="Adicionar Ovo frito" data-n="Ovo frito" data-p="3"><i class="ph ph-plus"></i></button></div></div><div class="cat"><h3>Bebidas</h3><div class="item" data-q="suco natural copo 400 ml"><span>Suco natural<small>Copo 400 ml</small></span><b>R$ 7,00</b><button class="add" aria-label="Adicionar Suco natural" data-n="Suco natural" data-p="7"><i class="ph ph-plus"></i></button></div><div class="item" data-q="refrigerante lata 350 ml"><span>Refrigerante lata<small>350 ml</small></span><b>R$ 6,00</b><button class="add" aria-label="Adicionar Refrigerante lata" data-n="Refrigerante lata" data-p="6"><i class="ph ph-plus"></i></button></div></div></div>
+  <p class="note">Preços de exemplo. O cardápio de verdade usa os pratos e preços do restaurante.</p>
+</section>
+
+<section id="qr">
+  <h2>QR code pra mesa e balcão</h2><p class="sub">O cliente aponta a câmera e abre este cardápio</p>
+  <div class="qr"><div id="qrbox"></div><div><p>Imprima e cole na mesa, no balcão ou na embalagem do delivery. Quem pega o panfleto ou senta na mesa já vê os preços e pede sem esperar.</p><button class="btn" type="button" onclick="window.print()" style="margin-top:14px"><i class="ph ph-printer"></i> Imprimir QR code</button></div></div>
+</section>
+<section id="info">
+  <div class="info">
+    <div><h3 style="font-family:Fredoka,sans-serif;font-size:24px;margin-bottom:8px"><i class="ph ph-clock"></i> Horários</h3><ul><li data-d="1"><span>Segunda</span><span>11h às 16h</span></li><li data-d="2"><span>Terça</span><span>11h às 16h</span></li><li data-d="3"><span>Quarta</span><span>11h às 16h</span></li><li data-d="4"><span>Quinta</span><span>11h às 16h</span></li><li data-d="5"><span>Sexta</span><span>11h às 16h</span></li><li data-d="6"><span>Sábado</span><span>11h às 16h</span></li><li data-d="0"><span>Domingo</span><span>Fechado</span></li></ul></div>
+    <div><h3 style="font-family:Fredoka,sans-serif;font-size:24px;margin-bottom:8px"><i class="ph ph-map-pin"></i> Onde fica</h3><p>Av. Anacé, 456 - Umarizal, São Paulo</p><p style="margin-top:10px;opacity:.75">Entrega no bairro e retirada no local.</p></div>
+  </div>
+</section>
+<footer>Restaurante do Jô · Jardim Umarizal · Cardápio de exemplo feito pela AutoDev</footer>
+<div id="qrprint" style="display:none"><b style="font-size:28px">Restaurante do Jô</b><div id="qrbig"></div><span style="font-size:20px">Aponte a câmera e veja o cardápio</span></div>
+<a class="wa" id="fwa" href="#" aria-label="WhatsApp"><i class="ph-fill ph-whatsapp-logo"></i></a>
+<div class="bar" id="bar"><span><b id="bcount">0 itens</b><br><span id="btotal">R$ 0,00</span></span><button class="btn" type="button" id="open"><i class="ph ph-bag"></i> Ver pedido</button></div>
+<div class="sheet" id="sheet"><div class="panel" role="dialog" aria-label="Seu pedido">
+  <h3>Seu pedido <button class="x" type="button" id="close" aria-label="Fechar"><i class="ph ph-x"></i></button></h3>
+  <div id="lines"></div>
+  <p style="display:flex;justify-content:space-between;font-size:20px;margin-top:12px"><b>Total</b><b id="ptotal">R$ 0,00</b></p>
+  <label for="nome">Seu nome</label><input id="nome" autocomplete="name">
+  <label for="modo">Como quer receber?</label><select id="modo"><option>Entrega</option><option>Retirar no local</option></select>
+  <div id="endbox"><label for="end">Endereço</label><input id="end" autocomplete="street-address" placeholder="Rua, número e complemento"></div>
+  <label for="pag">Pagamento</label><select id="pag"><option>Pix</option><option>Cartão na entrega</option><option>Dinheiro</option><option>Vale-refeição</option></select>
+  <label for="obs">Observação</label><textarea id="obs" rows="2" placeholder="Ex: sem cebola"></textarea>
+  <a class="btn" id="send" href="#" target="_blank" rel="noopener"><i class="ph ph-whatsapp-logo"></i> Enviar pedido no WhatsApp</a>
+</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const C={"name": "Restaurante do Jô", "phone": "5511954016810", "hours": {"1": [[660, 960]], "2": [[660, 960]], "3": [[660, 960]], "4": [[660, 960]], "5": [[660, 960]], "6": [[660, 960]]}, "daily": {"1": ["Frango grelhado", "Arroz, feijão, legumes e salada", 22], "2": ["Carne de panela", "Arroz, feijão, purê e salada", 24], "3": ["Feijoada", "Arroz, couve, farofa e laranja", 27], "4": ["Strogonoff de frango", "Arroz, batata palha e salada", 23], "5": ["Peixe empanado", "Arroz, feijão e salada", 25], "6": ["Feijoada", "Arroz, couve, farofa e laranja", 27]}};
+const R=v=>'R$ '+v.toFixed(2).replace('.',',');
+const wa=t=>'https://wa.me/'+C.phone+'?text='+encodeURIComponent(t);
+document.getElementById('hwa').href=wa('Olá! Vi o cardápio de vocês e queria fazer um pedido.');
+document.getElementById('fwa').href=wa('Olá! Vi o cardápio de vocês e queria fazer um pedido.');
+// aberto agora (horário de São Paulo)
+function spNow(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());const g=k=>p.find(x=>x.type==k).value;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:(+g('hour'))*60+(+g('minute'))}}
+const fm=m=>{m%=1440;const h=Math.floor(m/60),mi=m%60;return h+'h'+(mi?String(mi).padStart(2,'0'):'')};
+(function(){const n=spNow();let open=false,close=0;
+ (C.hours[n.d]||[]).forEach(([a,b])=>{if(n.m>=a&&n.m<b){open=true;close=b}});
+ const y=(n.d+6)%7;(C.hours[y]||[]).forEach(([a,b])=>{if(b>1440&&n.m<b-1440){open=true;close=b}});
+ let nxt='';if(!open){for(let i=0;i<8&&!nxt;i++){const d=(n.d+i)%7;for(const [a] of (C.hours[d]||[])){if(i>0||a>n.m){nxt=(i==0?'hoje':i==1?'amanhã':['domingo','segunda','terça','quarta','quinta','sexta','sábado'][d])+' às '+fm(a);break}}}}
+ document.getElementById('dot').className='dot'+(open?'':' off');
+ document.getElementById('st').textContent=open?'Aberto agora, até '+fm(close):'Fechado agora'+(nxt?', abre '+nxt:'');
+ document.querySelectorAll('.info li').forEach(li=>{if(+li.dataset.d===n.d)li.classList.add('today')});
+ const dl=document.getElementById('daily');
+ if(dl){const p=C.daily[n.d];dl.innerHTML=p?'<div class="tag">Prato do dia de hoje</div><h3>'+p[0]+'</h3><p>'+p[1]+'</p><b style="font-size:22px">'+R(p[2])+'</b><br><button class="btn" type="button" onclick="addItem(\'Prato do dia: '+p[0]+'\','+p[2]+')"><i class="ph ph-plus-circle"></i> Quero esse</button>':'<div class="tag">Prato do dia</div><h3>Hoje não abre</h3><p>Segunda a sábado tem prato do dia.</p>'}
+})();
+// carrinho
+const cart=[];
+function addItem(n,p){const f=cart.find(x=>x.n===n);if(f)f.q++;else cart.push({n,p,q:1});draw();const b=document.getElementById('bar');b.animate([{transform:'scale(1.04)'},{transform:'scale(1)'}],{duration:250})}
+function draw(){const q=cart.reduce((a,x)=>a+x.q,0),t=cart.reduce((a,x)=>a+x.q*x.p,0);
+ document.getElementById('bar').classList.toggle('show',q>0);document.body.classList.toggle('hascart',q>0);
+ document.getElementById('bcount').textContent=q+(q==1?' item':' itens');document.getElementById('btotal').textContent=R(t);document.getElementById('ptotal').textContent=R(t);
+ document.getElementById('lines').innerHTML=cart.map((x,i)=>'<div class="line"><span>'+x.n.replace(/</g,'&lt;')+'<small>'+R(x.p)+' cada</small></span><span class="qty"><button type="button" onclick="chg('+i+',-1)" aria-label="Menos">-</button><b>'+x.q+'</b><button type="button" onclick="chg('+i+',1)" aria-label="Mais">+</button></span></div>').join('')||'<p>Seu pedido está vazio.</p>';
+ msg()}
+function chg(i,d){cart[i].q+=d;if(cart[i].q<=0)cart.splice(i,1);draw();if(!cart.length)sheet(false)}
+function msg(){const t=cart.reduce((a,x)=>a+x.q*x.p,0),v=id=>document.getElementById(id).value.trim(),modo=v('modo');
+ let s='Olá, '+C.name+'! Quero fazer um pedido pelo cardápio:\n\n'+cart.map(x=>x.q+'x '+x.n+' ('+R(x.q*x.p)+')').join('\n')+'\n\nTotal: '+R(t)+'\nNome: '+(v('nome')||'-')+'\nReceber: '+modo+(modo==='Entrega'?'\nEndereço: '+(v('end')||'-'):'')+'\nPagamento: '+v('pag')+(v('obs')?'\nObservação: '+v('obs'):'');
+ document.getElementById('send').href=wa(s)}
+['nome','modo','end','pag','obs'].forEach(id=>document.getElementById(id).addEventListener('input',()=>{document.getElementById('endbox').style.display=document.getElementById('modo').value==='Entrega'?'':'none';msg()}));
+function sheet(o){document.getElementById('sheet').classList.toggle('show',o)}
+document.getElementById('open').onclick=()=>sheet(true);document.getElementById('close').onclick=()=>sheet(false);
+document.getElementById('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')sheet(false)});
+document.querySelectorAll('.add').forEach(b=>b.addEventListener('click',()=>addItem(b.dataset.n,+b.dataset.p)));
+// busca
+const q=document.getElementById('q');if(q)q.addEventListener('input',()=>{const s=q.value.toLowerCase().trim();document.querySelectorAll('.item').forEach(it=>it.style.display=!s||it.dataset.q.includes(s)?'':'none')});
+// monte o seu
+const B=document.getElementById('builder');
+if(B){const calc=()=>{let t=0,parts=[];let checks=0;
+  B.querySelectorAll('.grp').forEach(g=>{const sel=[...g.querySelectorAll('input:checked')];if(sel.length)parts.push(g.querySelector('b').textContent.split(' (')[0]+': '+sel.map(i=>i.value).join(', '));
+   sel.forEach(i=>{t+=+i.dataset.p;if(i.type==='checkbox')checks++})});
+  const ea=+B.dataset.extraAfter,ep=+B.dataset.extraPrice;if(ea&&checks>ea)t+=(checks-ea)*ep;
+  document.getElementById('btot').textContent=R(t);return{t,txt:B.dataset.title+' ('+parts.join('; ')+')'}};
+ B.addEventListener('change',calc);calc();
+ document.getElementById('badd').onclick=()=>{const r=calc();if(r.t<=0)return;addItem(r.txt,r.t)}}
+// QR code
+try{new QRCode(document.getElementById('qrbox'),{text:location.href.split('#')[0],width:160,height:160});new QRCode(document.getElementById('qrbig'),{text:location.href.split('#')[0],width:320,height:320})}catch(e){document.getElementById('qrbox').textContent='QR code aparece quando o cardápio estiver no ar.'}
+draw();
+</script>
+</body>
+</html>
