@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Barbearia Will | Jardim São Luís</title>
+<meta name="description" content="Barbearia Will no Jardim São Luís. Corte, barba e cerveja gelada. Até 21h de terça a sexta.">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Mulish:wght@400;600;800&display=swap" rel="stylesheet"><style>:root{--bg:#1a1208;--bg2:#241a0c;--fg:#fff7e6;--mu:#d6c3a0;--ac:#f5a524;--ac2:#8a4b0f;--acf:#1a1208;--card:#2a1e0f;--line:#45331a;--fh:'Alfa Slab One';--fb:'Mulish';--r:10px}
+*{box-sizing:border-box;margin:0;padding:0}html,body{overflow-x:hidden;overflow-x:clip}
+body{font-family:var(--fb),sans-serif;background:var(--bg);color:var(--fg);line-height:1.5}
+.ph,.ph-fill{vertical-align:-.12em}a{color:inherit}
+h1,h2,h3,.hf{font-family:var(--fh),serif}
+nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:16px 6vw;position:relative;z-index:3}
+.logo{font-family:var(--fh);font-size:22px;font-weight:700;display:flex;align-items:center;gap:10px}.logo i{color:var(--ac);font-size:28px}
+.st{font-size:13px;font-weight:700;padding:6px 13px;border-radius:99px;background:var(--card);border:1px solid var(--line)}.st.on{color:var(--okc,#22a55a)}.st.off{color:var(--noc,#d9473f)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ac);color:var(--acf);padding:15px 26px;border-radius:var(--r);font:inherit;font-weight:700;border:0;cursor:pointer;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.o{background:transparent;color:inherit;border:2px solid currentColor}
+.hero{padding:4vw 6vw 6vw;position:relative}
+.hero h1{font-size:clamp(46px,7.4vw,104px);line-height:.98}
+.hero h1 em{font-style:normal;color:var(--ac)}
+.hero p{font-size:19px;max-width:560px;margin:22px 0 28px;color:var(--mu)}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--ac);margin-bottom:16px}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+.ph-box{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--ac),var(--ac2))}
+.ph-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* A split */
+.v-a .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:5vw;align-items:center}
+.v-a .hero .ph-box{aspect-ratio:4/5;border-radius:calc(var(--r)*3)}
+/* B centered */
+.v-b .hero{text-align:center;display:flex;flex-direction:column;align-items:center}
+.v-b .hero p{margin-left:auto;margin-right:auto}.v-b .acts{justify-content:center}
+.v-b .strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;width:100%;margin-top:44px}
+.v-b .strip .ph-box{aspect-ratio:1;border-radius:var(--r)}
+/* C full bleed */
+.v-c nav{position:absolute;left:0;right:0;top:0;color:#fff}
+.v-c .hero{min-height:92vh;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;padding-top:120px}
+.v-c .hero .ph-box{position:absolute;inset:0;z-index:0}
+.v-c .hero .ph-box:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bg) 2%,#000a 40%,#0005)}
+.v-c .hero>*:not(.ph-box){position:relative;z-index:1}.v-c .hero p{color:#e8e8e8}
+/* D editorial */
+.v-d .hero{display:grid;grid-template-columns:.9fr 1.1fr;border-top:3px solid var(--fg);border-bottom:3px solid var(--fg);padding:0;margin:0 6vw}
+.v-d .hero>div{padding:4vw 0 4vw 4vw}.v-d .hero .ph-box{min-height:460px;border-right:3px solid var(--fg)}
+/* E stacked */
+.v-e .hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:4vw}
+.v-e .stack{position:relative;aspect-ratio:1;max-width:520px;width:100%;margin-left:auto}
+.v-e .stack .bg{position:absolute;inset:8% 0 0 8%;background:var(--ac2);border-radius:calc(var(--r)*3)}
+.v-e .stack .ph-box{position:absolute;inset:0 8% 8% 0;border-radius:calc(var(--r)*3);box-shadow:0 30px 60px #0003}
+.v-e .stack .chip{position:absolute;right:0;bottom:14%;background:var(--card);color:var(--fg);padding:14px 18px;border-radius:var(--r);font-weight:700;box-shadow:0 10px 30px #0002;display:flex;gap:10px;align-items:center}
+.v-e .stack .chip i{color:var(--ac);font-size:24px}
+section{padding:84px 6vw}
+.sec-h{max-width:720px;margin-bottom:34px}.sec-h h2{font-size:clamp(34px,5vw,58px);line-height:1.05}.sec-h p{color:var(--mu);margin-top:10px;font-size:17px}
+.alt{background:var(--bg2)}
+.svcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.sv{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:20px;cursor:pointer;transition:.15s;position:relative}
+.sv:hover{border-color:var(--ac)}.sv.on{border-color:var(--ac);box-shadow:0 0 0 3px var(--ac) inset}
+.sv i{font-size:28px;color:var(--ac)}.sv b{display:block;font-size:18px;margin:8px 0 2px}.sv span{color:var(--mu);font-size:14px;display:block}.sv em{font-style:normal;font-weight:800;display:block;margin-top:10px;font-size:18px}
+.sv.on:after{content:"\2713";position:absolute;top:14px;right:16px;width:26px;height:26px;border-radius:50%;background:var(--ac);color:var(--acf);display:grid;place-items:center;font-weight:800;font-size:14px}
+.tot{margin-top:18px;font-weight:700;color:var(--mu)}
+.hl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.hl div{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}.hl i{font-size:32px;color:var(--ac)}.hl b{display:block;font-size:19px;margin:10px 0 6px;font-family:var(--fh)}.hl p{color:var(--mu)}
+.bk{background:var(--card);border:1px solid var(--line);border-radius:calc(var(--r)*2);padding:28px;max-width:860px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bk .full{grid-column:1/-1}
+label{display:block;font-size:13px;font-weight:700;color:var(--mu);margin-bottom:6px}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:var(--r);border:2px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+.loc{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.hours{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:8px 22px}
+.hours li{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}.hours li:last-child{border:0}
+.hours li.hoje{color:var(--ac);font-weight:800}.hours li.off b{opacity:.55}
+.addr{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}.addr i{font-size:30px;color:var(--ac)}.addr b{display:block;font-size:20px;margin:8px 0 4px}.addr p{color:var(--mu);margin-bottom:16px}
+footer{padding:34px 6vw 100px;font-size:14px;color:var(--mu);border-top:1px solid var(--line)}footer b{color:var(--fg)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:9;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:32px;box-shadow:0 10px 30px #0004;border:0;cursor:pointer}
+@media(max-width:860px){.v-a .hero,.v-e .hero,.v-d .hero,.loc,.hl{grid-template-columns:1fr}.v-a .hero .ph-box{aspect-ratio:4/3}.v-d .hero .ph-box{min-height:300px;border-right:0;border-bottom:3px solid var(--fg)}.v-d .hero>div{padding:30px 0}.v-e .stack{margin:0 auto}}
+@media(max-width:600px){.hero p{font-size:16px}.btn{width:100%}.acts{width:100%}section{padding:56px 5vw}.bk{grid-template-columns:1fr;padding:20px}.v-b .strip{grid-template-columns:1fr 1fr}.v-b .strip .ph-box:nth-child(3){display:none}.v-d .hero{margin:0 5vw}.v-c .hero{min-height:84vh}}
+.bar{display:grid;grid-template-columns:1fr 1.3fr;gap:30px;align-items:center;background:repeating-linear-gradient(90deg,#2a1e0f 0 40px,#241a0c 40px 80px);border-radius:24px;padding:36px;border:1px solid var(--line)}.bar h2{font-size:clamp(34px,5vw,54px);color:var(--ac)}.bar p{color:var(--mu)}.drinks{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.dk{border:2px solid var(--line);border-radius:14px;padding:18px;cursor:pointer;background:#1a1208}.dk i{font-size:32px;color:var(--ac)}.dk b{display:block;font-size:18px}.dk.on{border-color:var(--ac);background:#3a2808}@media(max-width:860px){.bar{grid-template-columns:1fr;padding:22px}}</style>
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+</head>
+<body>
+<div class="v-c">
+<nav><span class="logo"><i class="ph-fill ph-beer-stein"></i>Barbearia Will</span><span class="st" data-status></span></nav>
+<header class="hero"><!-- TROCAR: foto real --><div class="ph-box"><img src="https://images.unsplash.com/photo-1634480257305-7f4ca3582e6a?auto=format&fit=crop&w=900&q=70" alt="Barbearia" loading="lazy" onerror="this.remove()"></div><div><span class="kick"><i class="ph-fill ph-star"></i> 4,9 no Google · Jardim São Luís</span><h1>Corte bom e<br><em>cerveja gelada.</em></h1><p>O pessoal elogia o atendimento e até a cerveja. De terça a sexta até as 21h, pra passar depois do trabalho.</p>
+<div class="acts"><a class="btn" href="#agendar"><i class="ph ph-calendar-plus"></i> Marcar depois do trabalho</a><a class="btn o" href="#servicos">Ver serviços</a></div></div></header>
+<section><div class="bar"><div><h2>Pra acompanhar</h2><p>Escolha a bebida e ela já te espera gelada. Exemplo: o dono define o que oferece.</p></div><div class="drinks" id="dr"></div></div></section>
+<section id="servicos" class="alt"><div class="sec-h"><h2>Serviços</h2><p>Toque pra escolher. Os preços são de exemplo e o dono ajusta.</p></div><div class="svcs"><div class="sv" data-sv="0"><i class="ph ph-scissors"></i><b>Corte</b><span>tesoura ou máquina</span><em>R$ 40</em></div><div class="sv" data-sv="1"><i class="ph ph-user"></i><b>Barba</b><span>alinhamento e toalha quente</span><em>R$ 30</em></div><div class="sv" data-sv="2"><i class="ph ph-star"></i><b>Corte + barba</b><span>o combo</span><em>R$ 65</em></div><div class="sv" data-sv="3"><i class="ph ph-razor-blade"></i><b>Navalhado</b><span>acabamento na navalha</span><em>R$ 40</em></div><div class="sv" data-sv="4"><i class="ph ph-eye"></i><b>Sobrancelha</b><span>na navalha</span><em>R$ 15</em></div><div class="sv" data-sv="5"><i class="ph ph-baby"></i><b>Infantil</b><span>criança bem-vinda</span><em>R$ 35</em></div></div><p class="tot" data-tot></p></section>
+<section id="agendar"><div class="sec-h"><h2>Marque pelo WhatsApp</h2><p>Escolha os serviços acima, preencha aqui e a mensagem já vai pronta.</p></div>
+<form class="bk" onsubmit="return book(this)"><div><label>Seu nome</label><input name="n" required></div><div><label>Dia</label><select name="d" id="bk-dia"></select></div>
+<div class="full"><label>Período</label><select name="p"><option>Qualquer horário</option><option>Manhã</option><option>Tarde</option><option>Noite</option></select></div>
+<p class="full tot" data-tot></p><button class="btn full"><i class="ph ph-whatsapp-logo"></i> Enviar pelo WhatsApp</button></form></section>
+<section class="alt"><div class="hl"><div><i class="ph ph-clock-afternoon"></i><b>Até 21h</b><p>De terça a sexta. Sábado até 18h.</p></div><div><i class="ph ph-baby"></i><b>Família</b><p>Ambiente bom pra criança e banheiro sem gênero.</p></div><div><i class="ph ph-credit-card"></i><b>Cartão e aproximação</b><p>Crédito, débito e celular.</p></div></div></section>
+<section><div class="loc"><div><div class="sec-h"><h2>Onde e quando</h2></div><div class="addr"><i class="ph-fill ph-map-pin"></i><b>Av. Maria Coelho Aguiar, 1168</b><p>Jardim São Luís, São Paulo</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Barbearia+Will&query_place_id=ChIJGbnOkVZRzpQR5VQ04SQGoZ8" target="_blank" rel="noopener"><i class="ph ph-navigation-arrow"></i> Abrir no Google Maps</a></div></div><div><ul class="hours" data-horas></ul></div></div></section>
+<footer><b>Barbearia Will</b> · Av. Maria Coelho Aguiar, 1168 · Jardim São Luís, São Paulo · (11) 96757-0142<br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash) · preços de exemplo</footer>
+<button class="fab" aria-label="WhatsApp" onclick="zap('Olá! Vim pelo site da Barbearia Will e quero marcar um horário.')"><i class="ph-fill ph-whatsapp-logo"></i></button>
+</div>
+<script>
+const WA='5511967570142',H={2: [[10, 21]], 3: [[10, 21]], 4: [[10, 21]], 5: [[10, 21]], 6: [[10, 18]]},DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+function zap(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')}
+function agoraSP(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const g=k=>p.find(x=>x.type==k).value;let h=+g('hour');if(h==24)h=0;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:h*60+ +g('minute')}}
+function aberto(){const n=agoraSP();return (H[n.d]||[]).some(([a,b])=>n.m>=a*60&&n.m<b*60)}
+function hh(x){const h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')}
+function faixa(d){const r=H[d]||[];return r.length?r.map(([a,b])=>hh(a)+' às '+hh(b)).join(', '):'Fechado'}
+function tabela(el){const t=agoraSP().d;el.innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==t?'hoje':''}${(H[d]||[]).length?'':' off'}"><span>${DIAS[d]}</span><b>${faixa(d)}</b></li>`).join('')}
+function proxDias(n){const out=[],t=new Date();for(let i=0;out.length<n&&i<21;i++){const x=new Date(t);x.setDate(t.getDate()+i);out.push(x)}return out}
+function fmt(x){return DIAS[x.getDay()]+', '+x.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}
+document.querySelectorAll('[data-status]').forEach(e=>{const a=aberto();e.textContent=a?'Aberto agora':'Fechado agora';e.classList.add(a?'on':'off')});
+document.querySelectorAll('[data-horas]').forEach(tabela);
+</script>
+<script>
+const NOME="Barbearia Will",SV=[["ph-scissors", "Corte", "tesoura ou máquina", 40], ["ph-user", "Barba", "alinhamento e toalha quente", 30], ["ph-star", "Corte + barba", "o combo", 65], ["ph-razor-blade", "Navalhado", "acabamento na navalha", 40], ["ph-eye", "Sobrancelha", "na navalha", 15], ["ph-baby", "Infantil", "criança bem-vinda", 35]];let SEL=new Set();
+document.querySelectorAll('[data-sv]').forEach(e=>e.onclick=()=>{const i=+e.dataset.sv;SEL.has(i)?SEL.delete(i):SEL.add(i);document.querySelectorAll('[data-sv="'+i+'"]').forEach(x=>x.classList.toggle('on',SEL.has(i)));upd()});
+function selTxt(){return SEL.size?[...SEL].map(i=>SV[i][1]).join(', '):'a definir'}
+function selTot(){return [...SEL].reduce((a,i)=>a+SV[i][3],0)}
+function upd(){document.querySelectorAll('[data-tot]').forEach(e=>e.textContent=SEL.size?SEL.size+' serviço(s) escolhido(s) · R$ '+selTot()+' (exemplo)':'Nenhum serviço escolhido ainda')}upd();
+const HAS=Object.values(H).some(x=>x.length);const abertoDia=x=>!HAS||(H[x.getDay()]||[]).length;
+const bd=document.getElementById('bk-dia');proxDias(14).filter(abertoDia).slice(0,8).forEach(x=>{const o=document.createElement('option');o.textContent=fmt(x)+(HAS?' ('+faixa(x.getDay())+')':'');bd.appendChild(o)});
+let EXTRA=()=>'';
+function book(f){const v=new FormData(f);zap(`Olá! Vim pelo site da ${NOME}.\nNome: ${v.get('n')}\nServiço: ${selTxt()}\nDia: ${v.get('d')}\nPeríodo: ${v.get('p')}`+EXTRA(v));return false}
+const DR=[['ph-beer-bottle','Cerveja gelada'],['ph-pint-glass','Refrigerante'],['ph-drop','Água'],['ph-coffee','Café']];let DK=null;const dr=document.getElementById('dr');
+DR.forEach(d=>{const e=document.createElement('div');e.className='dk';e.innerHTML=`<i class="ph ${d[0]}"></i><b>${d[1]}</b>`;e.onclick=()=>{dr.querySelectorAll('.dk').forEach(x=>x.classList.remove('on'));e.classList.add('on');DK=d[1]};dr.appendChild(e)});
+EXTRA=()=>DK?`\nPra beber: ${DK}`:'';
+</script>
+</body>
+</html>
