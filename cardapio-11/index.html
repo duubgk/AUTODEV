@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ó Pai, ó. Comida Nordestina | Vila Prel</title>
+<meta name="description" content="Cardápio do Ó Pai, ó. Comida Nordestina, na Vila Prel. Baião de dois, carne seca com jerimum, acarajé e mais. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--sand:#f5e8cf;--paper:#fffaf0;--ink:#2b1a10;--terra:#b9472a;--terra2:#8f3219;--cactus:#2f5a3c;--sun:#e6a32a;--line:rgba(43,26,16,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:128px}
+html,body{overflow-x:clip}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--sand);color:var(--ink);line-height:1.5;padding-bottom:96px;font-size:16px}
+img{display:block;max-width:100%}
+.ph,.ph-fill{vertical-align:-.13em}
+.rye{font-family:Rye,Georgia,serif;font-weight:400;letter-spacing:.01em}
+.demo{background:var(--ink);color:var(--sand);text-align:center;font-size:13px;padding:7px 14px}
+/* faixa de chita */
+.chita{height:14px;background:
+ radial-gradient(circle at 7px 7px,var(--sun) 3px,transparent 4px) 0 0/28px 14px,
+ radial-gradient(circle at 21px 7px,var(--paper) 3px,transparent 4px) 0 0/28px 14px,
+ var(--terra)}
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:2px solid var(--ink);display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand .seal{width:38px;height:38px;border-radius:50%;background:var(--cactus);color:var(--sand);display:grid;place-items:center;font-size:20px;flex:none}
+.brand b{font-family:Rye,serif;font-weight:400;font-size:18px;line-height:1}
+.brand small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+.pill{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:800;padding:6px 11px;border-radius:999px;background:#e3f1e5;color:#1d5a2c;white-space:nowrap}
+.pill.off{background:#f6dcd3;color:var(--terra2)}
+.pill i{font-size:9px}
+/* hero */
+.hero{position:relative;background:var(--ink);color:var(--paper);overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1400&q=70') center/cover;opacity:.42}
+.hero .in{position:relative;padding:54px 20px 40px;max-width:1080px;margin:auto}
+.hero .kick{display:inline-flex;align-items:center;gap:8px;background:var(--sun);color:var(--ink);font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:4px}
+.hero h1{font-family:Rye,serif;font-weight:400;font-size:clamp(44px,12vw,92px);line-height:.98;margin:16px 0 12px;text-shadow:0 3px 0 rgba(0,0,0,.35)}
+.hero h1 span{color:var(--sun)}
+.hero p{max-width:560px;font-size:17px;opacity:.95}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.facts span{display:inline-flex;align-items:center;gap:6px;background:rgba(255,250,240,.14);border:1px solid rgba(255,250,240,.3);padding:6px 11px;border-radius:999px;font-size:14px}
+.facts .star{color:var(--sun)}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:800 16px 'DM Sans',sans-serif;padding:14px 22px;border-radius:12px;border:2px solid var(--ink);background:var(--terra);color:#fff;text-decoration:none;cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.btn.green{background:var(--cactus)}
+.btn.light{background:var(--paper);color:var(--ink)}
+/* prato do dia */
+.wrap{max-width:1080px;margin:auto;padding:0 16px}
+.today{margin:-22px auto 0;position:relative;z-index:2;max-width:1080px;padding:0 16px}
+.today .card{background:var(--paper);border:2px solid var(--ink);border-radius:18px;box-shadow:6px 6px 0 var(--cactus);display:grid;grid-template-columns:120px 1fr;overflow:hidden}
+.today .ph-wrap{background:var(--cactus) center/cover}
+.today .txt{padding:16px 16px 16px}
+.today .lbl{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--terra)}
+.today h3{font-family:Rye,serif;font-weight:400;font-size:22px;line-height:1.15;margin:4px 0}
+.today p{font-size:14px;opacity:.8}
+.today .row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}
+.today .row b{font-size:20px}
+.mini{border:2px solid var(--ink);background:var(--sun);color:var(--ink);font:800 14px 'DM Sans',sans-serif;padding:9px 14px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+/* abas */
+.tabs{position:sticky;top:60px;z-index:15;background:var(--sand);padding:12px 0 10px;margin-top:26px;border-bottom:1px solid var(--line)}
+.tabs .sc{display:flex;gap:8px;overflow-x:auto;padding:0 16px;scrollbar-width:none;max-width:1080px;margin:auto}
+.tabs .sc::-webkit-scrollbar{display:none}
+.tabs a{flex:none;text-decoration:none;color:var(--ink);font-weight:800;font-size:14px;padding:8px 14px;border-radius:999px;border:2px solid var(--ink);background:var(--paper)}
+.tabs a.on{background:var(--ink);color:var(--sand)}
+/* cardápio */
+.cat{padding:30px 0 6px}
+.cat h2{font-family:Rye,serif;font-weight:400;font-size:clamp(28px,7vw,40px);display:flex;align-items:center;gap:12px}
+.cat h2 i{color:var(--terra);font-size:.8em}
+.cat .desc{opacity:.75;margin:2px 0 14px;font-size:15px}
+.grid{display:grid;gap:12px}
+.dish{background:var(--paper);border:1.5px solid var(--line);border-radius:16px;padding:14px;display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:start}
+.dish.photo{grid-template-columns:92px 1fr auto}
+.dish .im{width:92px;height:92px;border-radius:12px;background:var(--cactus) center/cover;grid-row:span 2}
+.dish h4{font-size:17px;line-height:1.25}
+.dish h4 .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--cactus);color:var(--sand);padding:2px 7px;border-radius:4px;margin-left:6px;vertical-align:2px}
+.dish h4 .tag.sun{background:var(--sun);color:var(--ink)}
+.dish p{font-size:14px;opacity:.75;grid-column:1/2}
+.dish.photo p{grid-column:2/3}
+.dish .pr{font-weight:800;font-size:17px;white-space:nowrap;text-align:right}
+.dish .add{grid-column:-2/-1;justify-self:end;align-self:end;width:40px;height:40px;border-radius:12px;border:2px solid var(--ink);background:var(--terra);color:#fff;font-size:20px;display:grid;place-items:center;cursor:pointer}
+.dish .add:active{transform:scale(.92)}
+.dish .qn{display:none;align-self:end;justify-self:end;font-size:12px;font-weight:800;color:var(--cactus)}
+.note{font-size:13px;opacity:.65;margin-top:16px}
+/* qr */
+.qr{margin:42px auto 0;background:var(--cactus);color:var(--sand);border-radius:22px;padding:24px 20px;display:grid;gap:20px;border:2px solid var(--ink)}
+.qr h2{font-family:Rye,serif;font-weight:400;font-size:30px;line-height:1.1}
+.qr p{opacity:.92}
+.qrbox{background:#fff;border-radius:16px;padding:14px;width:220px;justify-self:center;text-align:center;color:var(--ink)}
+.qrbox img{width:192px;height:192px;margin:auto}
+.qrbox small{display:block;font-weight:800;margin-top:6px}
+.mesa-ctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.mesa-ctl input{width:90px;padding:11px;border-radius:10px;border:2px solid var(--ink);font:700 16px 'DM Sans',sans-serif}
+/* info */
+.info{display:grid;gap:14px;margin-top:36px}
+.box{background:var(--paper);border:1.5px solid var(--line);border-radius:18px;padding:20px}
+.box h3{font-family:Rye,serif;font-weight:400;font-size:22px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.box h3 i{color:var(--terra)}
+.hrs{list-style:none}
+.hrs li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line)}
+.hrs li:last-child{border:none}
+.hrs li.hoje{font-weight:800;color:var(--terra)}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.pay span{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--ink);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+.box a.lnk{display:inline-flex;align-items:center;gap:6px;color:var(--terra2);font-weight:800;margin-top:10px}
+footer{text-align:center;padding:36px 16px 20px;font-size:14px;opacity:.75}
+/* carrinho */
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;max-width:620px;margin:auto;display:none;align-items:center;justify-content:space-between;gap:12px;background:var(--ink);color:var(--sand);border-radius:16px;padding:10px 10px 10px 18px;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.bar.show{display:flex}
+.bar .btn{box-shadow:none;border-color:var(--sun);background:var(--sun);color:var(--ink);padding:12px 16px}
+.wa{position:fixed;right:16px;bottom:16px;z-index:25;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:30px;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+body.hascart .wa{bottom:86px}
+.sheet{position:fixed;inset:0;z-index:40;background:rgba(43,26,16,.55);display:none;align-items:flex-end;justify-content:center}
+.sheet.show{display:flex}
+.panel{background:var(--paper);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:20px 18px 24px;border-top:4px solid var(--terra)}
+.panel .hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.panel .hd h3{font-family:Rye,serif;font-weight:400;font-size:26px}
+.x{background:none;border:none;font-size:26px;cursor:pointer;color:var(--ink)}
+.line{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-bottom:1px dashed var(--line)}
+.line small{display:block;opacity:.65;font-size:13px}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:32px;height:32px;border-radius:10px;border:2px solid var(--ink);background:var(--sand);font-size:18px;cursor:pointer;color:var(--ink);display:grid;place-items:center}
+.tot{display:flex;justify-content:space-between;font-size:20px;margin:14px 0 4px}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.modes label{cursor:pointer}
+.modes input{position:absolute;opacity:0;pointer-events:none}
+.modes span{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;font-size:13px;font-weight:800;border:2px solid var(--line);border-radius:12px;padding:10px 4px}
+.modes span i{font-size:22px}
+.modes input:checked+span{border-color:var(--terra);background:#fbe7df;color:var(--terra2)}
+.modes input:focus-visible+span{outline:3px solid var(--sun)}
+.panel label.f{display:block;font-weight:800;margin:14px 0 5px;font-size:14px}
+.panel input[type=text],.panel input[type=number],.panel select,.panel textarea{width:100%;padding:12px;border-radius:12px;border:2px solid var(--line);font:16px 'DM Sans',sans-serif;background:#fff;color:var(--ink)}
+.panel .btn{width:100%;margin-top:18px;background:#1f9d55}
+.panel .hint{font-size:12px;opacity:.65;margin-top:8px;text-align:center}
+@media(min-width:760px){
+ .hero .in{padding:80px 24px 70px}
+ .today .card{grid-template-columns:220px 1fr}
+ .today .txt{padding:22px 24px}
+ .grid{grid-template-columns:1fr 1fr}
+ .qr{grid-template-columns:1fr auto;align-items:center;padding:34px}
+ .info{grid-template-columns:repeat(3,1fr)}
+}
+@media print{body *{visibility:hidden}#printqr,#printqr *{visibility:visible}#printqr{position:fixed;inset:0;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#fff;color:#000;font-family:Georgia,serif;text-align:center}}
+</style>
+</head>
+<body>
+<div class="demo">Cardápio de exemplo feito pela AutoDev. Fotos e preços são de exemplo.</div>
+
+<header class="top">
+  <a class="brand" href="#"><span class="seal"><i class="ph-fill ph-cactus"></i></span><span><b>Ó Pai, ó</b><small>Comida nordestina</small></span></a>
+  <span class="pill" id="pill"><i class="ph-fill ph-circle"></i><span id="pilltxt">...</span></span>
+</header>
+
+<section class="hero">
+  <div class="bg" role="img" aria-label="Foto de exemplo de pratos"></div>
+  <div class="in">
+    <span class="kick"><i class="ph-fill ph-sun"></i> Vila Prel · Zona Sul</span>
+    <h1>Comida<br>nordestina <span>de verdade</span></h1>
+    <p>Baião de dois, carne seca com jerimum, contra filé com fritas e o nosso acarajé. Escolha aqui, monte o pedido e mande direto pro nosso WhatsApp.</p>
+    <div class="facts">
+      <span><i class="ph-fill ph-star star"></i> 4,7 no Google</span>
+      <span><i class="ph ph-clock"></i> Seg a sáb, 11h30 às 16h</span>
+      <span><i class="ph ph-moped"></i> Delivery só pelo nosso WhatsApp</span>
+    </div>
+    <div class="cta">
+      <a class="btn" href="#cardapio"><i class="ph ph-fork-knife"></i> Ver cardápio</a>
+      <a class="btn light" id="hwa" href="#" target="_blank" rel="noopener"><i class="ph ph-whatsapp-logo"></i> Chamar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+<div class="chita"></div>
+
+<div class="today"><div class="card">
+  <div class="ph-wrap" id="tdimg"></div>
+  <div class="txt" id="tdtxt"></div>
+</div></div>
+
+<div class="menuwrap">
+<nav class="tabs" aria-label="Categorias"><div class="sc" id="tabs"></div></nav>
+<main class="wrap" id="cardapio"></main>
+</div>
+
+<div class="wrap">
+  <p class="note">Preços de exemplo. No cardápio de verdade entram os pratos e valores da casa, e dá pra mudar quando quiser.</p>
+
+  <section class="qr" id="qr">
+    <div>
+      <h2>QR code pra mesa</h2>
+      <p>Cole na mesa do salão: o cliente aponta a câmera, vê o cardápio e o pedido chega no WhatsApp já com o número da mesa. Também serve no balcão e na sacola do delivery.</p>
+      <div class="mesa-ctl"><label for="mesaN"><b>Mesa nº</b></label><input id="mesaN" type="number" min="1" max="99" placeholder="ex: 4"><button class="btn light" type="button" onclick="window.print()"><i class="ph ph-printer"></i> Imprimir</button></div>
+      <p style="font-size:13px;opacity:.8">Deixe em branco pra gerar o QR geral do cardápio.</p>
+    </div>
+    <div class="qrbox"><img id="qrimg" alt="QR code do cardápio" width="192" height="192"><small id="qrcap">Cardápio Ó Pai, ó</small></div>
+  </section>
+
+  <section class="info" id="info">
+    <div class="box"><h3><i class="ph ph-clock"></i> Horário</h3><ul class="hrs" id="hrs"></ul></div>
+    <div class="box"><h3><i class="ph ph-map-pin"></i> Onde fica</h3>
+      <p>Rua Thereza Maia Pinto, 186<br>Vila Prel, São Paulo - SP<br>CEP 05780-390</p>
+      <a class="lnk" href="https://www.google.com/maps/place/%C3%93+Pai,+%C3%B3.+Comida+Nordestina/data=!4m7!3m6!1s0x94ce53c5812cf615:0xc19532f03b775d31!8m2!3d-23.6470033!4d-46.7539179!16s%2Fg%2F11n77ff2zn!19sChIJFfYsgcVTzpQRMV13O_AylcE" target="_blank" rel="noopener"><i class="ph ph-navigation-arrow"></i> Abrir no Google Maps</a>
+      <p style="margin-top:12px;font-size:14px;opacity:.8">Salão pra almoçar com calma, retirada no balcão e delivery pelo WhatsApp (11) 99412-3920.</p>
+    </div>
+    <div class="box"><h3><i class="ph ph-wallet"></i> Pagamento</h3>
+      <p style="font-size:14px;opacity:.8">Você paga na entrega, na retirada ou no salão:</p>
+      <div class="pay"><span><i class="ph ph-pix-logo"></i> Pix</span><span><i class="ph ph-credit-card"></i> Cartão</span><span><i class="ph ph-money"></i> Dinheiro</span></div>
+      <a class="lnk" href="https://www.instagram.com/opaiocomidanordestina/" target="_blank" rel="noopener"><i class="ph ph-instagram-logo"></i> @opaiocomidanordestina</a>
+    </div>
+  </section>
+</div>
+
+<footer>Ó Pai, ó. Comida Nordestina · Vila Prel · Cardápio de exemplo feito pela AutoDev</footer>
+
+<div id="printqr" style="display:none"><b style="font-size:34px">Ó Pai, ó</b><span style="font-size:18px">Comida Nordestina</span><img id="qrbig" alt="" width="340" height="340"><b id="printmesa" style="font-size:26px"></b><span style="font-size:20px">Aponte a câmera, veja o cardápio e faça seu pedido</span></div>
+
+<a class="wa" id="fwa" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><i class="ph-fill ph-whatsapp-logo"></i></a>
+<div class="bar" id="bar"><span><b id="bcount">0 itens</b><br><span id="btotal">R$ 0,00</span></span><button class="btn" type="button" id="openc"><i class="ph ph-basket"></i> Ver pedido</button></div>
+
+<div class="sheet" id="sheet"><div class="panel" role="dialog" aria-modal="true" aria-label="Seu pedido">
+  <div class="hd"><h3>Seu pedido</h3><button class="x" type="button" id="closec" aria-label="Fechar"><i class="ph ph-x"></i></button></div>
+  <div id="lines"></div>
+  <div class="tot"><b>Total</b><b id="ptotal">R$ 0,00</b></div>
+  <label class="f" for="nome">Seu nome</label><input type="text" id="nome" autocomplete="name" placeholder="Como te chamamos?">
+  <label class="f">Como vai ser?</label>
+  <div class="modes">
+    <label><input type="radio" name="modo" value="Entrega" checked><span><i class="ph ph-moped"></i>Entrega</span></label>
+    <label><input type="radio" name="modo" value="Retirada no balcão"><span><i class="ph ph-storefront"></i>Retirar</span></label>
+    <label><input type="radio" name="modo" value="Comer no salão"><span><i class="ph ph-chair"></i>Na mesa</span></label>
+  </div>
+  <div id="endbox"><label class="f" for="end">Endereço de entrega</label><input type="text" id="end" autocomplete="street-address" placeholder="Rua, número, complemento e bairro"></div>
+  <div id="mesabox" style="display:none"><label class="f" for="mesa">Número da mesa</label><input type="number" id="mesa" min="1" max="99" placeholder="ex: 4"></div>
+  <label class="f" for="pag">Forma de pagamento</label>
+  <select id="pag"><option>Pix</option><option>Cartão (débito ou crédito)</option><option>Dinheiro</option></select>
+  <div id="trocobox" style="display:none"><label class="f" for="troco">Troco pra quanto?</label><input type="text" id="troco" placeholder="ex: R$ 100"></div>
+  <label class="f" for="obs">Observação</label><textarea id="obs" rows="2" placeholder="Ex: sem pimenta, farofa à parte"></textarea>
+  <a class="btn" id="send" href="#" target="_blank" rel="noopener"><i class="ph ph-whatsapp-logo"></i> Enviar pedido no WhatsApp</a>
+  <p class="hint">O pedido abre no WhatsApp do Ó Pai, ó já escrito. É só tocar em enviar. O pagamento é feito na entrega, na retirada ou no salão.</p>
+</div></div>
+
+<script>
+const C={
+ name:"Ó Pai, ó",
+ phone:"5511994123920",
+ url:"https://duubgk.github.io/AUTODEV/cardapio-11/",
+ // minutos desde 0h, horário de São Paulo (0=domingo)
+ hours:{1:[[690,960]],2:[[690,960]],3:[[690,960]],4:[[690,960]],5:[[690,960]],6:[[690,960]]}
+};
+const IMG=id=>'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w=400&q=65';
+const MENU=[
+ {id:"pratos",t:"Pratos da casa",i:"ph-cooking-pot",d:"Servidos com arroz, feijão e farofa. Serve bem uma pessoa.",items:[
+  {n:"Baião de dois",d:"Arroz, feijão de corda, queijo coalho, carne seca e cheiro-verde",p:32,img:"photo-1563379926898-05f4575a45d8",tag:"Da casa"},
+  {n:"Carne seca com jerimum",d:"Carne seca desfiada com abóbora, arroz, feijão, farofa e pimentinha",p:36,tag:"Novidade",sun:1},
+  {n:"Contra filé com fritas",d:"Contra filé grelhado, batata frita, arroz e feijão. Todos os dias",p:38,img:"photo-1600891964092-4316c288032e"},
+  {n:"Carne de sol acebolada",d:"Com macaxeira cozida na manteiga de garrafa, arroz e feijão",p:39},
+  {n:"Escondidinho de carne seca",d:"Purê de macaxeira gratinado com queijo coalho",p:30},
+  {n:"Frango guisado",d:"Frango ensopado com legumes, arroz, feijão e farofa",p:29}
+ ]},
+ {id:"semana",t:"Especiais da semana",i:"ph-calendar-star",d:"Pratos que saem em dia certo. O destaque de hoje aparece lá em cima.",items:[
+  {n:"Costela assada com maionese",d:"Toda terça-feira. Costela assada no forno com maionese caseira",p:38,img:"photo-1544025162-d76694265947",tag:"Terça"},
+  {n:"Bife à rolê com purê de abóbora",d:"Toda quinta-feira. Bife enrolado com bacon e cenoura, purê de abóbora",p:34,img:"photo-1565557623262-b51c2513a641",tag:"Quinta"}
+ ]},
+ {id:"acaraje",t:"Acarajé",i:"ph-fire",d:"Todos os dias, no horário de funcionamento. No salão ou no delivery.",items:[
+  {n:"Acarajé completo",d:"Vatapá, caruru, vinagrete e camarão seco",p:22,tag:"Novo",sun:1},
+  {n:"Acarajé sem camarão",d:"Vatapá, caruru e vinagrete",p:18},
+  {n:"Abará",d:"Bolinho de feijão-fradinho cozido na folha, com vatapá",p:18}
+ ]},
+ {id:"porcoes",t:"Porções e extras",i:"ph-bowl-food",d:"Pra acompanhar ou dividir.",items:[
+  {n:"Macaxeira frita",d:"Porção pra duas pessoas",p:18},
+  {n:"Torresmo pururuca",d:"Porção pra duas pessoas",p:22},
+  {n:"Feijão verde extra",d:"Cumbuca",p:9},
+  {n:"Farofa de cuscuz extra",d:"Cumbuca",p:6}
+ ]},
+ {id:"doces",t:"Sobremesas",i:"ph-cookie",d:"",items:[
+  {n:"Cocada cremosa",d:"Pote",p:8},
+  {n:"Pudim de leite",d:"Fatia",p:10}
+ ]},
+ {id:"bebidas",t:"Bebidas",i:"ph-coffee",d:"",items:[
+  {n:"Suco natural de caju",d:"Copo 400 ml",p:9},
+  {n:"Suco natural de cajá",d:"Copo 400 ml",p:10},
+  {n:"Refrigerante lata",d:"350 ml",p:6},
+  {n:"Guaraná 2 litros",d:"Pra família",p:14},
+  {n:"Água mineral",d:"500 ml, com ou sem gás",p:4}
+ ]}
+];
+// prato do dia por dia da semana (0=domingo)
+const DAILY={2:"Costela assada com maionese",4:"Bife à rolê com purê de abóbora"};
+
+const R=v=>'R$ '+v.toFixed(2).replace('.',',');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const wa=t=>'https://wa.me/'+C.phone+'?text='+encodeURIComponent(t);
+const ALL={};MENU.forEach(c=>c.items.forEach(it=>ALL[it.n]=it));
+
+// monta cardápio
+document.getElementById('tabs').innerHTML=MENU.map((c,i)=>'<a href="#'+c.id+'"'+(i?'':' class="on"')+'>'+esc(c.t)+'</a>').join('');
+document.getElementById('cardapio').innerHTML=MENU.map(c=>'<section class="cat" id="'+c.id+'"><h2><i class="ph '+c.i+'"></i>'+esc(c.t)+'</h2>'+(c.d?'<p class="desc">'+esc(c.d)+'</p>':'<div style="height:12px"></div>')+'<div class="grid">'+c.items.map(it=>
+ '<article class="dish'+(it.img?' photo':'')+'">'+(it.img?'<div class="im" style="background-image:url('+IMG(it.img)+')" role="img" aria-label="Foto de exemplo"></div>':'')+
+ '<h4>'+esc(it.n)+(it.tag?'<span class="tag'+(it.sun?' sun':'')+'">'+esc(it.tag)+'</span>':'')+'</h4><span class="pr">'+R(it.p)+'</span>'+
+ '<p>'+esc(it.d)+'</p><button class="add" type="button" data-n="'+esc(it.n)+'" aria-label="Adicionar '+esc(it.n)+'"><i class="ph ph-plus"></i></button></article>').join('')+'</div></section>').join('');
+
+// horário (São Paulo)
+function spNow(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());const g=k=>p.find(x=>x.type==k).value;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:(+g('hour'))*60+(+g('minute'))}}
+const fm=m=>{m%=1440;const h=Math.floor(m/60),mi=m%60;return h+'h'+(mi?String(mi).padStart(2,'0'):'')};
+const DN=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+const now=spNow();
+(function(){let open=false,close=0;(C.hours[now.d]||[]).forEach(([a,b])=>{if(now.m>=a&&now.m<b){open=true;close=b}});
+ let nxt='';if(!open){for(let i=0;i<8&&!nxt;i++){const d=(now.d+i)%7;for(const [a] of (C.hours[d]||[])){if(i>0||a>now.m){nxt=(i==0?'hoje':i==1?'amanhã':DN[d].toLowerCase())+' às '+fm(a);break}}}}
+ const pill=document.getElementById('pill');pill.classList.toggle('off',!open);
+ document.getElementById('pilltxt').textContent=open?'Aberto até '+fm(close):'Fechado'+(nxt?' · abre '+nxt:'');
+ document.getElementById('hrs').innerHTML=[1,2,3,4,5,6,0].map(d=>'<li'+(d===now.d?' class="hoje"':'')+'><span>'+DN[d]+(d===now.d?' (hoje)':'')+'</span><span>'+((C.hours[d]||[]).map(([a,b])=>fm(a)+' às '+fm(b)).join(', ')||'Fechado')+'</span></li>').join('');
+})();
+// destaque do dia
+(function(){const n=DAILY[now.d],it=n&&ALL[n],img=document.getElementById('tdimg'),tx=document.getElementById('tdtxt');
+ if(it){img.style.backgroundImage='url('+IMG(it.img)+')';tx.innerHTML='<div class="lbl">Especial de hoje · '+DN[now.d]+'</div><h3>'+esc(it.n)+'</h3><p>'+esc(it.d)+'</p><div class="row"><b>'+R(it.p)+'</b><button class="mini" type="button" data-n="'+esc(it.n)+'"><i class="ph ph-plus-circle"></i> Quero esse</button></div>'}
+ else{const a=ALL['Acarajé completo'];img.style.backgroundImage='url('+IMG('photo-1504674900247-0877df9cc836')+')';tx.innerHTML='<div class="lbl">'+(now.d===0?'Domingo a casa descansa':'Saindo todo dia')+'</div><h3>'+(now.d===0?'Segunda tem de novo, a partir das 11h30':'Acarajé completo')+'</h3><p>'+(now.d===0?'Já deixa o pedido de amanhã separado. Terça tem costela assada e quinta tem bife à rolê.':'Vatapá, caruru, vinagrete e camarão. Terça tem costela assada e quinta tem bife à rolê.')+'</p>'+(now.d===0?'':'<div class="row"><b>'+R(a.p)+'</b><button class="mini" type="button" data-n="Acarajé completo"><i class="ph ph-plus-circle"></i> Quero esse</button></div>')}
+})();
+
+// abas ativas
+const secs=[...document.querySelectorAll('.cat')],tabs=[...document.querySelectorAll('#tabs a')];
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){tabs.forEach(t=>t.classList.toggle('on',t.getAttribute('href')==='#'+e.target.id));const a=tabs.find(t=>t.classList.contains('on'));a&&a.parentNode.scrollTo({left:a.offsetLeft-16,behavior:'smooth'})}})},{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>io.observe(s));
+
+// carrinho
+const cart=[];
+const $=id=>document.getElementById(id);
+function addItem(n){const it=ALL[n];if(!it)return;const f=cart.find(x=>x.n===n);if(f)f.q++;else cart.push({n,p:it.p,q:1});draw();$('bar').animate([{transform:'translateY(4px)'},{transform:'none'}],{duration:220})}
+function chg(i,d){cart[i].q+=d;if(cart[i].q<=0)cart.splice(i,1);draw();if(!cart.length)sheet(false)}
+function draw(){const q=cart.reduce((a,x)=>a+x.q,0),t=cart.reduce((a,x)=>a+x.q*x.p,0);
+ $('bar').classList.toggle('show',q>0);document.body.classList.toggle('hascart',q>0);
+ $('bcount').textContent=q+(q==1?' item':' itens');$('btotal').textContent=R(t);$('ptotal').textContent=R(t);
+ $('lines').innerHTML=cart.map((x,i)=>'<div class="line"><span>'+esc(x.n)+'<small>'+R(x.p)+' cada · '+R(x.p*x.q)+'</small></span><span class="qty"><button type="button" onclick="chg('+i+',-1)" aria-label="Tirar um"><i class="ph ph-minus"></i></button><b>'+x.q+'</b><button type="button" onclick="chg('+i+',1)" aria-label="Pôr mais um"><i class="ph ph-plus"></i></button></span></div>').join('')||'<p>Seu pedido está vazio.</p>';
+ msg()}
+const modo=()=>document.querySelector('input[name=modo]:checked').value;
+function msg(){const t=cart.reduce((a,x)=>a+x.q*x.p,0),v=id=>$(id).value.trim(),m=modo();
+ let s='Olá, Ó Pai, ó! Pedido feito pelo cardápio online:\n\n'+cart.map(x=>x.q+'x '+x.n+' ('+R(x.q*x.p)+')').join('\n')+'\n\nTotal: '+R(t)+'\nNome: '+(v('nome')||'-')+'\nComo: '+m;
+ if(m==='Entrega')s+='\nEndereço: '+(v('end')||'-');
+ if(m==='Comer no salão')s+='\nMesa: '+(v('mesa')||'-');
+ s+='\nPagamento: '+v('pag')+(v('pag')==='Dinheiro'&&v('troco')?' (troco pra '+v('troco')+')':'');
+ if(v('obs'))s+='\nObservação: '+v('obs');
+ $('send').href=wa(s)}
+function sync(){const m=modo();$('endbox').style.display=m==='Entrega'?'':'none';$('mesabox').style.display=m==='Comer no salão'?'':'none';$('trocobox').style.display=$('pag').value==='Dinheiro'?'':'none';msg()}
+document.querySelectorAll('#sheet input,#sheet select,#sheet textarea').forEach(e=>{e.addEventListener('input',sync);e.addEventListener('change',sync)});
+function sheet(o){$('sheet').classList.toggle('show',o);document.body.style.overflow=o?'hidden':''}
+$('openc').onclick=()=>sheet(true);$('closec').onclick=()=>sheet(false);
+$('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')sheet(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')sheet(false)});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(b&&(b.classList.contains('add')||b.classList.contains('mini')))addItem(b.dataset.n)});
+$('hwa').href=$('fwa').href=wa('Olá! Vi o cardápio do Ó Pai, ó e queria fazer um pedido.');
+
+// mesa vinda do QR (?mesa=4)
+const pm=new URLSearchParams(location.search).get('mesa');
+if(pm&&/^\d{1,2}$/.test(pm)){document.querySelector('input[value="Comer no salão"]').checked=true;$('mesa').value=pm;}
+
+// QR code (api.qrserver.com)
+function qr(){const n=$('mesaN').value.trim(),u=C.url+(/^\d{1,2}$/.test(n)?'?mesa='+n:'');
+ const src=s=>'https://api.qrserver.com/v1/create-qr-code/?size='+s+'x'+s+'&margin=8&data='+encodeURIComponent(u);
+ $('qrimg').src=src(384);$('qrbig').src=src(680);
+ $('qrcap').textContent=/^\d{1,2}$/.test(n)?'Mesa '+n:'Cardápio Ó Pai, ó';$('printmesa').textContent=/^\d{1,2}$/.test(n)?'Mesa '+n:''}
+$('mesaN').addEventListener('input',qr);qr();
+sync();draw();
+</script>
+</body>
+</html>

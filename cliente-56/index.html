@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Studio Vanessa Demetrio | Jardim Olinda</title>
+<meta name="description" content="Studio Vanessa Demetrio, lash designer no Jardim Olinda. Extensão de cílios, lash lifting, sobrancelhas e unhas. Nota 5,0 no Google.">
+<meta name="theme-color" content="#9b1b30">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<style>
+
+:root{--bg:#fbf6f3;--bg2:#f4e4e1;--ink:#2a1418;--mu:#7a5d61;--ch:#9b1b30;--ch2:#c2405a;--gd:#c89b7b;--line:#ead6d2;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:'Manrope',sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}.ph,.ph-fill{vertical-align:-.12em}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.05}
+.wrap{width:min(1120px,90vw);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(251,246,243,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{display:flex;flex-direction:column;line-height:1}.logo b{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--ch)}.logo small{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mu);margin-top:3px}
+.hr{display:flex;align-items:center;gap:10px}
+.st{font-size:12px;font-weight:700;padding:6px 11px;border-radius:99px;border:1px solid var(--line);background:#fff;white-space:nowrap}.st.on{color:#1f8a4c}.st.off{color:#b23b3b}.st i{font-size:9px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;font:inherit;font-weight:700;border-radius:99px;padding:15px 26px;background:var(--ch);color:#fff;transition:.2s}.btn:hover{background:#7d1426;transform:translateY(-2px)}
+.btn.sm{padding:10px 16px;font-size:14px}.btn.ghost{background:transparent;color:var(--ch);border:1.5px solid var(--ch)}.btn.ghost:hover{background:var(--ch);color:#fff}
+@media(max-width:560px){.hr .btn.sm span{display:none}.logo b{font-size:20px}}
+.hero{padding:48px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ch);font-weight:700}
+.hero h1{font-size:clamp(44px,6.4vw,78px);margin:16px 0 18px}.hero h1 em{color:var(--ch);font-style:italic}
+.hero p.lead{font-size:18px;color:var(--mu);max-width:470px}
+.rate{display:flex;align-items:center;gap:14px;margin:26px 0;flex-wrap:wrap}
+.rate .stars{color:#e0a100;font-size:18px;letter-spacing:1px}.rate b{font-size:20px}.rate span{color:var(--mu);font-size:14px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.pic{position:relative}
+.pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:240px 240px var(--r) var(--r);box-shadow:0 30px 60px -30px rgba(155,27,48,.45)}
+.float{position:absolute;left:-26px;bottom:34px;background:#fff;border-radius:18px;padding:14px 18px;display:flex;gap:12px;align-items:center;box-shadow:0 16px 40px -18px rgba(42,20,24,.35);font-size:14px}
+.float i{font-size:28px;color:var(--ch)}.float b{display:block;font-size:17px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:34px}.pic{max-width:420px;margin:auto}.float{left:8px}}
+section{padding:78px 0;scroll-margin-top:64px}
+@media(max-width:560px){.menu{padding:4px 18px}.it{gap:12px}.it h3{font-size:22px}.it .pr{font-size:24px}.logo small{letter-spacing:.14em;white-space:nowrap}}
+.sh{text-align:center;max-width:620px;margin:0 auto 38px}.sh h2{font-size:clamp(38px,5vw,54px);margin:10px 0}.sh p{color:var(--mu)}
+.tabs{display:flex;justify-content:center;gap:8px;margin-bottom:30px;flex-wrap:wrap}
+.tabs button{font:inherit;font-weight:700;font-size:14px;border:1.5px solid var(--line);background:#fff;color:var(--ink);padding:10px 20px;border-radius:99px;cursor:pointer}
+.tabs button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.menu{max-width:780px;margin:auto;background:#fff;border-radius:var(--r);padding:10px 30px;border:1px solid var(--line)}
+.it{display:flex;align-items:center;gap:16px;padding:20px 0;border-bottom:1px dashed var(--line)}.it:last-child{border:0}
+.it .tx{flex:1}.it h3{font-size:25px}.it p{font-size:14px;color:var(--mu)}.it p i{color:var(--gd)}
+.it .pr{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:var(--ch);white-space:nowrap}
+.it button{border:0;background:var(--bg2);color:var(--ch);width:42px;height:42px;border-radius:50%;cursor:pointer;font-size:19px;flex:none}.it button:hover{background:var(--ch);color:#fff}
+.note{text-align:center;font-size:13px;color:var(--mu);margin-top:16px}
+.dif{background:var(--ink);color:#f6e9e6}
+.dif .sh p{color:#cdb3b4}.dif .sh .eyebrow{color:var(--gd)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.dif .c{border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:26px}
+.dif .c i{font-size:32px;color:var(--gd)}.dif .c h3{font-size:25px;margin:14px 0 6px;color:#fff}.dif .c p{font-size:14.5px;color:#cdb3b4}
+@media(max-width:900px){.grid4{grid-template-columns:1fr 1fr}}@media(max-width:520px){.grid4{grid-template-columns:1fr}}
+.cursos .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:46px;align-items:center}
+.cursos img{border-radius:var(--r);aspect-ratio:1/1;object-fit:cover;width:100%}
+.cursos h2{font-size:clamp(36px,4.6vw,50px);margin:10px 0 12px}.cursos p.lead{color:var(--mu);margin-bottom:22px}
+.cl{display:grid;gap:12px;margin-bottom:24px}
+.cl div{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px}
+.cl i{font-size:24px;color:var(--ch)}.cl b{display:block}.cl small{color:var(--mu)}
+@media(max-width:860px){.cursos .wrap{grid-template-columns:1fr}.cursos img{aspect-ratio:16/10}}
+.ag{background:var(--bg2)}
+.box{max-width:640px;margin:auto;background:#fff;border-radius:28px;padding:34px;box-shadow:0 30px 60px -40px rgba(155,27,48,.5)}
+.box label{display:block;font-size:13px;font-weight:700;margin:16px 0 6px;color:var(--mu);text-transform:uppercase;letter-spacing:.06em}
+.box input,.box select{width:100%;font:inherit;padding:14px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink)}
+.box input:focus,.box select:focus{outline:2px solid var(--ch2);border-color:transparent}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:480px){.two{grid-template-columns:1fr}.box{padding:24px}}
+.box .btn{width:100%;margin-top:24px}.box .tip{font-size:13px;color:var(--mu);text-align:center;margin-top:12px}
+.loc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.loc h2{font-size:46px;margin-bottom:18px}.addr{display:flex;gap:14px;margin-bottom:22px}.addr i{font-size:30px;color:var(--ch)}.addr b{font-size:18px}.addr p{color:var(--mu)}
+.hours{list-style:none;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:8px 24px}
+.hours li{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}.hours li:last-child{border:0}.hours li.hoje{color:var(--ch);font-weight:800}
+@media(max-width:760px){.loc .wrap{grid-template-columns:1fr}}
+footer{text-align:center;padding:40px 5vw 90px;font-size:13px;color:var(--mu);border-top:1px solid var(--line)}footer b{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--ch);display:block}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;border:0;background:#25d366;color:#fff;font-size:30px;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#"><b>Vanessa Demetrio</b><small>studio · lash designer</small></a>
+<div class="hr"><span class="st" data-st></span><a class="btn sm" href="#agendar"><i class="ph ph-calendar-heart"></i><span>Agendar</span></a></div>
+</div></header>
+
+<section class="hero"><div class="wrap">
+<div>
+<span class="eyebrow"><i class="ph-fill ph-sparkle"></i> Lash designer · esteticista cosmetóloga</span>
+<h1>Acordar pronta, <em>com o olhar que você queria.</em></h1>
+<p class="lead">Extensão de cílios, lash lifting, sobrancelhas e unhas no Jardim Olinda. Escolha o serviço, veja o preço e marque seu horário pelo WhatsApp.</p>
+<div class="rate"><span class="stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></span><b>5,0</b><span>nota no Google</span></div>
+<div class="cta"><button class="btn" onclick="zap('Olá! Vim pelo site do Studio Vanessa Demetrio e quero marcar um horário.')"><i class="ph-fill ph-whatsapp-logo"></i> Marcar pelo WhatsApp</button><a class="btn ghost" href="#servicos">Ver serviços e preços</a></div>
+</div>
+<div class="pic"><img src="https://images.unsplash.com/photo-1589710751893-f9a6770ad71b?w=900&q=75&auto=format&fit=crop" alt="Aplicação de extensão de cílios">
+<div class="float"><i class="ph ph-instagram-logo"></i><div><b>2 mil seguidores</b>no Instagram do studio</div></div></div>
+</div></section>
+
+<section id="servicos"><div class="wrap">
+<div class="sh"><span class="eyebrow">Serviços</span><h2>Escolha o seu</h2><p>Toque no calendário ao lado do preço e o serviço já vai preenchido no agendamento.</p></div>
+<div class="tabs"><button type="button" class="on" data-tab="Cílios">Cílios</button><button type="button" class="" data-tab="Sobrancelhas">Sobrancelhas</button><button type="button" class="" data-tab="Unhas">Unhas</button></div>
+<div class="menu" data-cat="Cílios"><div class="it"><div class="tx"><h3>Extensão fio a fio</h3><p>efeito natural, rímel o dia todo · <i class="ph ph-clock"></i> 2h</p></div><span class="pr">R$ 150</span><button type="button" data-pick="0" aria-label="Agendar Extensão fio a fio"><i class="ph ph-calendar-plus"></i></button></div><div class="it"><div class="tx"><h3>Volume brasileiro</h3><p>mais preenchido, fios em Y · <i class="ph ph-clock"></i> 2h</p></div><span class="pr">R$ 170</span><button type="button" data-pick="1" aria-label="Agendar Volume brasileiro"><i class="ph ph-calendar-plus"></i></button></div><div class="it"><div class="tx"><h3>Volume egípcio / fox</h3><p>olhar alongado e marcante · <i class="ph ph-clock"></i> 2h30</p></div><span class="pr">R$ 190</span><button type="button" data-pick="2" aria-label="Agendar Volume egípcio / fox"><i class="ph ph-calendar-plus"></i></button></div><div class="it"><div class="tx"><h3>Manutenção (até 21 dias)</h3><p>repõe os fios que caíram · <i class="ph ph-clock"></i> 1h30</p></div><span class="pr">R$ 100</span><button type="button" data-pick="3" aria-label="Agendar Manutenção (até 21 dias)"><i class="ph ph-calendar-plus"></i></button></div><div class="it"><div class="tx"><h3>Lash lifting</h3><p>curvatura nos seus próprios cílios · <i class="ph ph-clock"></i> 1h</p></div><span class="pr">R$ 120</span><button type="button" data-pick="4" aria-label="Agendar Lash lifting"><i class="ph ph-calendar-plus"></i></button></div><div class="it"><div class="tx"><h3>Remoção de extensão</h3><p>sem agredir o fio natural · <i class="ph ph-clock"></i> 30min</p></div><span class="pr">R$ 40</span><button type="button" data-pick="5" aria-label="Agendar Remoção de extensão"><i class="ph ph-calendar-plus"></i></button></div></div><div class="menu" data-cat="Sobrancelhas" hidden><div class="it"><div class="tx"><h3>Design de sobrancelha</h3><p>mapeamento pelo seu rosto · <i class="ph ph-clock"></i> 40min</p></div><span class="pr">R$ 45</span><button type="button" data-pick="6" aria-label="Agendar Design de sobrancelha"><i class="ph ph-calendar-plus"></i></button></div><div class="it"><div class="tx"><h3>Design com henna</h3><p>preenche falhas por dias · <i class="ph ph-clock"></i> 50min</p></div><span class="pr">R$ 60</span><button type="button" data-pick="7" aria-label="Agendar Design com henna"><i class="ph ph-calendar-plus"></i></button></div><div class="it"><div class="tx"><h3>Brow lamination</h3><p>fios alinhados e penteados · <i class="ph ph-clock"></i> 1h</p></div><span class="pr">R$ 130</span><button type="button" data-pick="8" aria-label="Agendar Brow lamination"><i class="ph ph-calendar-plus"></i></button></div></div><div class="menu" data-cat="Unhas" hidden><div class="it"><div class="tx"><h3>Manicure</h3><p>cutilagem e esmaltação · <i class="ph ph-clock"></i> 45min</p></div><span class="pr">R$ 35</span><button type="button" data-pick="9" aria-label="Agendar Manicure"><i class="ph ph-calendar-plus"></i></button></div><div class="it"><div class="tx"><h3>Pé e mão</h3><p>o combo da semana · <i class="ph ph-clock"></i> 1h30</p></div><span class="pr">R$ 65</span><button type="button" data-pick="10" aria-label="Agendar Pé e mão"><i class="ph ph-calendar-plus"></i></button></div><div class="it"><div class="tx"><h3>Alongamento em gel</h3><p>unhas resistentes e naturais · <i class="ph ph-clock"></i> 2h</p></div><span class="pr">R$ 140</span><button type="button" data-pick="11" aria-label="Agendar Alongamento em gel"><i class="ph ph-calendar-plus"></i></button></div></div>
+<p class="note">Valores de exemplo. Manutenção vale para aplicações feitas aqui no studio.</p>
+</div></section>
+
+<section class="dif"><div class="wrap">
+<div class="sh"><span class="eyebrow">Por que a Vanessa</span><h2>Quem ensina, faz com cuidado</h2><p>O trabalho que você vê no Instagram, agora com preço e horário num lugar só.</p></div>
+<div class="grid4">
+<div class="c"><i class="ph ph-graduation-cap"></i><h3>Esteticista cosmetóloga</h3><p>Formação em estética e cosmetologia, além do trabalho com cílios.</p></div>
+<div class="c"><i class="ph ph-seal-check"></i><h3>Creator Cherry Lash</h3><p>Faz parte do time de creators da Cherry Lash Brasil.</p></div>
+<div class="c"><i class="ph ph-chalkboard-teacher"></i><h3>Também dá cursos</h3><p>Lash do Zero, avançado, design de sobrancelha e brow lamination.</p></div>
+<div class="c"><i class="ph ph-star"></i><h3>Nota 5,0</h3><p>Avaliação máxima no Google pelas clientes do studio.</p></div>
+</div></div></section>
+
+<section class="cursos"><div class="wrap">
+<img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=900&q=75&auto=format&fit=crop" alt="Olhar com cílios e maquiagem">
+<div>
+<span class="eyebrow">Cursos</span><h2>Quer aprender a profissão?</h2>
+<p class="lead">Para quem está começando ou quer se aperfeiçoar. Datas e valores pelo WhatsApp.</p>
+<div class="cl">
+<div><i class="ph ph-eye"></i><span><b>Lash do Zero</b><small>para iniciantes, do básico à primeira cliente</small></span></div>
+<div><i class="ph ph-trend-up"></i><span><b>Lash Avançado</b><small>volumes e técnicas para quem já aplica</small></span></div>
+<div><i class="ph ph-pen-nib"></i><span><b>Design de Sobrancelha</b><small>mapeamento, henna e acabamento</small></span></div>
+<div><i class="ph ph-wave-sine"></i><span><b>Brow Lamination</b><small>alinhamento e fixação dos fios</small></span></div>
+</div>
+<button class="btn" onclick="zap('Olá! Vim pelo site do Studio Vanessa Demetrio e quero saber da próxima turma dos cursos.')"><i class="ph-fill ph-whatsapp-logo"></i> Quero saber da próxima turma</button>
+</div></div></section>
+
+<section class="ag" id="agendar"><div class="wrap">
+<div class="sh"><span class="eyebrow">Agendamento</span><h2>Marque seu horário</h2><p>Preencha e a mensagem já sai pronta no WhatsApp da Vanessa. Ela confirma por lá.</p></div>
+<form class="box" id="bk">
+<label for="f-nome">Seu nome</label><input id="f-nome" name="nome" required placeholder="Como você se chama?">
+<label for="f-serv">Serviço</label><select id="f-serv" name="serv"></select>
+<div class="two"><div><label for="f-dia">Dia</label><select id="f-dia"></select></div><div><label for="f-hora">Horário</label><select id="f-hora"></select></div></div>
+<label for="f-obs">Observação (opcional)</label><input id="f-obs" name="obs" placeholder="Ex.: é minha primeira vez, tenho alergia...">
+<button class="btn" type="submit"><i class="ph-fill ph-whatsapp-logo"></i> Enviar pelo WhatsApp</button>
+<p class="tip">O horário só fica garantido depois da confirmação no WhatsApp.</p>
+</form></div></section>
+
+<section class="loc"><div class="wrap">
+<div><span class="eyebrow">Onde e quando</span><h2>Venha pro studio</h2>
+<div class="addr"><i class="ph-fill ph-map-pin"></i><div><b>R. Cintra Pimentel, 40</b><p>Jardim Olinda, São Paulo - SP · 05765-220</p></div></div>
+<div class="cta"><a class="btn" href="https://www.google.com/maps/place/Studio+Vanessa+Demetrio/data=!4m7!3m6!1s0x94ce533f81b19ca1:0x5e2cee89ae05b49e!8m2!3d-23.629012!4d-46.7574529!16s%2Fg%2F11zfhyhj9j!19sChIJoZyxgT9TzpQRnrQFronuLF4" target="_blank" rel="noopener"><i class="ph ph-navigation-arrow"></i> Abrir no Google Maps</a><a class="btn ghost" href="https://www.instagram.com/studiovanessademetrio" target="_blank" rel="noopener"><i class="ph ph-instagram-logo"></i> Instagram</a></div>
+</div>
+<ul class="hours" data-horas></ul>
+</div></section>
+
+<footer><b>Studio Vanessa Demetrio</b>R. Cintra Pimentel, 40 · Jardim Olinda, São Paulo · (11) 97803-8577<br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash) · preços e parte dos horários de exemplo</footer>
+<button class="fab" aria-label="WhatsApp" onclick="zap('Olá! Vim pelo site do Studio Vanessa Demetrio e quero marcar um horário.')"><i class="ph-fill ph-whatsapp-logo"></i></button>
+<script>
+const WA='5511978038577',H={"0": [], "1": [[15.5, 20.5]], "2": [[9, 19]], "3": [[9, 19]], "4": [[9, 19]], "5": [[9, 19]], "6": [[8, 16]]},DUR=60,GREET="Olá! Vim pelo site do Studio Vanessa Demetrio e quero marcar um horário.",SV=[["Cílios", "Extensão fio a fio", "efeito natural, rímel o dia todo", 150, "2h"], ["Cílios", "Volume brasileiro", "mais preenchido, fios em Y", 170, "2h"], ["Cílios", "Volume egípcio / fox", "olhar alongado e marcante", 190, "2h30"], ["Cílios", "Manutenção (até 21 dias)", "repõe os fios que caíram", 100, "1h30"], ["Cílios", "Lash lifting", "curvatura nos seus próprios cílios", 120, "1h"], ["Cílios", "Remoção de extensão", "sem agredir o fio natural", 40, "30min"], ["Sobrancelhas", "Design de sobrancelha", "mapeamento pelo seu rosto", 45, "40min"], ["Sobrancelhas", "Design com henna", "preenche falhas por dias", 60, "50min"], ["Sobrancelhas", "Brow lamination", "fios alinhados e penteados", 130, "1h"], ["Unhas", "Manicure", "cutilagem e esmaltação", 35, "45min"], ["Unhas", "Pé e mão", "o combo da semana", 65, "1h30"], ["Unhas", "Alongamento em gel", "unhas resistentes e naturais", 140, "2h"]];
+
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('on',x==b));document.querySelectorAll('[data-cat]').forEach(m=>m.hidden=m.dataset.cat!=b.dataset.tab)});
+
+const DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+function agoraSP(){try{const p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(x=>p[x.type]=x.value);return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m:(+p.hour%24)*60+(+p.minute)}}catch(e){const n=new Date();return{d:n.getDay(),m:n.getHours()*60+n.getMinutes()}}}
+const hh=x=>{const h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')};
+const faixa=d=>(H[d]||[]).length?H[d].map(([a,b])=>hh(a)+' às '+hh(b)).join(' · '):'Fechado';
+function zap(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank','noopener')}
+function st(){const n=agoraSP(),on=(H[n.d]||[]).some(([a,b])=>n.m>=a*60&&n.m<b*60);document.querySelectorAll('[data-st]').forEach(e=>{e.classList.remove('on','off');e.classList.add(on?'on':'off');e.innerHTML='<i class="ph-fill ph-circle"></i> '+(on?'Aberto agora':'Fechado agora')})}
+st();setInterval(st,60000);
+(function(){const hoje=agoraSP().d;document.querySelectorAll('[data-horas]').forEach(ul=>{ul.innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==hoje?'hoje':''}"><span>${DIAS[d]}${d==hoje?' (hoje)':''}</span><b>${faixa(d)}</b></li>`).join('')})})();
+const meio=()=>{const t=new Date();t.setHours(12,0,0,0);return t};
+function slots(x){const n=agoraSP(),hoje=x.toDateString()==new Date().toDateString(),r=[];(H[x.getDay()]||[]).forEach(([a,b])=>{for(let m=a*60;m<=b*60-DUR;m+=30){if(hoje&&m<=n.m+20)continue;r.push(String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'))}});return r}
+function proxDias(){const out=[],b=meio();for(let i=0;i<21&&out.length<10;i++){const x=new Date(b);x.setDate(b.getDate()+i);if(slots(x).length)out.push(x)}return out}
+const fmt=x=>{const i=Math.round((x-meio())/864e5);return (i==0?'Hoje, ':i==1?'Amanhã, ':'')+DIAS[x.getDay()].toLowerCase()+' '+String(x.getDate()).padStart(2,'0')+'/'+String(x.getMonth()+1).padStart(2,'0')};
+const fs=document.getElementById('f-serv'),fd=document.getElementById('f-dia'),fh=document.getElementById('f-hora');
+if(fs)fs.innerHTML=SV.map(s=>`<option value="${s[1]} (R$ ${s[3]})">${s[1]} · R$ ${s[3]}</option>`).join('');
+const DD=proxDias();fd.innerHTML=DD.map((x,i)=>`<option value="${i}">${fmt(x)}</option>`).join('');
+function drawH(){const x=DD[+fd.value||0];const s=x?slots(x):[];if(fh.tagName=='SELECT'){fh.innerHTML=s.map(t=>`<option>${t}</option>`).join('')}else{if(!s.includes(fh.dataset.v))fh.dataset.v='';fh.innerHTML=s.map(t=>`<button type="button" class="${t==fh.dataset.v?'on':''}" data-t="${t}">${t}</button>`).join('');fh.querySelectorAll('button').forEach(b=>b.onclick=()=>{fh.dataset.v=b.dataset.t;drawH()})}}
+fd.onchange=drawH;drawH();
+document.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.pick;if(window.SEL){SEL.has(i)?SEL.delete(i):SEL.add(i);if(window.updSel)updSel();return}if(fs)fs.selectedIndex=i;document.getElementById('agendar').scrollIntoView({behavior:'smooth'})}));
+function servTxt(){if(window.SEL){return SEL.size?[...SEL].map(i=>SV[i][1]+' (R$ '+SV[i][3]+')').join(', '):'ainda vou escolher'}return fs.value}
+document.getElementById('bk').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const hora=fh.tagName=='SELECT'?fh.value:fh.dataset.v;if(!hora){alert('Escolha um horário');return}const x=DD[+fd.value||0];
+zap(`${GREET}\nNome: ${f.get('nome')}\nServiço: ${servTxt()}\nDia: ${x?fmt(x):''}\nHorário: ${hora}`+(f.get('obs')?`\nObservação: ${f.get('obs')}`:''))});
+</script>
+</body>
+</html>

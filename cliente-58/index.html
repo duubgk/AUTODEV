@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Studio Jaiane Andrade | Jardim Umuarama</title>
+<meta name="description" content="Studio Jaiane Andrade, cílios e sobrancelhas no Jardim Umuarama. Monte seu combo, veja os valores e agende pelo WhatsApp. Nota 4,9 no Google.">
+<meta name="theme-color" content="#7b4fa6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<style>
+
+:root{--bg:#fff8f3;--bg2:#f3ecfb;--ink:#2b2233;--mu:#6f6478;--li:#7b4fa6;--li2:#a88bd0;--pe:#f6c7b6;--line:#e9def0;--r:26px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:'Nunito Sans',sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}.ph,.ph-fill{vertical-align:-.12em}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;line-height:1.08;letter-spacing:-.01em}
+.wrap{width:min(1100px,90vw);margin:auto}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 0}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Fraunces';font-size:20px;font-weight:600}
+.logo .mk{width:40px;height:40px;border-radius:50%;background:var(--li);color:#fff;display:grid;place-items:center;font-size:16px;font-style:italic}
+.hr{display:flex;gap:8px;align-items:center}
+.st{font-size:12.5px;font-weight:800;padding:7px 12px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap}.st.on{color:#16884a}.st.off{color:#c0392b}.st i{font-size:9px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:inherit;font-weight:800;border:0;border-radius:16px;padding:15px 24px;background:var(--li);color:#fff;cursor:pointer;transition:.2s;box-shadow:0 10px 24px -12px var(--li)}
+.btn:hover{transform:translateY(-2px);background:#673d91}.btn.sm{padding:10px 15px;font-size:14px;border-radius:12px}.btn.soft{background:#fff;color:var(--li);box-shadow:inset 0 0 0 1.5px var(--line)}
+@media(max-width:560px){.logo span{font-size:17px}.hr .btn.sm span{display:none}}
+.hero{text-align:center;padding:30px 0 70px;position:relative}
+.blob{width:min(330px,74vw);aspect-ratio:1;margin:0 auto 26px;position:relative}
+.blob:before{content:"";position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 90deg,var(--pe),var(--li2),var(--pe));z-index:-1}
+.blob img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:8px solid var(--bg)}
+.badge{position:absolute;background:#fff;border-radius:99px;padding:8px 14px;font-weight:800;font-size:13.5px;box-shadow:0 10px 24px -12px rgba(43,34,51,.4);display:flex;gap:6px;align-items:center;white-space:nowrap}
+.badge.a{left:-26px;top:22%}.badge.b{right:-26px;bottom:14%}.badge i{color:#e0a100}.badge.b i{color:var(--li)}
+@media(max-width:420px){.badge.a{left:-6px}.badge.b{right:-6px}}
+.hero small.k{display:inline-block;font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:var(--li);margin-bottom:12px}
+.hero h1{font-size:clamp(38px,6.6vw,70px);max-width:820px;margin:0 auto 16px}.hero h1 i{color:var(--li);font-weight:500}
+.hero p{max-width:560px;margin:0 auto 26px;color:var(--mu);font-size:18px}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+section{padding:74px 0;scroll-margin-top:10px}
+.sh{text-align:center;margin-bottom:34px}.sh small{font-weight:800;letter-spacing:.16em;text-transform:uppercase;font-size:12px;color:var(--li)}.sh h2{font-size:clamp(34px,5vw,50px);margin:8px 0}.sh p{color:var(--mu);max-width:560px;margin:auto}
+.cat{font-family:'Fraunces';font-size:24px;margin:30px 0 14px;display:flex;align-items:center;gap:10px}.cat:after{content:"";flex:1;height:1px;background:var(--line)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:20px;cursor:pointer;position:relative;transition:.2s;user-select:none}
+.card:hover{border-color:var(--li2)}
+.card .ic{width:44px;height:44px;border-radius:14px;background:var(--bg2);color:var(--li);display:grid;place-items:center;font-size:22px;margin-bottom:12px}
+.card h3{font-size:20px}.card p{font-size:14px;color:var(--mu);margin:4px 0 12px}
+.card .ft{display:flex;justify-content:space-between;align-items:center}.card .pr{font-family:'Fraunces';font-size:24px;font-weight:700;color:var(--li)}.card .du{font-size:13px;color:var(--mu)}
+.card .ck{position:absolute;top:16px;right:16px;width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;color:#fff;font-size:14px}
+.card.on{border-color:var(--li);background:var(--bg2)}.card.on .ck{background:var(--li);border-color:var(--li)}
+.bar{position:sticky;bottom:14px;z-index:15;margin-top:26px;background:var(--ink);color:#fff;border-radius:20px;padding:14px 16px 14px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 18px 40px -16px rgba(43,34,51,.6)}
+.bar small{display:block;color:#cbbfd6;font-size:12.5px}.bar b{font-size:18px}.bar .btn{background:var(--pe);color:var(--ink);box-shadow:none;padding:12px 18px}
+.note{color:var(--mu);font-size:13px;text-align:center;margin-top:14px}
+@media(max-width:560px){.cards{gap:10px}.card{padding:16px 16px 14px}.card .ic{display:none}.card h3{font-size:19px;padding-right:30px}.card p{margin:2px 0 8px}.card .pr{font-size:21px}}
+.dif{background:var(--bg2)}
+.dg{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.dg img{border-radius:var(--r);width:100%;aspect-ratio:4/5;object-fit:cover}
+.dl{display:grid;gap:14px}
+.dl div{background:#fff;border-radius:18px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.dl i{font-size:26px;color:var(--li);flex:none;margin-top:2px}.dl b{display:block;font-size:17px}.dl span{color:var(--mu);font-size:14.5px}
+@media(max-width:800px){.dg{grid-template-columns:1fr}.dg img{aspect-ratio:16/11}}
+.fbox{max-width:620px;margin:auto;background:#fff;border-radius:var(--r);padding:30px;border:1.5px solid var(--line)}
+.sum{background:var(--bg2);border-radius:16px;padding:14px 16px;font-size:15px}
+.sum b{color:var(--li)}
+.fbox label{display:block;font-weight:800;font-size:14px;margin:16px 0 6px}
+.fbox input,.fbox select{width:100%;font:inherit;padding:13px 15px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.fbox input:focus,.fbox select:focus{outline:2px solid var(--li2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:480px){.two{grid-template-columns:1fr}.fbox{padding:22px}}
+.fbox .btn{width:100%;margin-top:22px}.tip{text-align:center;color:var(--mu);font-size:13px;margin-top:10px}
+.lk{color:var(--li);font-weight:800;cursor:pointer;background:none;border:0;font:inherit;text-decoration:underline}
+.loc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+@media(max-width:780px){.loc .wrap{grid-template-columns:1fr}}
+.loc h2{font-size:42px;margin-bottom:16px}.loc .ad{font-size:18px;font-weight:800}.loc p{color:var(--mu);margin-bottom:20px}
+.hours{list-style:none;background:#fff;border-radius:var(--r);padding:10px 22px;border:1.5px solid var(--line)}
+.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px dashed var(--line)}.hours li:last-child{border:0}.hours li.hoje{color:var(--li);font-weight:800}
+footer{text-align:center;padding:36px 5vw 96px;color:var(--mu);font-size:13px}footer b{font-family:'Fraunces';font-size:22px;color:var(--ink);display:block}
+.fab{position:fixed;right:18px;bottom:106px;z-index:30;width:56px;height:56px;border-radius:50%;border:0;background:#25d366;color:#fff;font-size:29px;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#"><span class="mk">JA</span><span>Studio Jaiane Andrade</span></a>
+<div class="hr"><span class="st" data-st></span><a class="btn sm" href="#agendar"><i class="ph ph-calendar-heart"></i><span>Agendar</span></a></div>
+</div></header>
+
+<section class="hero"><div class="wrap">
+<div class="blob"><img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=700&q=75&auto=format&fit=crop&h=700" alt="Olhar com sobrancelhas desenhadas">
+<span class="badge a"><i class="ph-fill ph-star"></i> 4,9 no Google</span><span class="badge b"><i class="ph-fill ph-heart"></i> 1,6 mil no Insta</span></div>
+<small class="k">Cílios &amp; sobrancelhas · Jardim Umuarama</small>
+<h1>Sobrancelha no lugar e cílios <i>que chamam atenção</i></h1>
+<p>Monte seu combo, veja o valor na hora e mande o horário pelo WhatsApp da Jaiane. Simples assim.</p>
+<div class="cta"><a class="btn" href="#servicos"><i class="ph ph-list-checks"></i> Montar meu combo</a><button class="btn soft" onclick="zap('Oi, Jaiane! Vim pelo site do Studio e quero marcar um horário.')"><i class="ph-fill ph-whatsapp-logo"></i> WhatsApp</button></div>
+</div></section>
+
+<section id="servicos"><div class="wrap">
+<div class="sh"><small>Serviços e valores</small><h2>Toque pra escolher</h2><p>Pode marcar mais de um: o total aparece na barrinha de baixo e vai junto na mensagem.</p></div>
+<h3 class="cat">Sobrancelhas</h3><div class="cards"><div class="card" data-pick="0" data-c="0"><span class="ck"><i class="ph-bold ph-check"></i></span><div class="ic"><i class="ph ph-pen-nib"></i></div><h3>Design de sobrancelha</h3><p>desenho pensado pro seu rosto</p><div class="ft"><span class="pr">R$ 35</span><span class="du"><i class="ph ph-clock"></i> 40min</span></div></div><div class="card" data-pick="1" data-c="1"><span class="ck"><i class="ph-bold ph-check"></i></span><div class="ic"><i class="ph ph-paint-brush"></i></div><h3>Design com henna</h3><p>preenche falhas e marca o traço</p><div class="ft"><span class="pr">R$ 50</span><span class="du"><i class="ph ph-clock"></i> 50min</span></div></div><div class="card" data-pick="2" data-c="2"><span class="ck"><i class="ph-bold ph-check"></i></span><div class="ic"><i class="ph ph-wave-sine"></i></div><h3>Brow lamination</h3><p>fios alinhados por semanas</p><div class="ft"><span class="pr">R$ 110</span><span class="du"><i class="ph ph-clock"></i> 1h</span></div></div><div class="card" data-pick="3" data-c="3"><span class="ck"><i class="ph-bold ph-check"></i></span><div class="ic"><i class="ph ph-sparkle"></i></div><h3>Buço</h3><p>com cera ou linha</p><div class="ft"><span class="pr">R$ 15</span><span class="du"><i class="ph ph-clock"></i> 10min</span></div></div></div>
+<h3 class="cat">Cílios</h3><div class="cards"><div class="card" data-pick="4" data-c="4"><span class="ck"><i class="ph-bold ph-check"></i></span><div class="ic"><i class="ph ph-eye"></i></div><h3>Fio a fio</h3><p>natural, parece rímel</p><div class="ft"><span class="pr">R$ 130</span><span class="du"><i class="ph ph-clock"></i> 2h</span></div></div><div class="card" data-pick="5" data-c="5"><span class="ck"><i class="ph-bold ph-check"></i></span><div class="ic"><i class="ph ph-eye"></i></div><h3>Volume brasileiro</h3><p>mais cheio, ainda leve</p><div class="ft"><span class="pr">R$ 150</span><span class="du"><i class="ph ph-clock"></i> 2h</span></div></div><div class="card" data-pick="6" data-c="6"><span class="ck"><i class="ph-bold ph-check"></i></span><div class="ic"><i class="ph ph-eye"></i></div><h3>Volume híbrido</h3><p>mistura de fio a fio e volume</p><div class="ft"><span class="pr">R$ 160</span><span class="du"><i class="ph ph-clock"></i> 2h15</span></div></div><div class="card" data-pick="7" data-c="7"><span class="ck"><i class="ph-bold ph-check"></i></span><div class="ic"><i class="ph ph-arrows-clockwise"></i></div><h3>Manutenção</h3><p>até 20 dias após a aplicação</p><div class="ft"><span class="pr">R$ 90</span><span class="du"><i class="ph ph-clock"></i> 1h30</span></div></div><div class="card" data-pick="8" data-c="8"><span class="ck"><i class="ph-bold ph-check"></i></span><div class="ic"><i class="ph ph-arrow-bend-up-right"></i></div><h3>Lash lifting</h3><p>curva nos seus cílios naturais</p><div class="ft"><span class="pr">R$ 100</span><span class="du"><i class="ph ph-clock"></i> 1h</span></div></div></div>
+<div class="bar"><div><small id="bar-n">Nenhum serviço escolhido</small><b id="bar-t">R$ 0</b></div><a class="btn" href="#agendar">Agendar <i class="ph-bold ph-arrow-right"></i></a></div>
+<p class="note">Valores de exemplo, confirmados com a Jaiane antes de publicar.</p>
+</div></section>
+
+<section class="dif"><div class="wrap dg">
+<img src="https://images.unsplash.com/photo-1602910344008-22f323cc1817?w=800&q=75&auto=format&fit=crop" alt="Atendimento no studio">
+<div><div class="sh" style="text-align:left;margin-bottom:22px"><small>Sobre o studio</small><h2>Feito por quem ama o que faz</h2></div>
+<div class="dl">
+<div><i class="ph ph-plant"></i><p><b>Começou aos 17 anos</b><span>Na área desde 2022, cuidando de cílios e sobrancelhas no bairro.</span></p></div>
+<div><i class="ph ph-rainbow"></i><p><b>Espaço acolhedor LGBTQ+</b><span>Todo mundo é bem-vindo, do jeito que é.</span></p></div>
+<div><i class="ph ph-hand-heart"></i><p><b>Empresa de empreendedora</b><span>Um negócio de mulher, construído atendimento por atendimento.</span></p></div>
+<div><i class="ph ph-star"></i><p><b>Nota 4,9 no Google</b><span>Avaliação das clientes no Google.</span></p></div>
+</div></div></div></section>
+
+<section id="agendar"><div class="wrap">
+<div class="sh"><small>Agendamento</small><h2>Escolha o dia e o horário</h2><p>A mensagem sai pronta no WhatsApp da Jaiane, que confirma com você por lá.</p></div>
+<form class="fbox" id="bk">
+<div class="sum" id="sum">Nenhum serviço escolhido ainda. <a class="lk" href="#servicos">Escolher serviços</a></div>
+<label for="f-nome">Seu nome</label><input id="f-nome" name="nome" required placeholder="Como posso te chamar?">
+<div class="two"><div><label for="f-dia">Dia</label><select id="f-dia"></select></div><div><label for="f-hora">Horário</label><select id="f-hora"></select></div></div>
+<label for="f-obs">Alguma observação? (opcional)</label><input id="f-obs" name="obs" placeholder="Ex.: primeira vez, quero algo bem natural">
+<button class="btn" type="submit"><i class="ph-fill ph-whatsapp-logo"></i> Enviar pelo WhatsApp</button>
+<p class="tip">O horário fica reservado depois da confirmação da Jaiane.</p>
+</form></div></section>
+
+<section class="loc"><div class="wrap">
+<div><h2>Onde e quando</h2><p class="ad">R. Odemis, 628 (Inocoop)</p><p>Jardim Umuarama, São Paulo - SP · 05783-180</p>
+<div class="cta" style="justify-content:flex-start"><a class="btn" href="https://www.google.com/maps/place/Studio+Jaiane+Andrade/data=!4m7!3m6!1s0x94ce53a0c43a793d:0xc047ac664ba9441a!8m2!3d-23.6477239!4d-46.772082!16s%2Fg%2F11yb7q1xy7!19sChIJPXk6xKBTzpQRGkSpS2asR8A" target="_blank" rel="noopener"><i class="ph ph-map-trifold"></i> Abrir no Google Maps</a><a class="btn soft" href="https://www.instagram.com/studiojaianeandrade_/" target="_blank" rel="noopener"><i class="ph ph-instagram-logo"></i> Instagram</a></div></div>
+<ul class="hours" data-horas></ul>
+</div></section>
+
+<footer><b>Studio Jaiane Andrade</b>R. Odemis, 628 · Jardim Umuarama, São Paulo · (11) 91431-7945<br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash) · preços e parte dos horários de exemplo</footer>
+<button class="fab" aria-label="WhatsApp" onclick="zap('Oi, Jaiane! Vim pelo site do Studio e quero marcar um horário.')"><i class="ph-fill ph-whatsapp-logo"></i></button>
+<script>
+const WA='5511914317945',H={"0": [], "1": [[8, 20]], "2": [[8, 20]], "3": [[8, 20]], "4": [[8, 20]], "5": [[8, 20]], "6": [[8, 17]]},DUR=60,GREET="Oi, Jaiane! Vim pelo site do Studio e quero marcar um horário.",SV=[["Sobrancelhas", "Design de sobrancelha", "desenho pensado pro seu rosto", 35, "40min", "ph-pen-nib"], ["Sobrancelhas", "Design com henna", "preenche falhas e marca o traço", 50, "50min", "ph-paint-brush"], ["Sobrancelhas", "Brow lamination", "fios alinhados por semanas", 110, "1h", "ph-wave-sine"], ["Sobrancelhas", "Buço", "com cera ou linha", 15, "10min", "ph-sparkle"], ["Cílios", "Fio a fio", "natural, parece rímel", 130, "2h", "ph-eye"], ["Cílios", "Volume brasileiro", "mais cheio, ainda leve", 150, "2h", "ph-eye"], ["Cílios", "Volume híbrido", "mistura de fio a fio e volume", 160, "2h15", "ph-eye"], ["Cílios", "Manutenção", "até 20 dias após a aplicação", 90, "1h30", "ph-arrows-clockwise"], ["Cílios", "Lash lifting", "curva nos seus cílios naturais", 100, "1h", "ph-arrow-bend-up-right"]];
+
+var SEL=new Set();
+function updSel(){const t=[...SEL].reduce((a,i)=>a+SV[i][3],0);document.querySelectorAll('[data-c]').forEach(c=>c.classList.toggle('on',SEL.has(+c.dataset.c)));
+document.getElementById('bar-n').textContent=SEL.size?SEL.size+' serviço(s) no combo':'Nenhum serviço escolhido';document.getElementById('bar-t').textContent='R$ '+t;
+document.getElementById('sum').innerHTML=SEL.size?'Seu combo: '+[...SEL].map(i=>SV[i][1]).join(' + ')+' · <b>R$ '+t+'</b> <a class="lk" href="#servicos">alterar</a>':'Nenhum serviço escolhido ainda. <a class="lk" href="#servicos">Escolher serviços</a>'}
+
+const DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+function agoraSP(){try{const p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(x=>p[x.type]=x.value);return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m:(+p.hour%24)*60+(+p.minute)}}catch(e){const n=new Date();return{d:n.getDay(),m:n.getHours()*60+n.getMinutes()}}}
+const hh=x=>{const h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')};
+const faixa=d=>(H[d]||[]).length?H[d].map(([a,b])=>hh(a)+' às '+hh(b)).join(' · '):'Fechado';
+function zap(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank','noopener')}
+function st(){const n=agoraSP(),on=(H[n.d]||[]).some(([a,b])=>n.m>=a*60&&n.m<b*60);document.querySelectorAll('[data-st]').forEach(e=>{e.classList.remove('on','off');e.classList.add(on?'on':'off');e.innerHTML='<i class="ph-fill ph-circle"></i> '+(on?'Aberto agora':'Fechado agora')})}
+st();setInterval(st,60000);
+(function(){const hoje=agoraSP().d;document.querySelectorAll('[data-horas]').forEach(ul=>{ul.innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==hoje?'hoje':''}"><span>${DIAS[d]}${d==hoje?' (hoje)':''}</span><b>${faixa(d)}</b></li>`).join('')})})();
+const meio=()=>{const t=new Date();t.setHours(12,0,0,0);return t};
+function slots(x){const n=agoraSP(),hoje=x.toDateString()==new Date().toDateString(),r=[];(H[x.getDay()]||[]).forEach(([a,b])=>{for(let m=a*60;m<=b*60-DUR;m+=30){if(hoje&&m<=n.m+20)continue;r.push(String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'))}});return r}
+function proxDias(){const out=[],b=meio();for(let i=0;i<21&&out.length<10;i++){const x=new Date(b);x.setDate(b.getDate()+i);if(slots(x).length)out.push(x)}return out}
+const fmt=x=>{const i=Math.round((x-meio())/864e5);return (i==0?'Hoje, ':i==1?'Amanhã, ':'')+DIAS[x.getDay()].toLowerCase()+' '+String(x.getDate()).padStart(2,'0')+'/'+String(x.getMonth()+1).padStart(2,'0')};
+const fs=document.getElementById('f-serv'),fd=document.getElementById('f-dia'),fh=document.getElementById('f-hora');
+if(fs)fs.innerHTML=SV.map(s=>`<option value="${s[1]} (R$ ${s[3]})">${s[1]} · R$ ${s[3]}</option>`).join('');
+const DD=proxDias();fd.innerHTML=DD.map((x,i)=>`<option value="${i}">${fmt(x)}</option>`).join('');
+function drawH(){const x=DD[+fd.value||0];const s=x?slots(x):[];if(fh.tagName=='SELECT'){fh.innerHTML=s.map(t=>`<option>${t}</option>`).join('')}else{if(!s.includes(fh.dataset.v))fh.dataset.v='';fh.innerHTML=s.map(t=>`<button type="button" class="${t==fh.dataset.v?'on':''}" data-t="${t}">${t}</button>`).join('');fh.querySelectorAll('button').forEach(b=>b.onclick=()=>{fh.dataset.v=b.dataset.t;drawH()})}}
+fd.onchange=drawH;drawH();
+document.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.pick;if(window.SEL){SEL.has(i)?SEL.delete(i):SEL.add(i);if(window.updSel)updSel();return}if(fs)fs.selectedIndex=i;document.getElementById('agendar').scrollIntoView({behavior:'smooth'})}));
+function servTxt(){if(window.SEL){return SEL.size?[...SEL].map(i=>SV[i][1]+' (R$ '+SV[i][3]+')').join(', '):'ainda vou escolher'}return fs.value}
+document.getElementById('bk').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const hora=fh.tagName=='SELECT'?fh.value:fh.dataset.v;if(!hora){alert('Escolha um horário');return}const x=DD[+fd.value||0];
+zap(`${GREET}\nNome: ${f.get('nome')}\nServiço: ${servTxt()}\nDia: ${x?fmt(x):''}\nHorário: ${hora}`+(f.get('obs')?`\nObservação: ${f.get('obs')}`:''))});
+</script>
+<script>updSel()</script>
+</body>
+</html>

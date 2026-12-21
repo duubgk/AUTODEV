@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Barbearia Novo Stillo | Jardim Mitsutani</title>
+<meta name="description" content="Barbearia Novo Stillo no Jardim Mitsutani. Corte, degradê, barba e tratamentos com preço e horário marcado pelo WhatsApp. Nota 5,0 no Google.">
+<meta name="theme-color" content="#111214">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<style>
+
+:root{--bg:#fafaf7;--ink:#111214;--mu:#62646b;--bl:#2f5bff;--bl2:#e6ecff;--yl:#ffd24a;--line:#e4e4df;--card:#fff;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}.ph,.ph-fill,.ph-bold{vertical-align:-.12em}
+h1,h2,h3,.sg{font-family:'Space Grotesk',sans-serif;font-weight:700;line-height:1.02;letter-spacing:-.03em}
+.wrap{width:min(1160px,90vw);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(250,250,247,.92);backdrop-filter:blur(8px)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+.logo{font-family:'Space Grotesk';font-weight:700;font-size:20px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}.logo b{background:var(--ink);color:var(--yl);padding:2px 8px;border-radius:6px}
+.hr{display:flex;gap:8px;align-items:center}
+.st{font-size:12.5px;font-weight:600;padding:7px 12px;border-radius:99px;background:var(--card);border:1px solid var(--line);white-space:nowrap}.st.on{color:#14894a}.st.off{color:#c63b2f}.st i{font-size:9px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:inherit;font-weight:600;border:0;border-radius:12px;padding:15px 22px;background:var(--bl);color:#fff;cursor:pointer;transition:.18s}
+.btn:hover{background:#1f45d8}.btn.sm{padding:10px 14px;font-size:14px}.btn.bk2{background:var(--ink)}.btn.bk2:hover{background:#2a2c31}.btn.ol{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+@media(max-width:540px){.hr .btn.sm span{display:none}.logo{font-size:15px}}
+.hero{padding:44px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;background:var(--bl2);color:var(--bl);font-weight:600;font-size:13px;padding:7px 12px;border-radius:99px}
+.hero h1{font-size:clamp(46px,7.2vw,88px);margin:16px 0}.hero h1 u{text-decoration:none;background:linear-gradient(transparent 62%,var(--yl) 62%)}
+.hero p{font-size:18px;color:var(--mu);max-width:500px;margin-bottom:24px}
+.kpis{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.kp{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}.kp b{font-family:'Space Grotesk';font-size:26px;display:flex;align-items:center;gap:6px}.kp b i{color:#f2b100;font-size:20px}.kp small{color:var(--mu);font-size:12.5px}
+.kp.nx b{color:var(--bl);font-size:20px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.col{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:200px 200px;gap:12px}
+.col img{width:100%;height:100%;object-fit:cover;border-radius:var(--r)}.col img:first-child{grid-row:span 2}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.col{grid-template-rows:150px 150px}}
+section{padding:76px 0;scroll-margin-top:64px}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:28px}.sh h2{font-size:clamp(36px,5.6vw,60px)}.sh p{color:var(--mu);max-width:400px}
+.fl{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.fl button{font:inherit;font-weight:600;font-size:14px;padding:9px 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);cursor:pointer}.fl button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.sv{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.s{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:6px;transition:.18s}
+.s:hover{border-color:var(--bl);transform:translateY(-3px)}
+.s .top{display:flex;justify-content:space-between;align-items:center}.s .top i{font-size:26px;color:var(--bl)}.s .top small{font-size:12px;color:var(--mu);background:var(--bg);padding:4px 9px;border-radius:99px}
+.s h3{font-size:22px;margin-top:8px}.s p{color:var(--mu);font-size:14.5px}
+.s .bt{display:flex;justify-content:space-between;align-items:center;margin-top:10px}.s .pr{font-family:'Space Grotesk';font-size:28px;font-weight:700}
+.s button{font:inherit;font-weight:600;font-size:14px;border:0;background:var(--bl2);color:var(--bl);padding:9px 14px;border-radius:10px;cursor:pointer}.s button:hover{background:var(--bl);color:#fff}
+@media(max-width:900px){.sv{grid-template-columns:1fr 1fr}}@media(max-width:560px){.sv{grid-template-columns:1fr}}
+.note{font-size:13px;color:var(--mu);margin-top:14px}
+.dark{background:var(--ink);color:#f1f1ee}.dark .sh p{color:#a3a5ab}
+.vals{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.v{background:#1b1c20;border-radius:var(--r);padding:24px}.v i{font-size:30px;color:var(--yl)}.v h3{font-size:21px;margin:14px 0 6px}.v p{color:#a3a5ab;font-size:14.5px}
+@media(max-width:900px){.vals{grid-template-columns:1fr 1fr}}@media(max-width:520px){.vals{grid-template-columns:1fr}}
+.ag .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:start}
+@media(max-width:860px){.ag .wrap{grid-template-columns:1fr}}
+.ag img{border-radius:var(--r);width:100%;aspect-ratio:4/3;object-fit:cover;margin-top:22px}
+.fm{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px}
+.fm label{display:block;font-size:13.5px;font-weight:600;margin:14px 0 6px}
+.fm input,.fm select{width:100%;font:inherit;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.fm input:focus,.fm select:focus{outline:2px solid var(--bl);border-color:transparent}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:460px){.two{grid-template-columns:1fr}.fm{padding:20px}}
+.fm .btn{width:100%;margin-top:22px}.tip{text-align:center;font-size:13px;color:var(--mu);margin-top:10px}
+.lunch{display:flex;gap:10px;align-items:center;background:#fff7d6;border-radius:12px;padding:12px 14px;font-size:14px;margin-top:14px}.lunch i{font-size:22px;color:#b98900}
+.loc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media(max-width:780px){.loc .wrap{grid-template-columns:1fr}}
+.loc h2{font-size:clamp(36px,5vw,52px);margin-bottom:18px}.loc .ad{font-size:19px;font-weight:600}.loc p{color:var(--mu);margin-bottom:20px}
+.hours{list-style:none;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:6px 20px}
+.hours li{display:flex;justify-content:space-between;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);font-size:14.5px}.hours li:last-child{border:0}.hours li b{font-weight:500;text-align:right}.hours li.hoje{color:var(--bl)}.hours li.hoje b{font-weight:700}
+footer{text-align:center;padding:34px 5vw 96px;color:var(--mu);font-size:13px;border-top:1px solid var(--line)}footer b{font-family:'Space Grotesk';font-size:20px;color:var(--ink);display:block}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;border:0;background:#25d366;color:#fff;font-size:30px;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#"><b>NS</b> Barbearia Novo Stillo</a>
+<div class="hr"><span class="st" data-st></span><a class="btn sm" href="#agendar"><i class="ph-bold ph-calendar-plus"></i><span>Agendar</span></a></div>
+</div></header>
+
+<section class="hero"><div class="wrap">
+<div>
+<span class="pill"><i class="ph-fill ph-map-pin"></i> Barbearia no Jardim Mitsutani</span>
+<h1>Seu estilo, <u>renovado</u> toda semana.</h1>
+<p>Corte, barba e tratamento com preço claro e horário marcado. Escolha aqui e confirme direto no WhatsApp da barbearia.</p>
+<div class="kpis"><div class="kp"><b>5,0 <i class="ph-fill ph-star"></i></b><small>nota no Google</small></div><div class="kp nx"><b id="nx">--</b><small>próximo horário de atendimento</small></div></div>
+<div class="cta"><a class="btn" href="#agendar"><i class="ph-bold ph-calendar-check"></i> Marcar horário</a><button class="btn ol" onclick="zap('Olá! Vim pelo site da Barbearia Novo Stillo e quero marcar um horário.')"><i class="ph-fill ph-whatsapp-logo"></i> WhatsApp</button></div>
+</div>
+<div class="col"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=700&q=75&auto=format&fit=crop" alt="Corte masculino"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=500&q=75&auto=format&fit=crop" alt="Ferramentas de barbeiro"><img src="https://images.unsplash.com/photo-1598524374912-6b0b0bab43dd?w=500&q=75&auto=format&fit=crop" alt="Finalização do corte"></div>
+</div></section>
+
+<section id="servicos" style="padding-top:20px"><div class="wrap">
+<div class="sh"><h2>Serviços e preços</h2><p>Tocou em Agendar, o serviço já vai preenchido no formulário.</p></div>
+<div class="fl"><button class="on" data-f="">Todos</button><button data-f="Cabelo">Cabelo</button><button data-f="Barba">Barba</button><button data-f="Tratamento">Tratamento</button></div>
+<div class="sv"><div class="s" data-cat="Cabelo"><div class="top"><i class="ph ph-scissors"></i><small>30min</small></div><h3>Corte social</h3><p>tesoura e máquina, alinhado</p><div class="bt"><span class="pr">R$ 35</span><button type="button" data-pick="0">Agendar</button></div></div><div class="s" data-cat="Cabelo"><div class="top"><i class="ph ph-gradient"></i><small>40min</small></div><h3>Degradê</h3><p>low, mid ou high fade</p><div class="bt"><span class="pr">R$ 40</span><button type="button" data-pick="1">Agendar</button></div></div><div class="s" data-cat="Cabelo"><div class="top"><i class="ph ph-baby"></i><small>30min</small></div><h3>Corte infantil</h3><p>paciência com a criançada</p><div class="bt"><span class="pr">R$ 30</span><button type="button" data-pick="2">Agendar</button></div></div><div class="s" data-cat="Barba"><div class="top"><i class="ph ph-sparkle"></i><small>30min</small></div><h3>Barba completa</h3><p>toalha quente e navalha</p><div class="bt"><span class="pr">R$ 30</span><button type="button" data-pick="3">Agendar</button></div></div><div class="s" data-cat="Barba"><div class="top"><i class="ph ph-star"></i><small>1h</small></div><h3>Corte + barba</h3><p>o combo da casa</p><div class="bt"><span class="pr">R$ 60</span><button type="button" data-pick="4">Agendar</button></div></div><div class="s" data-cat="Barba"><div class="top"><i class="ph ph-eye"></i><small>10min</small></div><h3>Sobrancelha</h3><p>limpeza na navalha</p><div class="bt"><span class="pr">R$ 15</span><button type="button" data-pick="5">Agendar</button></div></div><div class="s" data-cat="Tratamento"><div class="top"><i class="ph ph-drop"></i><small>20min</small></div><h3>Hidratação</h3><p>cabelo macio e com brilho</p><div class="bt"><span class="pr">R$ 25</span><button type="button" data-pick="6">Agendar</button></div></div><div class="s" data-cat="Tratamento"><div class="top"><i class="ph ph-wind"></i><small>50min</small></div><h3>Relaxamento</h3><p>reduz o volume dos fios</p><div class="bt"><span class="pr">R$ 45</span><button type="button" data-pick="7">Agendar</button></div></div><div class="s" data-cat="Tratamento"><div class="top"><i class="ph ph-sun"></i><small>2h</small></div><h3>Luzes / nevou</h3><p>sob avaliação</p><div class="bt"><span class="pr">R$ 110</span><button type="button" data-pick="8">Agendar</button></div></div></div>
+<p class="note">Preços de exemplo para demonstração.</p>
+</div></section>
+
+<section class="dark"><div class="wrap">
+<div class="sh"><h2>Aqui todo mundo é bem-vindo</h2><p>O que aparece no perfil da barbearia no Google, agora no seu site.</p></div>
+<div class="vals">
+<div class="v"><i class="ph ph-rainbow"></i><h3>Acolhe LGBTQ+</h3><p>Espaço respeitoso para qualquer cliente sentar na cadeira tranquilo.</p></div>
+<div class="v"><i class="ph ph-hand-heart"></i><h3>Negócio de empreendedoras</h3><p>Barbearia que se identifica como empresa de empreendedoras.</p></div>
+<div class="v"><i class="ph ph-star"></i><h3>Nota 5,0</h3><p>Avaliação máxima no Google.</p></div>
+<div class="v"><i class="ph ph-fork-knife"></i><h3>Pausa do almoço</h3><p>13h às 14h30. Os horários do agendamento já pulam esse intervalo.</p></div>
+</div></div></section>
+
+<section class="ag" id="agendar"><div class="wrap">
+<div><div class="sh" style="margin-bottom:10px"><h2>Marque seu horário</h2></div><p style="color:var(--mu)">Preencha, toque em enviar e a mensagem abre pronta no WhatsApp. A barbearia confirma por lá.</p>
+<div class="lunch"><i class="ph-fill ph-clock-afternoon"></i><span>Atendimento das 9h às 19h30, com pausa para almoço das 13h às 14h30.</span></div>
+<img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=800&q=75&auto=format&fit=crop" alt="Barbeiro atendendo cliente"></div>
+<form class="fm" id="bk">
+<label for="f-nome">Seu nome</label><input id="f-nome" name="nome" required placeholder="Ex.: Gabriel">
+<label for="f-serv">Serviço</label><select id="f-serv"></select>
+<div class="two"><div><label for="f-dia">Dia</label><select id="f-dia"></select></div><div><label for="f-hora">Horário</label><select id="f-hora"></select></div></div>
+<label for="f-obs">Observação (opcional)</label><input id="f-obs" name="obs" placeholder="Ex.: quero manter o comprimento em cima">
+<button class="btn bk2" type="submit"><i class="ph-fill ph-whatsapp-logo"></i> Enviar pelo WhatsApp</button>
+<p class="tip">Horário garantido depois da confirmação no WhatsApp.</p>
+</form></div></section>
+
+<section class="loc"><div class="wrap">
+<div><h2>Onde e quando</h2><p class="ad">Estrada Pirajussara-Valo Velho, 1348</p><p>Jardim Mitsutani, São Paulo - SP · 05791-220</p>
+<a class="btn" href="https://www.google.com/maps/place/Barbearia+Novo+Stillo/data=!4m7!3m6!1s0x94ce53af7995f1bf:0xfcf47d573c1c50d8!8m2!3d-23.6480435!4d-46.7880349!16s%2Fg%2F11t3crk_hl!19sChIJv_GVea9TzpQR2FAcPFd99Pw" target="_blank" rel="noopener"><i class="ph-bold ph-navigation-arrow"></i> Abrir no Google Maps</a></div>
+<ul class="hours" data-horas></ul>
+</div></section>
+
+<footer><b>Barbearia Novo Stillo</b>Estrada Pirajussara-Valo Velho, 1348 · Jardim Mitsutani, São Paulo · (11) 95160-8378<br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash) · preços e parte dos horários de exemplo</footer>
+<button class="fab" aria-label="WhatsApp" onclick="zap('Olá! Vim pelo site da Barbearia Novo Stillo e quero marcar um horário.')"><i class="ph-fill ph-whatsapp-logo"></i></button>
+<script>
+const WA='5511951608378',H={"0": [], "1": [[9, 13], [14.5, 19.5]], "2": [[9, 13], [14.5, 19.5]], "3": [[9, 13], [14.5, 19.5]], "4": [[9, 13], [14.5, 19.5]], "5": [[9, 13], [14.5, 19.5]], "6": [[9, 13], [14.5, 19.5]]},DUR=30,GREET="Olá! Vim pelo site da Barbearia Novo Stillo e quero marcar um horário.",SV=[["Cabelo", "Corte social", "tesoura e máquina, alinhado", 35, "30min", "ph-scissors"], ["Cabelo", "Degradê", "low, mid ou high fade", 40, "40min", "ph-gradient"], ["Cabelo", "Corte infantil", "paciência com a criançada", 30, "30min", "ph-baby"], ["Barba", "Barba completa", "toalha quente e navalha", 30, "30min", "ph-sparkle"], ["Barba", "Corte + barba", "o combo da casa", 60, "1h", "ph-star"], ["Barba", "Sobrancelha", "limpeza na navalha", 15, "10min", "ph-eye"], ["Tratamento", "Hidratação", "cabelo macio e com brilho", 25, "20min", "ph-drop"], ["Tratamento", "Relaxamento", "reduz o volume dos fios", 45, "50min", "ph-wind"], ["Tratamento", "Luzes / nevou", "sob avaliação", 110, "2h", "ph-sun"]];
+
+const DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+function agoraSP(){try{const p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(x=>p[x.type]=x.value);return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m:(+p.hour%24)*60+(+p.minute)}}catch(e){const n=new Date();return{d:n.getDay(),m:n.getHours()*60+n.getMinutes()}}}
+const hh=x=>{const h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')};
+const faixa=d=>(H[d]||[]).length?H[d].map(([a,b])=>hh(a)+' às '+hh(b)).join(' · '):'Fechado';
+function zap(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank','noopener')}
+function st(){const n=agoraSP(),on=(H[n.d]||[]).some(([a,b])=>n.m>=a*60&&n.m<b*60);document.querySelectorAll('[data-st]').forEach(e=>{e.classList.remove('on','off');e.classList.add(on?'on':'off');e.innerHTML='<i class="ph-fill ph-circle"></i> '+(on?'Aberto agora':'Fechado agora')})}
+st();setInterval(st,60000);
+(function(){const hoje=agoraSP().d;document.querySelectorAll('[data-horas]').forEach(ul=>{ul.innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==hoje?'hoje':''}"><span>${DIAS[d]}${d==hoje?' (hoje)':''}</span><b>${faixa(d)}</b></li>`).join('')})})();
+const meio=()=>{const t=new Date();t.setHours(12,0,0,0);return t};
+function slots(x){const n=agoraSP(),hoje=x.toDateString()==new Date().toDateString(),r=[];(H[x.getDay()]||[]).forEach(([a,b])=>{for(let m=a*60;m<=b*60-DUR;m+=30){if(hoje&&m<=n.m+20)continue;r.push(String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'))}});return r}
+function proxDias(){const out=[],b=meio();for(let i=0;i<21&&out.length<10;i++){const x=new Date(b);x.setDate(b.getDate()+i);if(slots(x).length)out.push(x)}return out}
+const fmt=x=>{const i=Math.round((x-meio())/864e5);return (i==0?'Hoje, ':i==1?'Amanhã, ':'')+DIAS[x.getDay()].toLowerCase()+' '+String(x.getDate()).padStart(2,'0')+'/'+String(x.getMonth()+1).padStart(2,'0')};
+const fs=document.getElementById('f-serv'),fd=document.getElementById('f-dia'),fh=document.getElementById('f-hora');
+if(fs)fs.innerHTML=SV.map(s=>`<option value="${s[1]} (R$ ${s[3]})">${s[1]} · R$ ${s[3]}</option>`).join('');
+const DD=proxDias();fd.innerHTML=DD.map((x,i)=>`<option value="${i}">${fmt(x)}</option>`).join('');
+function drawH(){const x=DD[+fd.value||0];const s=x?slots(x):[];if(fh.tagName=='SELECT'){fh.innerHTML=s.map(t=>`<option>${t}</option>`).join('')}else{if(!s.includes(fh.dataset.v))fh.dataset.v='';fh.innerHTML=s.map(t=>`<button type="button" class="${t==fh.dataset.v?'on':''}" data-t="${t}">${t}</button>`).join('');fh.querySelectorAll('button').forEach(b=>b.onclick=()=>{fh.dataset.v=b.dataset.t;drawH()})}}
+fd.onchange=drawH;drawH();
+document.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.pick;if(window.SEL){SEL.has(i)?SEL.delete(i):SEL.add(i);if(window.updSel)updSel();return}if(fs)fs.selectedIndex=i;document.getElementById('agendar').scrollIntoView({behavior:'smooth'})}));
+function servTxt(){if(window.SEL){return SEL.size?[...SEL].map(i=>SV[i][1]+' (R$ '+SV[i][3]+')').join(', '):'ainda vou escolher'}return fs.value}
+document.getElementById('bk').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const hora=fh.tagName=='SELECT'?fh.value:fh.dataset.v;if(!hora){alert('Escolha um horário');return}const x=DD[+fd.value||0];
+zap(`${GREET}\nNome: ${f.get('nome')}\nServiço: ${servTxt()}\nDia: ${x?fmt(x):''}\nHorário: ${hora}`+(f.get('obs')?`\nObservação: ${f.get('obs')}`:''))});
+</script>
+<script>
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x==b));document.querySelectorAll('.s').forEach(c=>c.style.display=!b.dataset.f||c.dataset.cat==b.dataset.f?'':'none')});
+(function(){const x=DD[0];const e=document.getElementById('nx');if(!x){e.textContent='pelo WhatsApp';return}const f=fmt(x);e.textContent=(f.includes(',')?f.split(',')[0]:DIAS[x.getDay()].slice(0,3))+' · '+slots(x)[0]})();
+</script>
+</body>
+</html>

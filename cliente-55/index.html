@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ane Brito Beauty | Vila Prel</title>
+<meta name="description" content="Ane Brito Beauty na Vila Prel: cabeleireira desde 2011, loiros, iluminados, corte, escova e tratamentos. Nota 5,0 no Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--bg:#fff7f5;--bg2:#fbe9e6;--card:#fff;--fg:#3d1430;--mu:#86607a;--ac:#8e2b63;--ac2:#f3b9c4;--gold:#c99a5b;--line:#f0d6d6;--r:26px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}html,body{overflow-x:hidden}
+body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--fg);line-height:1.6;font-size:15.5px}
+a{color:inherit}.ph,.ph-fill{vertical-align:-.12em}
+h1,h2,h3,.dm{font-family:'DM Serif Display',serif;font-weight:400;line-height:1.05}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 5vw;position:sticky;top:0;z-index:20;background:var(--fg);color:#fff}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}.logo .m{width:38px;height:38px;border-radius:50%;background:var(--ac2);color:var(--fg);display:grid;place-items:center;font-family:'DM Serif Display';font-size:19px}.logo b{font-family:'DM Serif Display';font-weight:400;font-size:20px}
+.hd .r{display:flex;align-items:center;gap:8px}
+.st{font-size:12px;font-weight:600;padding:6px 11px;border-radius:99px;background:#ffffff1a;white-space:nowrap}.st.on{color:#86efac}.st.off{color:#fda4af}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--ac);color:#fff;padding:15px 24px;border-radius:14px;font:inherit;font-weight:600;border:0;cursor:pointer;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.sm{padding:9px 14px;font-size:14px;background:var(--ac2);color:var(--fg)}.btn.wa{background:#25d366}.btn.lt{background:#fff;color:var(--fg)}
+.hero{background:var(--fg);color:#fff;padding:26px 5vw 0;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,#8e2b63aa,transparent 70%);right:-160px;top:-160px}
+.hero .in{position:relative;display:grid;gap:26px}
+.hero .since{display:inline-flex;align-items:center;gap:8px;border:1px solid #ffffff40;padding:6px 14px;border-radius:99px;font-size:13px;color:var(--ac2)}
+.hero h1{font-size:clamp(44px,10vw,92px);margin:16px 0 14px}.hero h1 i{font-style:italic;color:var(--ac2)}
+.hero p{color:#ead3df;font-size:17px;max-width:520px;margin-bottom:22px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.photo{position:relative;margin:0 -5vw}
+.photo .img{aspect-ratio:4/3.4;overflow:hidden;border-radius:var(--r) var(--r) 0 0;margin:0 5vw;background:#5a2348}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo .badge{position:absolute;left:9vw;top:-22px;background:#fff;color:var(--fg);border-radius:18px;padding:12px 16px;box-shadow:0 18px 40px #0004;display:flex;gap:12px;align-items:center}
+.badge .n{font-family:'DM Serif Display';font-size:30px;line-height:1}.badge i{color:var(--gold)}.badge small{display:block;color:var(--mu);font-size:12px;line-height:1.3}
+section{padding:72px 5vw}
+.sh{margin-bottom:28px;max-width:640px}.sh small{color:var(--ac);font-weight:600;font-size:13px;letter-spacing:2px;text-transform:uppercase}.sh h2{font-size:clamp(36px,6.5vw,58px);margin-top:4px}.sh p{color:var(--mu);margin-top:8px}
+.cats{display:grid;grid-template-columns:1fr;gap:18px}
+.cat{background:var(--card);border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.cat .top{display:flex;align-items:center;gap:14px;padding:18px 20px;background:var(--bg2)}
+.cat .top i{width:46px;height:46px;border-radius:50%;background:var(--ac);color:#fff;display:grid;place-items:center;font-size:22px}
+.cat .top b{font-family:'DM Serif Display';font-weight:400;font-size:24px}
+.cat ul{list-style:none;padding:6px 20px 10px}
+.cat li{display:flex;align-items:center;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}.cat li:last-child{border:0}
+.cat li div{flex:1}.cat li strong{font-weight:600;display:block}.cat li small{color:var(--mu);font-size:13px}
+.cat li .p{font-family:'DM Serif Display';font-size:21px;color:var(--ac);white-space:nowrap}
+.cat li button{border:0;background:var(--bg2);color:var(--fg);width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:18px;display:grid;place-items:center;flex:0 0 auto}
+.cat li button:hover{background:var(--ac);color:#fff}
+.note{color:var(--mu);font-size:13px;margin-top:16px}
+.how{display:grid;grid-template-columns:1fr;gap:14px;counter-reset:s}
+.how div{background:var(--card);border-radius:var(--r);padding:22px;border:1px solid var(--line);position:relative;padding-left:76px}
+.how div:before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:20px;width:40px;height:40px;border-radius:50%;background:var(--ac2);color:var(--fg);font-family:'DM Serif Display';font-size:22px;display:grid;place-items:center}
+.how b{display:block;font-size:17px}.how p{color:var(--mu);font-size:14.5px}
+.quote{background:var(--fg);color:#fff;border-radius:var(--r);padding:30px 24px;display:grid;gap:18px;align-items:center}
+.quote q{font-family:'DM Serif Display';font-size:clamp(26px,4.5vw,40px);line-height:1.15;quotes:"\201C" "\201D"}.quote q:before{color:var(--ac2)}
+.quote p{color:#ead3df}.quote .chips{display:flex;flex-wrap:wrap;gap:8px}.quote .chips span{background:#ffffff1a;border-radius:99px;padding:6px 12px;font-size:13px}
+.bk{background:var(--card);border-radius:var(--r);padding:24px 20px;display:grid;gap:14px;max-width:740px;border:1px solid var(--line);box-shadow:0 20px 50px #3d143014}
+label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+input,select{width:100%;padding:14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--fg);font:inherit;font-size:16px}
+input:focus,select:focus{outline:2px solid var(--ac);border-color:transparent}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.loc{display:grid;gap:16px}
+.card{background:var(--card);border-radius:var(--r);border:1px solid var(--line);padding:24px}.card i.big{font-size:30px;color:var(--ac)}.card b{display:block;font-family:'DM Serif Display';font-weight:400;font-size:24px;margin:6px 0 2px}.card p{color:var(--mu);margin-bottom:16px}
+.hours{list-style:none}.hours li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}.hours li:last-child{border:0}.hours li.hoje{color:var(--ac);font-weight:700}.hours li.off b{opacity:.5}.hours b{font-weight:500}
+footer{background:var(--fg);color:#d9bccd;padding:30px 5vw 110px;font-size:14px}footer b{color:#fff}
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:32px;box-shadow:0 10px 30px #0004;border:0;cursor:pointer}
+@media(min-width:860px){.hero{padding-top:50px}.hero .in{grid-template-columns:1fr 1fr;align-items:end}.hero .in>div:first-child{padding-bottom:60px}.photo{margin:0}.photo .img{margin:0;aspect-ratio:4/4.4}.photo .badge{left:-30px;top:auto;bottom:60px}.cats{grid-template-columns:repeat(3,1fr)}.how{grid-template-columns:repeat(3,1fr)}.quote{grid-template-columns:1.2fr .8fr;padding:44px}.loc{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.hd .btn .t{display:none}.logo b{font-size:17px}.logo .m{width:32px;height:32px;font-size:16px}.acts .btn{width:100%}.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hd"><a class="logo" href="#"><span class="m">A</span><b>Ane Brito Beauty</b></a><div class="r"><span class="st" data-status></span><a class="btn sm" href="#agendar" aria-label="Agendar"><i class="ph ph-calendar-check"></i><span class="t"> Agendar</span></a></div></header>
+<section class="hero"><div class="in"><div>
+<span class="since"><i class="ph ph-sparkle"></i> Cabeleireira desde 2011</span>
+<h1>Realçar a sua beleza e a sua <i>autoestima.</i></h1>
+<p>A Ane Brito atende na Vila Prel com loiros, iluminados, corte, escova e tratamentos. Escolha o serviço, o dia e o horário, e a mensagem chega pronta no WhatsApp dela.</p>
+<div class="acts"><a class="btn lt" href="#agendar"><i class="ph ph-calendar-check"></i> Agendar horário</a><button class="btn wa" onclick="zap('Oi, Ane! Vim pelo seu site e queria tirar uma dúvida.')"><i class="ph-fill ph-whatsapp-logo"></i> WhatsApp</button></div></div>
+<div class="photo"><div class="img"><!-- TROCAR: foto real da Ane --><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&h=1000&q=70" alt="Cabeleireira atendendo cliente" onerror="this.remove()"></div>
+<div class="badge"><span class="n">5,0</span><div><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><small>nota no Google</small></div></div></div></div></section>
+<section id="servicos"><div class="sh"><small>Serviços</small><h2>Escolha o seu cuidado</h2><p>Toque no + e o serviço já vai para o pedido de horário.</p></div>
+<div class="cats"><div class="cat"><div class="top"><i class="ph ph-sun"></i><b>Loiros e iluminados</b></div><ul><li><div><strong>Mechas / luzes</strong><small>loiro iluminado</small></div><span class="p">R$ 320</span><button type="button" data-pick="Mechas / luzes" aria-label="Marcar Mechas / luzes"><i class="ph ph-plus"></i></button></li><li><div><strong>Morena iluminada</strong><small>luz suave em cabelo escuro</small></div><span class="p">R$ 280</span><button type="button" data-pick="Morena iluminada" aria-label="Marcar Morena iluminada"><i class="ph ph-plus"></i></button></li><li><div><strong>Retoque de mechas</strong><small>manutenção do loiro</small></div><span class="p">R$ 180</span><button type="button" data-pick="Retoque de mechas" aria-label="Marcar Retoque de mechas"><i class="ph ph-plus"></i></button></li><li><div><strong>Tonalização</strong><small>brilho e tira o amarelado</small></div><span class="p">R$ 100</span><button type="button" data-pick="Tonalização" aria-label="Marcar Tonalização"><i class="ph ph-plus"></i></button></li></ul></div><div class="cat"><div class="top"><i class="ph ph-scissors"></i><b>Corte e escova</b></div><ul><li><div><strong>Corte feminino</strong><small>com finalização</small></div><span class="p">R$ 60</span><button type="button" data-pick="Corte feminino" aria-label="Marcar Corte feminino"><i class="ph ph-plus"></i></button></li><li><div><strong>Escova</strong><small>lisa ou modelada</small></div><span class="p">R$ 45</span><button type="button" data-pick="Escova" aria-label="Marcar Escova"><i class="ph ph-plus"></i></button></li><li><div><strong>Babyliss</strong><small>cachos modelados</small></div><span class="p">R$ 55</span><button type="button" data-pick="Babyliss" aria-label="Marcar Babyliss"><i class="ph ph-plus"></i></button></li><li><div><strong>Penteado</strong><small>para festas e eventos</small></div><span class="p">R$ 120</span><button type="button" data-pick="Penteado" aria-label="Marcar Penteado"><i class="ph ph-plus"></i></button></li></ul></div><div class="cat"><div class="top"><i class="ph ph-drop"></i><b>Tratamentos e química</b></div><ul><li><div><strong>Hidratação</strong><small>repõe a água do fio</small></div><span class="p">R$ 70</span><button type="button" data-pick="Hidratação" aria-label="Marcar Hidratação"><i class="ph ph-plus"></i></button></li><li><div><strong>Reconstrução</strong><small>para cabelo com química</small></div><span class="p">R$ 90</span><button type="button" data-pick="Reconstrução" aria-label="Marcar Reconstrução"><i class="ph ph-plus"></i></button></li><li><div><strong>Progressiva</strong><small>alisamento e redução de volume</small></div><span class="p">R$ 180</span><button type="button" data-pick="Progressiva" aria-label="Marcar Progressiva"><i class="ph ph-plus"></i></button></li><li><div><strong>Coloração</strong><small>cor de raiz ou global</small></div><span class="p">R$ 120</span><button type="button" data-pick="Coloração" aria-label="Marcar Coloração"><i class="ph ph-plus"></i></button></li></ul></div></div><p class="note">Preços de exemplo, a partir de. A Ane ajusta os valores reais.</p></section>
+<section style="padding-top:0"><div class="quote"><div><q>Te ajudo a realçar a sua beleza e melhorar sua autoestima.</q><p style="margin-top:12px">Ane Brito, no perfil <a href="https://www.instagram.com/anebritoo" target="_blank" rel="noopener">@anebritoo</a></p></div>
+<div><p>No Instagram tem atendimentos, loiras, iluminadas, feedbacks de clientes e dicas de cuidado.</p><div class="chips" style="margin-top:12px"><span>Desde 2011</span><span>Nota 5,0 no Google</span><span>1,8 mil seguidores</span></div></div></div></section>
+<section style="background:var(--bg2)"><div class="sh"><small>Como funciona</small><h2>Marcar é simples</h2></div>
+<div class="how"><div><b>Escolha o serviço</b><p>Veja os preços acima e toque no que você quer fazer.</p></div><div><b>Diga o dia e o horário</b><p>Mostramos só os dias em que o salão abre.</p></div><div><b>Envie pelo WhatsApp</b><p>A mensagem vai pronta e a Ane confirma com você.</p></div></div></section>
+<section id="agendar"><div class="sh"><small>Agendamento</small><h2>Peça seu horário</h2><p>O pedido abre no WhatsApp da Ane. O horário fica marcado quando ela confirmar.</p></div>
+<form class="bk" onsubmit="return book(this)">
+<div><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" required placeholder="Seu nome"></div>
+<div><label for="f-sv">Serviço</label><select id="f-sv" name="sv"></select></div>
+<div class="row"><div><label for="f-dia">Dia</label><select id="f-dia" name="dia"></select></div><div><label for="f-hora">Horário</label><select id="f-hora" name="hora"></select></div></div>
+<div><label for="f-pr">Primeira vez com a Ane?</label><select id="f-pr" name="pr"><option>Sim, primeira vez</option><option>Não, já sou cliente</option></select></div>
+<button class="btn wa"><i class="ph-fill ph-whatsapp-logo"></i> Enviar pedido no WhatsApp</button></form></section>
+<section style="background:var(--bg2)"><div class="sh"><small>Endereço</small><h2>Onde e quando</h2></div>
+<div class="loc"><div class="card"><i class="ph-fill ph-map-pin big"></i><b>R. Antônio Carneiro, 28</b><p>Vila Prel, São Paulo - SP, 05780-750</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Ane+Brito+Beauty&query_place_id=ChIJb2V9gNNTzpQRejFkvpftEBI" target="_blank" rel="noopener"><i class="ph ph-navigation-arrow"></i> Abrir no Google Maps</a></div>
+<div class="card"><i class="ph ph-clock big"></i><b>Horário</b><ul class="hours" data-horas></ul><p style="margin:12px 0 0;font-size:14px">Atendimento com horário marcado. Confirme pelo WhatsApp.</p></div></div></section>
+<footer><b>Ane Brito Beauty</b> · R. Antônio Carneiro, 28 · Vila Prel, São Paulo · (11) 98342-9493 · <a href="https://www.instagram.com/anebritoo" target="_blank" rel="noopener">@anebritoo</a><br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash) · preços de exemplo</footer>
+<button class="fab" aria-label="WhatsApp" onclick="zap('Oi, Ane! Vim pelo seu site e quero marcar um horário.')"><i class="ph-fill ph-whatsapp-logo"></i></button>
+<script>
+/* TROCAR: confirmar horários. Google: segunda fechado, terça abre 9h */
+const WA='5511983429493',H={2:[[9,19]],3:[[9,19]],4:[[9,19]],5:[[9,19]],6:[[9,17]]},NOME='Ane Brito Beauty',DE='da',SV=[["Mechas / luzes", "R$ 320"], ["Morena iluminada", "R$ 280"], ["Retoque de mechas", "R$ 180"], ["Tonalização", "R$ 100"], ["Corte feminino", "R$ 60"], ["Escova", "R$ 45"], ["Babyliss", "R$ 55"], ["Penteado", "R$ 120"], ["Hidratação", "R$ 70"], ["Reconstrução", "R$ 90"], ["Progressiva", "R$ 180"], ["Coloração", "R$ 120"]];
+const EXTRA=v=>'\n'+v.get('pr');
+</script>
+
+<script>
+const DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+function zap(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank')}
+function agoraSP(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());const g=k=>p.find(x=>x.type==k).value;let h=+g('hour');if(h==24)h=0;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:h*60+ +g('minute')}}
+function aberto(){if(!H)return null;const n=agoraSP();return (H[n.d]||[]).some(([a,b])=>n.m>=a*60&&n.m<b*60)}
+function hh(x){const h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')}
+function faixa(d){if(!H)return 'a combinar';const r=H[d]||[];return r.length?r.map(([a,b])=>hh(a)+' às '+hh(b)).join(', '):'Fechado'}
+document.querySelectorAll('[data-status]').forEach(e=>{const a=aberto();if(a===null){e.textContent='Horário pelo WhatsApp';e.classList.add('na');return}e.textContent=a?'Aberto agora':'Fechado agora';e.classList.add(a?'on':'off')});
+document.querySelectorAll('[data-horas]').forEach(el=>{if(!H){el.innerHTML='<li><span>Horários</span><b>confirme pelo WhatsApp</b></li>';return}const t=agoraSP().d;el.innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==t?'hoje':''}${(H[d]||[]).length?'':' off'}"><span>${DIAS[d]}</span><b>${faixa(d)}</b></li>`).join('')});
+const fSv=document.getElementById('f-sv'),fDia=document.getElementById('f-dia'),fHora=document.getElementById('f-hora');
+SV.forEach(s=>{const o=document.createElement('option');o.value=s[0];o.textContent=s[0]+' · '+s[1];fSv.appendChild(o)});
+document.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>{fSv.value=b.dataset.pick;document.getElementById('agendar').scrollIntoView({behavior:'smooth'})}));
+const hoje=new Date();const dias=[];for(let i=0;dias.length<10&&i<21;i++){const x=new Date(hoje);x.setDate(hoje.getDate()+i);if(!H||(H[x.getDay()]||[]).length)dias.push(x)}
+dias.forEach((x,i)=>{const o=document.createElement('option');o.value=i;o.textContent=(i==0&&x.getDate()==hoje.getDate()?'Hoje, ':'')+DIAS[x.getDay()]+' '+x.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'});fDia.appendChild(o)});
+function horas(){fHora.innerHTML='';const x=dias[+fDia.value];if(!x)return;const r=H?(H[x.getDay()]||[]):[[9,19]];r.forEach(([a,b])=>{for(let t=a;t<=b-1;t+=0.5){const o=document.createElement('option');o.textContent=String(Math.floor(t)).padStart(2,'0')+':'+(t%1?'30':'00');fHora.appendChild(o)}})}
+fDia.addEventListener('change',horas);horas();
+function book(f){const v=new FormData(f);const x=dias[+v.get('dia')];const dia=x?DIAS[x.getDay()]+', '+x.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'}):'';zap(`Olá! Vim pelo site ${DE} ${NOME} e quero marcar um horário.\nNome: ${v.get('nome')}\nServiço: ${v.get('sv')}\nDia: ${dia}\nHorário: ${v.get('hora')}`+(typeof EXTRA=='function'?EXTRA(v):''));return false}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>POINT 4W | Jardim Olinda</title>
+<meta name="description" content="Cardápio do POINT 4W, bebidas e porções no Jardim Olinda. Peça na mesa pelo QR code ou no delivery pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css">
+<style>
+:root{--bg:#0c0c0e;--s1:#16161a;--s2:#1f1f25;--tx:#f3efe6;--mut:#a7a39b;--red:#ff3347;--gold:#ffc83d;--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5;padding-bottom:96px}
+.ph,.ph-fill{vertical-align:-.13em}
+.disp{font-family:'Big Shoulders Display',Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.demo{background:var(--gold);color:#111;text-align:center;font-size:13px;font-weight:600;padding:7px 14px}
+/* topo */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;background:rgba(12,12,14,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font-family:'Big Shoulders Display',sans-serif;font-weight:900;font-size:26px;letter-spacing:.02em;color:var(--tx);text-decoration:none;line-height:1}
+.logo span{color:var(--red);text-shadow:0 0 14px rgba(255,51,71,.7)}
+.st{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:800;padding:6px 12px;border-radius:999px;border:1px solid rgba(61,220,132,.45);color:#5fe39a;white-space:nowrap}
+.st.off{border-color:rgba(255,51,71,.5);color:#ff7a88}
+.st .d{width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 10px currentColor}
+/* hero */
+.hero{position:relative;min-height:540px;display:flex;align-items:flex-end;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1400&q=70') center/cover;filter:saturate(1.1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,12,14,.4) 0%,rgba(12,12,14,.72) 45%,var(--bg) 100%)}
+.hero .in{position:relative;z-index:1;padding:40px 18px 30px;max-width:1100px;margin:auto;width:100%}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-family:'Big Shoulders Display',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(62px,19vw,150px);line-height:.85;margin:10px 0 12px}
+.hero h1 em{font-style:normal;color:var(--red);text-shadow:0 0 22px rgba(255,51,71,.75),0 0 2px #fff}
+.hero p{max-width:540px;font-size:17px;color:#e7e2d8}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.tags span{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;background:rgba(255,255,255,.08);border:1px solid var(--line);padding:6px 11px;border-radius:8px}
+.tags .g{color:var(--gold)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:800 15px Manrope,sans-serif;letter-spacing:.02em;padding:14px 20px;border-radius:10px;border:0;background:var(--red);color:#fff;text-decoration:none;cursor:pointer;box-shadow:0 8px 24px rgba(255,51,71,.35)}
+.btn.ghost{background:transparent;border:1.5px solid rgba(255,255,255,.35);box-shadow:none}
+.btn.gold{background:var(--gold);color:#111;box-shadow:0 8px 24px rgba(255,200,61,.25)}
+/* mesa banner */
+.mesa-on{display:none;margin:0 16px;max-width:1068px;background:var(--gold);color:#111;border-radius:12px;padding:12px 14px;font-weight:800;align-items:center;gap:10px}
+.mesa-on.show{display:flex}
+@media(min-width:1100px){.mesa-on{margin:0 auto}}
+/* nav de categorias */
+.menuwrap{position:relative}
+.cats{position:sticky;top:58px;z-index:15;background:var(--bg);border-bottom:1px solid var(--line)}
+.cats .sc{display:flex;gap:4px;overflow-x:auto;padding:10px 16px;scrollbar-width:none;max-width:1100px;margin:auto}
+.cats .sc::-webkit-scrollbar{display:none}
+.cats a{flex:none;color:var(--mut);text-decoration:none;font-weight:800;font-size:14px;padding:8px 12px;border-radius:8px}
+.cats a.on{background:var(--s2);color:var(--tx);box-shadow:inset 0 -2px 0 var(--red)}
+main,.after{max-width:1100px;margin:auto;padding:0 16px}
+.cat{padding:34px 0 4px;scroll-margin-top:120px}
+.cat h2{font-family:'Big Shoulders Display',sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(36px,10vw,56px);line-height:.95;display:flex;align-items:baseline;gap:10px}
+.cat h2 small{font-family:Manrope,sans-serif;font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--red)}
+.cat .ds{color:var(--mut);font-size:14px;margin:6px 0 14px}
+.banner{height:140px;border-radius:14px;background:var(--s1) center/cover;margin-bottom:14px;position:relative;overflow:hidden}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,12,14,.65),transparent)}
+.list{display:grid;gap:10px}
+.it{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:14px}
+.it .row{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.it h3{font-size:17px;font-weight:800;line-height:1.25}
+.it h3 .hot{display:inline-block;font-size:10px;letter-spacing:.12em;background:var(--red);color:#fff;padding:2px 6px;border-radius:4px;margin-left:6px;vertical-align:3px}
+.it p{color:var(--mut);font-size:14px;margin-top:3px}
+.it .one{display:flex;align-items:center;gap:10px;flex:none}
+.it .pr{font-family:'Big Shoulders Display',sans-serif;font-weight:900;font-size:24px;color:var(--gold);white-space:nowrap}
+.plus{width:40px;height:40px;border-radius:10px;border:0;background:var(--red);color:#fff;font-size:20px;display:grid;place-items:center;cursor:pointer;flex:none}
+.plus:active,.sz:active{transform:scale(.94)}
+.sizes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.sz{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--s2);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:9px 10px 9px 12px;font:600 14px Manrope,sans-serif;cursor:pointer;text-align:left}
+.sz b{font-family:'Big Shoulders Display',sans-serif;font-size:20px;color:var(--gold);font-weight:900}
+.sz i{background:var(--red);border-radius:7px;width:28px;height:28px;display:grid;place-items:center;font-size:15px;color:#fff;flex:none}
+.sz span{display:flex;flex-direction:column;line-height:1.15}
+.sz small{font-size:11px;color:var(--mut);letter-spacing:.08em;text-transform:uppercase}
+.note{color:var(--mut);font-size:13px;margin:20px 0 0}
+/* combo */
+.combo{margin-top:40px;background:linear-gradient(135deg,#2a0b10,#16161a 60%);border:1px solid rgba(255,51,71,.35);border-radius:18px;padding:22px 18px}
+.combo h2{font-family:'Big Shoulders Display',sans-serif;font-weight:900;text-transform:uppercase;font-size:40px;line-height:.95}
+.combo p.ds{color:var(--mut);margin:6px 0 16px;font-size:14px}
+.grp{margin-bottom:16px}.grp>b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-block;padding:9px 13px;border-radius:9px;border:1px solid rgba(255,255,255,.25);font-size:14px;font-weight:600}
+.chips input:checked+span{background:var(--tx);color:#111;border-color:var(--tx)}
+.chips input:focus-visible+span{outline:2px solid var(--gold)}
+.ctot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px}
+.ctot .v{font-family:'Big Shoulders Display',sans-serif;font-weight:900;font-size:34px;color:var(--gold)}
+.ctot .v s{font-size:20px;color:var(--mut);margin-right:6px}
+/* qr */
+.qr{margin-top:40px;display:grid;gap:18px;background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:22px 18px}
+.qr h2{font-family:'Big Shoulders Display',sans-serif;font-weight:900;text-transform:uppercase;font-size:40px;line-height:.95}
+.qr p{color:#d9d4ca}
+.qcard{background:#fff;color:#111;border-radius:16px;padding:14px;text-align:center;width:230px;justify-self:center}
+.qcard img{width:200px;height:200px;margin:auto;display:block}
+.qcard b{display:block;font-family:'Big Shoulders Display',sans-serif;font-size:24px;text-transform:uppercase;margin-top:4px}
+.mrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:14px}
+.mrow input{width:96px;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:var(--s2);color:var(--tx);font:700 16px Manrope,sans-serif}
+/* info */
+.info{display:grid;gap:12px;margin-top:40px}
+.card{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card h3{font-family:'Big Shoulders Display',sans-serif;font-weight:900;text-transform:uppercase;font-size:28px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.card h3 i{color:var(--red);font-size:24px}
+.hrs{list-style:none}
+.hrs li{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hrs li:last-child{border:0}
+.hrs li.today{color:var(--gold);font-weight:800}
+.hrs li.cl span:last-child{color:var(--mut)}
+.card a.l{display:inline-flex;align-items:center;gap:6px;color:var(--gold);font-weight:800;margin-top:12px;text-decoration:none}
+.pays{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pays span{display:inline-flex;align-items:center;gap:6px;background:var(--s2);border-radius:8px;padding:7px 11px;font-size:14px;font-weight:600}
+.card .m{color:var(--mut);font-size:14px}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:36px 16px 16px}
+/* carrinho */
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;max-width:620px;margin:auto;display:none;align-items:center;justify-content:space-between;gap:12px;background:var(--tx);color:#111;border-radius:14px;padding:10px 10px 10px 16px;box-shadow:0 14px 34px rgba(0,0,0,.6)}
+.bar.show{display:flex}
+.bar b{font-family:'Big Shoulders Display',sans-serif;font-size:22px;font-weight:900}
+.bar small{display:block;font-size:12px;font-weight:700;color:#555}
+.wa{position:fixed;right:16px;bottom:16px;z-index:25;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:30px;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.45)}
+body.hascart .wa{bottom:86px}
+.sheet{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.7);display:none;align-items:flex-end;justify-content:center}
+.sheet.show{display:flex}
+.panel{background:var(--s1);color:var(--tx);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:20px 20px 0 0;padding:20px 18px 24px;border-top:3px solid var(--red)}
+.hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.hd h3{font-family:'Big Shoulders Display',sans-serif;font-weight:900;text-transform:uppercase;font-size:34px}
+.x{background:none;border:0;color:var(--tx);font-size:26px;cursor:pointer}
+.ln{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid var(--line)}
+.ln small{display:block;color:var(--mut);font-size:13px}
+.q{display:flex;align-items:center;gap:8px}
+.q button{width:32px;height:32px;border-radius:9px;border:1px solid rgba(255,255,255,.25);background:var(--s2);color:var(--tx);display:grid;place-items:center;cursor:pointer;font-size:16px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin:14px 0 6px}
+.tot b:last-child{font-family:'Big Shoulders Display',sans-serif;font-size:32px;color:var(--gold)}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.modes label{cursor:pointer}
+.modes input{position:absolute;opacity:0;pointer-events:none}
+.modes span{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:13px;font-weight:800;border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:10px 4px;text-align:center}
+.modes span i{font-size:22px}
+.modes input:checked+span{border-color:var(--red);background:rgba(255,51,71,.14);color:#fff}
+.modes input:focus-visible+span{outline:2px solid var(--gold)}
+.panel label.f{display:block;font-weight:800;font-size:14px;margin:14px 0 5px}
+.panel input[type=text],.panel input[type=number],.panel select,.panel textarea{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:var(--s2);color:var(--tx);font:16px Manrope,sans-serif}
+.panel .btn{width:100%;margin-top:18px;background:#1fa855;box-shadow:none}
+.hint{font-size:12px;color:var(--mut);text-align:center;margin-top:8px}
+@media(min-width:760px){
+ .hero{min-height:620px}.hero .in{padding:60px 24px 50px}
+ .list{grid-template-columns:1fr 1fr}
+ .qr{grid-template-columns:1fr auto;align-items:center;padding:30px}
+ .info{grid-template-columns:repeat(3,1fr)}
+ .combo{padding:30px}
+}
+@media print{body *{visibility:hidden}#pq,#pq *{visibility:visible}#pq{position:fixed;inset:0;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#fff;color:#000;font-family:Impact,sans-serif;text-align:center}}
+</style>
+</head>
+<body>
+<div class="demo">Cardápio de exemplo feito pela AutoDev. Fotos, preços e horários são de exemplo.</div>
+
+<header class="top">
+  <a class="logo" href="#">POINT <span>4W</span></a>
+  <span class="st" id="st"><span class="d"></span><span id="sttxt">...</span></span>
+</header>
+
+<section class="hero">
+  <div class="in">
+    <div class="eyebrow"><i class="ph-fill ph-beer-stein"></i> Bebidas &amp; porções · Jardim Olinda</div>
+    <h1>Point<br><em>4W</em></h1>
+    <p>Litrão gelado, porção caprichada e música boa. Pediu na mesa pelo QR code ou no delivery: o pedido cai direto no nosso WhatsApp.</p>
+    <div class="tags">
+      <span><i class="ph-fill ph-star g"></i> 4,9 no Google</span>
+      <span><i class="ph ph-music-notes"></i> Funk, forró, arrocha e sertanejo</span>
+      <span><i class="ph ph-moped"></i> Delivery pelo WhatsApp</span>
+    </div>
+    <div class="btns">
+      <a class="btn" href="#cardapio"><i class="ph ph-list-magnifying-glass"></i> Ver cardápio</a>
+      <a class="btn ghost" id="hwa" href="#" target="_blank" rel="noopener"><i class="ph ph-whatsapp-logo"></i> Chamar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<div class="mesa-on" id="mesaon"><i class="ph-fill ph-chair" style="font-size:22px"></i><span id="mesaontxt"></span></div>
+
+<div class="menuwrap" id="cardapio">
+  <nav class="cats" aria-label="Categorias"><div class="sc" id="cats"></div></nav>
+  <main id="menu"></main>
+</div>
+
+<div class="after">
+  <p class="note">Preços de exemplo. No cardápio de verdade entram os itens e valores da casa, e dá pra mudar quando quiser.</p>
+
+  <section class="combo" id="combo">
+    <h2>Monte o combo da mesa</h2>
+    <p class="ds">Escolha uma porção inteira e as bebidas. No combo sai R$ 10 mais barato.</p>
+    <div class="grp"><b>1 porção inteira</b><div class="chips" id="cporc"></div></div>
+    <div class="grp"><b>Bebidas</b><div class="chips" id="cbeb"></div></div>
+    <div class="ctot"><span class="v" id="cval"></span><button class="btn gold" type="button" id="cadd"><i class="ph ph-plus-circle"></i> Pôr no pedido</button></div>
+  </section>
+
+  <section class="qr" id="qr">
+    <div>
+      <h2>QR code na mesa</h2>
+      <p>Cada mesa ganha o seu QR. O cliente aponta a câmera, escolhe e o pedido chega no WhatsApp com o número da mesa, sem precisar chamar ninguém. O QR geral vai no balcão e no panfleto do delivery.</p>
+      <div class="mrow"><label for="mn"><b>Mesa nº</b></label><input id="mn" type="number" min="1" max="99" placeholder="ex: 7"><button class="btn ghost" type="button" onclick="window.print()"><i class="ph ph-printer"></i> Imprimir</button></div>
+    </div>
+    <div class="qcard"><img id="qimg" alt="QR code do cardápio" width="200" height="200"><b id="qcap">Cardápio</b></div>
+  </section>
+
+  <section class="info">
+    <div class="card"><h3><i class="ph ph-clock"></i> Horário</h3><ul class="hrs" id="hrs"></ul></div>
+    <div class="card"><h3><i class="ph ph-map-pin"></i> Endereço</h3>
+      <p>R. Domingos Leite, 84<br>Jardim Olinda, São Paulo - SP<br>CEP 05766-290</p>
+      <a class="l" href="https://www.google.com/maps/place/POINT+4W/data=!4m7!3m6!1s0x94ce5395c4ee7ae1:0xced627b604596625!8m2!3d-23.6294013!4d-46.758182!16s%2Fg%2F11n77xy1n2!19sChIJ4XruxJVTzpQRJWZZBLYn1s4" target="_blank" rel="noopener"><i class="ph ph-navigation-arrow"></i> Abrir no Google Maps</a>
+      <p class="m" style="margin-top:12px">Consumo no local, retirada no balcão e delivery pelo WhatsApp (11) 94854-4502.</p>
+    </div>
+    <div class="card"><h3><i class="ph ph-wallet"></i> Pagamento</h3>
+      <p class="m">Paga na mesa, no balcão ou na entrega:</p>
+      <div class="pays"><span><i class="ph ph-pix-logo"></i> Pix</span><span><i class="ph ph-credit-card"></i> Cartão</span><span><i class="ph ph-money"></i> Dinheiro</span></div>
+      <a class="l" href="https://instagram.com/point_4w" target="_blank" rel="noopener"><i class="ph ph-instagram-logo"></i> @point_4w</a>
+    </div>
+  </section>
+</div>
+
+<footer>POINT 4W · Jardim Olinda · Cardápio de exemplo feito pela AutoDev<br>Venda de bebidas alcoólicas proibida para menores de 18 anos.</footer>
+
+<div id="pq" style="display:none"><b style="font-size:54px">POINT 4W</b><img id="qbig" alt="" width="340" height="340"><b id="pqm" style="font-size:34px"></b><span style="font-size:22px;font-family:sans-serif">Aponte a câmera, escolha e peça daqui da mesa</span></div>
+
+<a class="wa" id="fwa" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><i class="ph-fill ph-whatsapp-logo"></i></a>
+<div class="bar" id="bar"><span><b id="btot">R$ 0,00</b><small id="bcnt">0 itens</small></span><button class="btn" type="button" id="openc"><i class="ph ph-receipt"></i> Ver pedido</button></div>
+
+<div class="sheet" id="sheet"><div class="panel" role="dialog" aria-modal="true" aria-label="Seu pedido">
+  <div class="hd"><h3>Seu pedido</h3><button class="x" type="button" id="closec" aria-label="Fechar"><i class="ph ph-x"></i></button></div>
+  <div id="lines"></div>
+  <div class="tot"><b>Total</b><b id="ptot">R$ 0,00</b></div>
+  <label class="f" for="nome">Seu nome</label><input type="text" id="nome" autocomplete="name" placeholder="Como te chamamos?">
+  <label class="f">Onde você está?</label>
+  <div class="modes">
+    <label><input type="radio" name="modo" value="Na mesa" checked><span><i class="ph ph-chair"></i>Na mesa</span></label>
+    <label><input type="radio" name="modo" value="Entrega"><span><i class="ph ph-moped"></i>Entrega</span></label>
+    <label><input type="radio" name="modo" value="Retirada no balcão"><span><i class="ph ph-storefront"></i>Retirar</span></label>
+  </div>
+  <div id="mesabox"><label class="f" for="mesa">Número da mesa</label><input type="number" id="mesa" min="1" max="99" placeholder="ex: 7"></div>
+  <div id="endbox" style="display:none"><label class="f" for="end">Endereço de entrega</label><input type="text" id="end" autocomplete="street-address" placeholder="Rua, número, complemento e bairro"></div>
+  <label class="f" for="pag">Forma de pagamento</label>
+  <select id="pag"><option>Pix</option><option>Cartão (débito ou crédito)</option><option>Dinheiro</option></select>
+  <div id="trocobox" style="display:none"><label class="f" for="troco">Troco pra quanto?</label><input type="text" id="troco" placeholder="ex: R$ 100"></div>
+  <label class="f" for="obs">Observação</label><textarea id="obs" rows="2" placeholder="Ex: batata bem sequinha, cerveja trincando"></textarea>
+  <a class="btn" id="send" href="#" target="_blank" rel="noopener"><i class="ph ph-whatsapp-logo"></i> Enviar pedido no WhatsApp</a>
+  <p class="hint">O pedido abre no WhatsApp do POINT 4W já escrito. É só tocar em enviar. O pagamento é feito na mesa, no balcão ou na entrega.</p>
+</div></div>
+
+<script>
+const C={
+ name:"POINT 4W",
+ phone:"5511948544502",
+ url:"https://duubgk.github.io/AUTODEV/cardapio-12/",
+ // minutos desde 0h de cada dia (0=domingo). Passar de 1440 = vira a madrugada
+ hours:{0:[[960,1320]],3:[[1080,1440]],4:[[1080,1440]],5:[[1080,1560]],6:[[1080,1560]]}
+};
+const IMG=(id,w)=>'https://images.unsplash.com/'+id+'?auto=format&fit=crop&w='+(w||900)+'&q=65';
+// s = [meia, inteira] quando tem tamanho
+const MENU=[
+ {id:"porcoes",t:"Porções",k:"Pra dividir",img:"photo-1573080496219-bb080dd4f877",d:"Meia serve 2 pessoas, inteira serve 4.",items:[
+  {n:"Batata frita",d:"Sequinha, com sal e orégano",s:[24,38],hot:1},
+  {n:"Batata com cheddar e bacon",d:"Batata frita coberta com cheddar cremoso e bacon",s:[32,48]},
+  {n:"Calabresa acebolada",d:"Calabresa fatiada na chapa com cebola",s:[28,44]},
+  {n:"Frango à passarinho",d:"Com alho frito e limão",s:[30,48],hot:1},
+  {n:"Isca de carne acebolada",d:"Tiras de alcatra na chapa com cebola",s:[38,62]},
+  {n:"Mandioca frita",d:"Crocante por fora, macia por dentro",s:[22,35]},
+  {n:"Torresmo",d:"Pururuca, com limão",s:[26,42]},
+  {n:"Porção mista da casa",d:"Batata, calabresa, frango à passarinho e mandioca. Serve 4 a 5",p:79}
+ ]},
+ {id:"cervejas",t:"Cervejas",k:"Trincando",img:"photo-1608270586620-248524c67de9",d:"Pergunte as marcas do dia.",items:[
+  {n:"Litrão",d:"Cerveja 1 litro, retornável",p:14,hot:1},
+  {n:"Cerveja lata",d:"350 ml",p:6},
+  {n:"Long neck",d:"330 ml",p:9},
+  {n:"Balde com 6 long necks",d:"No gelo, pra mesa",p:50},
+  {n:"Balde com 4 litrões",d:"No gelo, pra galera",p:52}
+ ]},
+ {id:"drinks",t:"Drinks e doses",k:"Pra animar",img:"photo-1551024709-8f23befc6f87",d:"",items:[
+  {n:"Caipirinha de limão",d:"Cachaça, limão e açúcar",p:16},
+  {n:"Caipiroska de frutas",d:"Vodka com morango, maracujá ou kiwi",p:20},
+  {n:"Gin tônica",d:"Gin, tônica, limão e gelo",p:24},
+  {n:"Copão de whisky com energético",d:"Copo de 700 ml",p:30},
+  {n:"Dose de cachaça",d:"",p:6}
+ ]},
+ {id:"pratos",t:"Pratos",k:"Também servimos almoço",img:"photo-1600891964092-4316c288032e",d:"Pergunte no WhatsApp os dias de almoço e o prato do dia.",items:[
+  {n:"Contra filé com fritas",d:"Arroz, feijão, salada e batata frita",p:34},
+  {n:"Parmegiana de frango",d:"Arroz e batata frita",p:32},
+  {n:"Frango grelhado",d:"Arroz, feijão, salada e farofa",p:26}
+ ]},
+ {id:"sem-alcool",t:"Sem álcool",k:"Geladinho",img:"",d:"",items:[
+  {n:"Refrigerante lata",d:"350 ml",p:6},
+  {n:"Refrigerante 2 litros",d:"",p:14},
+  {n:"Energético lata",d:"473 ml",p:12},
+  {n:"Água mineral",d:"500 ml, com ou sem gás",p:4}
+ ]}
+];
+const COMBO={porc:["Batata frita","Calabresa acebolada","Frango à passarinho","Mandioca frita","Torresmo"],beb:[["2 litrões",28],["4 litrões",56],["6 cervejas lata",36],["Refri 2 litros",14]],desc:10};
+
+const R=v=>'R$ '+v.toFixed(2).replace('.',',');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const wa=t=>'https://wa.me/'+C.phone+'?text='+encodeURIComponent(t);
+const $=id=>document.getElementById(id);
+const PRICE={};MENU.forEach(c=>c.items.forEach(it=>{if(it.s){PRICE[it.n+' (meia)']=it.s[0];PRICE[it.n+' (inteira)']=it.s[1]}else PRICE[it.n]=it.p}));
+
+// monta cardápio
+$('cats').innerHTML=MENU.map((c,i)=>'<a href="#'+c.id+'"'+(i?'':' class="on"')+'>'+esc(c.t)+'</a>').join('')+'<a href="#combo">Combo</a>';
+$('menu').innerHTML=MENU.map(c=>'<section class="cat" id="'+c.id+'"><h2>'+esc(c.t)+' <small>'+esc(c.k)+'</small></h2>'+(c.d?'<p class="ds">'+esc(c.d)+'</p>':'<div style="height:12px"></div>')+
+ (c.img?'<div class="banner" style="background-image:url('+IMG(c.img)+')" role="img" aria-label="Foto de exemplo"></div>':'')+
+ '<div class="list">'+c.items.map(it=>it.s?
+  '<article class="it"><h3>'+esc(it.n)+(it.hot?'<span class="hot">DESTAQUE</span>':'')+'</h3>'+(it.d?'<p>'+esc(it.d)+'</p>':'')+'<div class="sizes">'+
+  ['meia','inteira'].map((z,j)=>'<button class="sz" type="button" data-n="'+esc(it.n+' ('+z+')')+'" aria-label="Adicionar '+esc(it.n)+' '+z+'"><span><small>'+z+'</small><b>'+R(it.s[j])+'</b></span><i class="ph ph-plus"></i></button>').join('')+'</div></article>'
+ :'<article class="it"><div class="row"><div><h3>'+esc(it.n)+(it.hot?'<span class="hot">DESTAQUE</span>':'')+'</h3>'+(it.d?'<p>'+esc(it.d)+'</p>':'')+'</div><div class="one"><span class="pr">'+R(it.p)+'</span><button class="plus" type="button" data-n="'+esc(it.n)+'" aria-label="Adicionar '+esc(it.n)+'"><i class="ph ph-plus"></i></button></div></div></article>'
+ ).join('')+'</div></section>').join('');
+
+// combo
+$('cporc').innerHTML=COMBO.porc.map((n,i)=>'<label><input type="radio" name="cp" value="'+esc(n)+'"'+(i?'':' checked')+'><span>'+esc(n)+'</span></label>').join('');
+$('cbeb').innerHTML=COMBO.beb.map(([n,p],i)=>'<label><input type="radio" name="cb" value="'+i+'"'+(i?'':' checked')+'><span>'+esc(n)+'</span></label>').join('');
+function combo(){const pn=document.querySelector('input[name=cp]:checked').value,b=COMBO.beb[+document.querySelector('input[name=cb]:checked').value];
+ const full=PRICE[pn+' (inteira)']+b[1],v=full-COMBO.desc;$('cval').innerHTML='<s>'+R(full)+'</s>'+R(v);return{n:'Combo: '+pn+' inteira + '+b[0],p:v}}
+$('combo').addEventListener('change',combo);combo();
+$('cadd').onclick=()=>{const c=combo();PRICE[c.n]=c.p;add(c.n)};
+
+// horário (São Paulo)
+function spNow(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());const g=k=>p.find(x=>x.type==k).value;return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday')),m:(+g('hour'))*60+(+g('minute'))}}
+const fm=m=>{m%=1440;const h=Math.floor(m/60),mi=m%60;return h+'h'+(mi?String(mi).padStart(2,'0'):'')};
+const DN=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+(function(){const n=spNow();let open=false,close=0;
+ (C.hours[n.d]||[]).forEach(([a,b])=>{if(n.m>=a&&n.m<b){open=true;close=b}});
+ const y=(n.d+6)%7;(C.hours[y]||[]).forEach(([a,b])=>{if(b>1440&&n.m<b-1440){open=true;close=b}});
+ let nxt='';if(!open){for(let i=0;i<8&&!nxt;i++){const d=(n.d+i)%7;for(const [a] of (C.hours[d]||[])){if(i>0||a>n.m){nxt=(i==0?'hoje':i==1?'amanhã':DN[d].toLowerCase().slice(0,3)+'.')+' às '+fm(a);break}}}}
+ $('st').classList.toggle('off',!open);$('sttxt').textContent=open?'Aberto até '+fm(close):'Fechado'+(nxt?' · abre '+nxt:'');
+ $('hrs').innerHTML=[1,2,3,4,5,6,0].map(d=>{const h=C.hours[d]||[];return '<li class="'+(d===n.d?'today ':'')+(h.length?'':'cl')+'"><span>'+DN[d]+'</span><span>'+(h.map(([a,b])=>fm(a)+' às '+fm(b)).join(', ')||'Fechado')+'</span></li>'}).join('');
+})();
+
+// categoria ativa
+const tabs=[...document.querySelectorAll('#cats a')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){tabs.forEach(t=>t.classList.toggle('on',t.getAttribute('href')==='#'+e.target.id));const a=tabs.find(t=>t.classList.contains('on'));if(a)a.parentNode.scrollLeft=a.offsetLeft-16}}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('.cat').forEach(s=>io.observe(s));
+
+// carrinho
+const cart=[];
+function add(n){const p=PRICE[n];if(p==null)return;const f=cart.find(x=>x.n===n);if(f)f.q++;else cart.push({n,p,q:1});draw();$('bar').animate([{transform:'scale(1.03)'},{transform:'none'}],{duration:220})}
+function chg(i,d){cart[i].q+=d;if(cart[i].q<=0)cart.splice(i,1);draw();if(!cart.length)sheet(false)}
+function draw(){const q=cart.reduce((a,x)=>a+x.q,0),t=cart.reduce((a,x)=>a+x.q*x.p,0);
+ $('bar').classList.toggle('show',q>0);document.body.classList.toggle('hascart',q>0);
+ $('bcnt').textContent=q+(q==1?' item no pedido':' itens no pedido');$('btot').textContent=R(t);$('ptot').textContent=R(t);
+ $('lines').innerHTML=cart.map((x,i)=>'<div class="ln"><span>'+esc(x.n)+'<small>'+R(x.p)+' cada · '+R(x.p*x.q)+'</small></span><span class="q"><button type="button" onclick="chg('+i+',-1)" aria-label="Tirar um"><i class="ph ph-minus"></i></button><b>'+x.q+'</b><button type="button" onclick="chg('+i+',1)" aria-label="Pôr mais um"><i class="ph ph-plus"></i></button></span></div>').join('')||'<p>Seu pedido está vazio.</p>';
+ msg()}
+const modo=()=>document.querySelector('input[name=modo]:checked').value;
+function msg(){const t=cart.reduce((a,x)=>a+x.q*x.p,0),v=id=>$(id).value.trim(),m=modo();
+ let s='Olá, POINT 4W! Pedido feito pelo cardápio online:\n\n'+cart.map(x=>x.q+'x '+x.n+' ('+R(x.q*x.p)+')').join('\n')+'\n\nTotal: '+R(t)+'\nNome: '+(v('nome')||'-')+'\nOnde: '+m;
+ if(m==='Na mesa')s+='\nMesa: '+(v('mesa')||'-');
+ if(m==='Entrega')s+='\nEndereço: '+(v('end')||'-');
+ s+='\nPagamento: '+v('pag')+(v('pag')==='Dinheiro'&&v('troco')?' (troco pra '+v('troco')+')':'');
+ if(v('obs'))s+='\nObservação: '+v('obs');
+ $('send').href=wa(s)}
+function sync(){const m=modo();$('mesabox').style.display=m==='Na mesa'?'':'none';$('endbox').style.display=m==='Entrega'?'':'none';$('trocobox').style.display=$('pag').value==='Dinheiro'?'':'none';msg()}
+document.querySelectorAll('#sheet input,#sheet select,#sheet textarea').forEach(e=>{e.addEventListener('input',sync);e.addEventListener('change',sync)});
+function sheet(o){$('sheet').classList.toggle('show',o);document.body.style.overflow=o?'hidden':''}
+$('openc').onclick=()=>sheet(true);$('closec').onclick=()=>sheet(false);
+$('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')sheet(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')sheet(false)});
+document.addEventListener('click',e=>{const b=e.target.closest('.sz,.plus');if(b)add(b.dataset.n)});
+$('hwa').href=$('fwa').href=wa('Olá, POINT 4W! Vi o cardápio de vocês e queria fazer um pedido.');
+
+// mesa vinda do QR (?mesa=7); sem mesa, o padrão é entrega
+const pm=new URLSearchParams(location.search).get('mesa');
+if(pm&&/^\d{1,2}$/.test(pm)){$('mesa').value=pm;$('mesaon').classList.add('show');$('mesaontxt').textContent='Você está na mesa '+pm+'. Escolha e mande o pedido, a gente leva aí.'}
+else document.querySelector('input[name=modo][value="Entrega"]').checked=true;
+
+// QR code (api.qrserver.com)
+function qr(){const n=$('mn').value.trim(),ok=/^\d{1,2}$/.test(n),u=C.url+(ok?'?mesa='+n:'');
+ const src=s=>'https://api.qrserver.com/v1/create-qr-code/?size='+s+'x'+s+'&margin=8&data='+encodeURIComponent(u);
+ $('qimg').src=src(400);$('qbig').src=src(680);$('qcap').textContent=ok?'Mesa '+n:'Cardápio';$('pqm').textContent=ok?'MESA '+n:''}
+$('mn').addEventListener('input',qr);qr();
+sync();draw();
+</script>
+</body>
+</html>

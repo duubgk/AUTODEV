@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pontinha Hair barbearia | Jardim Mitsutani</title>
+<meta name="description" content="Pontinha Hair barbearia no Jardim Mitsutani. Corte, degradê, barba e infantil com tabela de preços. Nota 5,0 no Google. Marque pelo WhatsApp.">
+<meta name="theme-color" content="#0e3b3a">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+<style>
+
+:root{--tl:#0e3b3a;--tl2:#14504e;--cp:#d9893d;--cp2:#f0b37a;--sd:#f2ebdd;--sd2:#e8dcc6;--ink:#13201f;--mu:#5d6a68;--line:#d9cdb5}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{font-family:'Work Sans',sans-serif;background:var(--sd);color:var(--ink);line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}.ph,.ph-fill,.ph-bold{vertical-align:-.12em}
+h1,h2,h3,.ab{font-family:'Archivo Black',sans-serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+.wrap{width:min(1140px,90vw);margin:auto}
+header{background:var(--tl);color:var(--sd);position:sticky;top:0;z-index:20}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Archivo Black';font-size:19px;line-height:1;white-space:nowrap}.logo i{color:var(--cp);font-size:28px}.logo small{display:block;font-family:'Work Sans';font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--cp2);margin-top:3px}
+.hr{display:flex;gap:8px;align-items:center}
+.st{font-size:12px;font-weight:700;padding:6px 11px;border-radius:6px;background:#0008;white-space:nowrap}.st.on{color:#6ee7a0}.st.off{color:#ff8f80}.st i{font-size:9px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:inherit;font-weight:700;border:0;border-radius:8px;padding:15px 24px;background:var(--cp);color:#1b120a;cursor:pointer;transition:.2s;box-shadow:4px 4px 0 var(--ink)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}.btn.sm{padding:9px 14px;font-size:14px;box-shadow:none}.btn.ln{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+@media(max-width:540px){.hr .btn.sm span{display:none}.logo{font-size:16px}}
+.hero{background:var(--tl);color:var(--sd);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:50px 0 70px}
+.hero .k{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--cp2)}
+.hero h1{font-size:clamp(46px,7.4vw,92px);margin:14px 0 18px}.hero h1 span{color:var(--cp)}
+.hero p{font-size:18px;color:#cfdcd8;max-width:500px;margin-bottom:24px}
+.rt{display:inline-flex;align-items:center;gap:12px;background:var(--tl2);padding:12px 16px;border-radius:10px;margin-bottom:26px}
+.rt b{font-family:'Archivo Black';font-size:28px;color:var(--cp)}.rt .s{color:#f5c04a;font-size:16px}.rt small{display:block;color:#cfdcd8;font-size:13px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}.hero .btn{box-shadow:4px 4px 0 #000}.hero .btn.ln{box-shadow:inset 0 0 0 2px var(--cp2);color:var(--cp2)}
+.ph1{position:relative}.ph1 img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;position:relative;z-index:2}
+.ph1:before{content:"";position:absolute;inset:18px -18px -18px 18px;border:3px solid var(--cp);border-radius:12px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.ph1{max-width:420px;width:92%}}
+.pole{height:14px;background:repeating-linear-gradient(-45deg,var(--cp) 0 18px,var(--sd) 18px 36px,var(--tl) 36px 54px,var(--sd) 54px 72px)}
+section{padding:80px 0;scroll-margin-top:60px}
+.sh{margin-bottom:32px}.sh .k{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--cp)}.sh h2{font-size:clamp(36px,5.4vw,58px);margin-top:6px}.sh p{color:var(--mu);max-width:540px;margin-top:8px}
+.board{background:var(--tl);color:var(--sd);border-radius:16px;padding:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;box-shadow:8px 8px 0 var(--ink)}
+.board h3{font-size:18px;color:var(--cp);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px;display:flex;gap:8px;align-items:center}
+.pi{display:flex;align-items:baseline;gap:8px;padding:10px 0;cursor:pointer}.pi:hover b{color:var(--cp2)}
+.pi b{font-weight:700}.pi small{display:block;color:#9fb5b0;font-size:13px}
+.pi .dots{flex:1;border-bottom:2px dotted #3f6d6a;transform:translateY(-4px)}
+.pi .v{font-family:'Archivo Black';color:var(--cp2);white-space:nowrap}
+@media(max-width:860px){.board{grid-template-columns:1fr;padding:24px;gap:18px}}
+.combos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.cb{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.cb .tg{align-self:flex-start;background:var(--cp);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:4px 9px;border-radius:5px}
+.cb h3{font-size:24px}.cb p{color:var(--mu)}.cb .v{font-family:'Archivo Black';font-size:34px;color:var(--tl)}
+.cb .btn{margin-top:auto;box-shadow:none;background:var(--tl);color:var(--sd)}
+@media(max-width:820px){.combos{grid-template-columns:1fr}}
+.note{color:var(--mu);font-size:13px;margin-top:16px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:0}.strip img{width:100%;height:300px;object-fit:cover}
+@media(max-width:640px){.strip{grid-template-columns:1fr 1fr}.strip img{height:170px}.strip img:last-child{display:none}}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.why div{border-top:4px solid var(--cp);padding-top:16px}.why i{font-size:34px;color:var(--tl)}.why h3{font-size:22px;margin:10px 0 6px}.why p{color:var(--mu)}
+@media(max-width:820px){.why{grid-template-columns:1fr}}
+.bk{background:var(--sd2)}
+.bk .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+@media(max-width:860px){.bk .wrap{grid-template-columns:1fr}}
+.form{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:28px;box-shadow:8px 8px 0 var(--ink)}
+.form label{display:block;font-weight:700;font-size:14px;margin:14px 0 6px}
+.form input,.form select{width:100%;font:inherit;padding:13px 14px;border:2px solid var(--line);border-radius:10px;background:var(--sd);color:var(--ink)}
+.form input:focus,.form select:focus{outline:none;border-color:var(--tl)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:460px){.two{grid-template-columns:1fr}.form{padding:20px}}
+.form .btn{width:100%;margin-top:22px}.tip{font-size:13px;color:var(--mu);margin-top:10px;text-align:center}
+.bk ol{list-style:none;counter-reset:s;display:grid;gap:16px;margin-top:20px}
+.bk ol li{counter-increment:s;display:flex;gap:14px;align-items:flex-start}.bk ol li:before{content:counter(s);font-family:'Archivo Black';background:var(--tl);color:var(--cp2);width:38px;height:38px;border-radius:8px;display:grid;place-items:center;flex:none}
+.loc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media(max-width:780px){.loc .wrap{grid-template-columns:1fr}}
+.loc .ad{font-size:20px;font-weight:700}.loc p{color:var(--mu);margin-bottom:20px}
+.hours{list-style:none;background:var(--tl);color:var(--sd);border-radius:14px;padding:8px 22px}
+.hours li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #2a5e5c}.hours li:last-child{border:0}.hours li.hoje{color:var(--cp2);font-weight:700}
+footer{background:var(--ink);color:#a9b8b5;text-align:center;padding:34px 5vw 96px;font-size:13px}footer b{font-family:'Archivo Black';font-size:20px;color:var(--sd);display:block;margin-bottom:4px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;border:0;background:#25d366;color:#fff;font-size:30px;cursor:pointer;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#"><i class="ph-fill ph-scissors"></i><span>PONTINHA HAIR<small>barbearia</small></span></a>
+<div class="hr"><span class="st" data-st></span><a class="btn sm" href="#agendar"><i class="ph-bold ph-calendar-plus"></i><span>Agendar</span></a></div>
+</div></header>
+
+<section class="hero" style="padding:0"><div class="wrap">
+<div>
+<span class="k"><i class="ph-fill ph-map-pin"></i> Jardim Mitsutani</span>
+<h1>Corte bem feito, <span>pertinho de casa.</span></h1>
+<p>Degradê, social, barba e infantil com preço na tela. Escolha o serviço e marque o horário pelo WhatsApp em poucos toques.</p>
+<div class="rt"><b>5,0</b><div><span class="s"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></span><small>nota no Google</small></div></div>
+<div class="cta"><button class="btn" onclick="zap('Olá! Vim pelo site da Pontinha Hair e quero marcar um horário.')"><i class="ph-fill ph-whatsapp-logo"></i> Marcar no WhatsApp</button><a class="btn ln" href="#precos">Tabela de preços</a></div>
+</div>
+<div class="ph1"><img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=900&q=75&auto=format&fit=crop" alt="Interior de barbearia"></div>
+</div></section>
+<div class="pole"></div>
+
+<section id="precos"><div class="wrap">
+<div class="sh"><span class="k">Tabela de preços</span><h2>Sem surpresa no final</h2><p>Toque em qualquer serviço para já levar ele pro agendamento.</p></div>
+<div class="board"><div><h3><i class="ph ph-scissors"></i> Cortes</h3><div class="pi" data-pick="0"><span><b>Corte social</b><small>tesoura e máquina</small></span><span class="dots"></span><span class="v">R$ 35</span></div><div class="pi" data-pick="1"><span><b>Degradê</b><small>do zero ao navalhado</small></span><span class="dots"></span><span class="v">R$ 40</span></div><div class="pi" data-pick="2"><span><b>Corte infantil</b><small>até 12 anos</small></span><span class="dots"></span><span class="v">R$ 30</span></div></div><div><h3><i class="ph ph-sparkle"></i> Barba e acabamento</h3><div class="pi" data-pick="3"><span><b>Barba</b><small>navalha e toalha quente</small></span><span class="dots"></span><span class="v">R$ 25</span></div><div class="pi" data-pick="4"><span><b>Pigmentação</b><small>barba ou corte</small></span><span class="dots"></span><span class="v">R$ 20</span></div><div class="pi" data-pick="5"><span><b>Sobrancelha</b><small>na navalha</small></span><span class="dots"></span><span class="v">R$ 10</span></div></div><div><h3><i class="ph ph-drop-half"></i> Química</h3><div class="pi" data-pick="6"><span><b>Luzes / platinado</b><small>sob avaliação</small></span><span class="dots"></span><span class="v">R$ 100</span></div><div class="pi" data-pick="7"><span><b>Selagem</b><small>alinha e tira o volume</small></span><span class="dots"></span><span class="v">R$ 70</span></div></div></div>
+<div class="combos"><div class="cb"><span class=tg>mais pedido</span><h3>Corte + barba</h3><p>o mais pedido · 1h</p><span class="v">R$ 55</span><button class="btn" type="button" data-pick="8"><i class="ph ph-calendar-plus"></i> Agendar esse</button></div><div class="cb"><h3>Corte + sobrancelha</h3><p>acabamento completo · 40min</p><span class="v">R$ 42</span><button class="btn" type="button" data-pick="9"><i class="ph ph-calendar-plus"></i> Agendar esse</button></div><div class="cb"><h3>Pai + filho</h3><p>dois cortes, um infantil · 1h</p><span class="v">R$ 60</span><button class="btn" type="button" data-pick="10"><i class="ph ph-calendar-plus"></i> Agendar esse</button></div></div>
+<p class="note">Preços de exemplo para demonstração, ajustamos com os valores da casa.</p>
+</div></section>
+
+<div class="strip"><img src="https://images.unsplash.com/photo-1593702295094-aea22597af65?w=700&q=75&auto=format&fit=crop" alt="Barbeiro cortando cabelo"><img src="https://images.unsplash.com/photo-1514336937476-a5b961020a5c?w=700&q=75&auto=format&fit=crop" alt="Degradê"><img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=700&q=75&auto=format&fit=crop" alt="Barba"></div>
+
+<section><div class="wrap">
+<div class="sh"><span class="k">Por que marcar aqui</span><h2>Chegou, sentou, cortou</h2></div>
+<div class="why">
+<div><i class="ph ph-clock-countdown"></i><h3>Hora marcada</h3><p>Você escolhe o horário antes e não perde tempo esperando a vez.</p></div>
+<div><i class="ph ph-star"></i><h3>Nota 5,0 no Google</h3><p>Avaliação máxima de quem já cortou na Pontinha Hair.</p></div>
+<div><i class="ph ph-users-three"></i><h3>Pai e filho</h3><p>Corte infantil e combo pra levar a molecada junto.</p></div>
+</div></div></section>
+
+<section class="bk" id="agendar"><div class="wrap">
+<div><div class="sh"><span class="k">Agendamento</span><h2>Marque seu horário</h2></div>
+<ol><li><span><b>Escolha o serviço</b><br>Corte, barba, combo ou química.</span></li><li><span><b>Escolha dia e horário</b><br>Só aparecem horários de atendimento.</span></li><li><span><b>Envie pelo WhatsApp</b><br>A mensagem sai pronta e a barbearia confirma por lá.</span></li></ol></div>
+<form class="form" id="bk">
+<label for="f-nome">Seu nome</label><input id="f-nome" name="nome" required placeholder="Ex.: Rafael">
+<label for="f-serv">Serviço</label><select id="f-serv"></select>
+<div class="two"><div><label for="f-dia">Dia</label><select id="f-dia"></select></div><div><label for="f-hora">Horário</label><select id="f-hora"></select></div></div>
+<label for="f-obs">Observação (opcional)</label><input id="f-obs" name="obs" placeholder="Ex.: levo meu filho junto">
+<button class="btn" type="submit"><i class="ph-fill ph-whatsapp-logo"></i> Enviar pelo WhatsApp</button>
+<p class="tip">O horário fica garantido depois da confirmação no WhatsApp.</p>
+</form></div></section>
+
+<section class="loc"><div class="wrap">
+<div><div class="sh"><span class="k">Onde e quando</span><h2>Passa aqui</h2></div>
+<p class="ad">Rua Francisco Caminhoa, 41</p><p>Jardim Mitsutani, São Paulo - SP · 05791-070</p>
+<a class="btn" href="https://www.google.com/maps/place/Pontinha+Hair+barbearia/data=!4m7!3m6!1s0x94ce538c336af919:0xd08a7d25525a079f!8m2!3d-23.6462666!4d-46.7881819!16s%2Fg%2F11hfvj9cv_!19sChIJGflqM4xTzpQRnwdaUiV9itA" target="_blank" rel="noopener"><i class="ph-bold ph-navigation-arrow"></i> Abrir no Google Maps</a></div>
+<ul class="hours" data-horas></ul>
+</div></section>
+
+<footer><b>Pontinha Hair barbearia</b>Rua Francisco Caminhoa, 41 · Jardim Mitsutani, São Paulo · (11) 94636-7366<br>Site de demonstração feito pela AutoDev · fotos ilustrativas (Unsplash) · preços e horários de exemplo</footer>
+<button class="fab" aria-label="WhatsApp" onclick="zap('Olá! Vim pelo site da Pontinha Hair e quero marcar um horário.')"><i class="ph-fill ph-whatsapp-logo"></i></button>
+<script>
+const WA='5511946367366',H={"0": [], "1": [[9, 20]], "2": [[9, 20]], "3": [[9, 20]], "4": [[9, 20]], "5": [[9, 20]], "6": [[8, 18]]},DUR=30,GREET="Olá! Vim pelo site da Pontinha Hair e quero marcar um horário.",SV=[["corte", "Corte social", "tesoura e máquina", 35, "30min"], ["corte", "Degradê", "do zero ao navalhado", 40, "40min"], ["corte", "Corte infantil", "até 12 anos", 30, "30min"], ["barba", "Barba", "navalha e toalha quente", 25, "30min"], ["barba", "Pigmentação", "barba ou corte", 20, "20min"], ["barba", "Sobrancelha", "na navalha", 10, "10min"], ["extra", "Luzes / platinado", "sob avaliação", 100, "2h"], ["extra", "Selagem", "alinha e tira o volume", 70, "1h30"], ["combo", "Corte + barba", "o mais pedido", 55, "1h"], ["combo", "Corte + sobrancelha", "acabamento completo", 42, "40min"], ["combo", "Pai + filho", "dois cortes, um infantil", 60, "1h"]];
+
+const DIAS=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+function agoraSP(){try{const p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(x=>p[x.type]=x.value);return{d:['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),m:(+p.hour%24)*60+(+p.minute)}}catch(e){const n=new Date();return{d:n.getDay(),m:n.getHours()*60+n.getMinutes()}}}
+const hh=x=>{const h=Math.floor(x),m=Math.round((x-h)*60);return h+'h'+(m?String(m).padStart(2,'0'):'')};
+const faixa=d=>(H[d]||[]).length?H[d].map(([a,b])=>hh(a)+' às '+hh(b)).join(' · '):'Fechado';
+function zap(t){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank','noopener')}
+function st(){const n=agoraSP(),on=(H[n.d]||[]).some(([a,b])=>n.m>=a*60&&n.m<b*60);document.querySelectorAll('[data-st]').forEach(e=>{e.classList.remove('on','off');e.classList.add(on?'on':'off');e.innerHTML='<i class="ph-fill ph-circle"></i> '+(on?'Aberto agora':'Fechado agora')})}
+st();setInterval(st,60000);
+(function(){const hoje=agoraSP().d;document.querySelectorAll('[data-horas]').forEach(ul=>{ul.innerHTML=[1,2,3,4,5,6,0].map(d=>`<li class="${d==hoje?'hoje':''}"><span>${DIAS[d]}${d==hoje?' (hoje)':''}</span><b>${faixa(d)}</b></li>`).join('')})})();
+const meio=()=>{const t=new Date();t.setHours(12,0,0,0);return t};
+function slots(x){const n=agoraSP(),hoje=x.toDateString()==new Date().toDateString(),r=[];(H[x.getDay()]||[]).forEach(([a,b])=>{for(let m=a*60;m<=b*60-DUR;m+=30){if(hoje&&m<=n.m+20)continue;r.push(String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0'))}});return r}
+function proxDias(){const out=[],b=meio();for(let i=0;i<21&&out.length<10;i++){const x=new Date(b);x.setDate(b.getDate()+i);if(slots(x).length)out.push(x)}return out}
+const fmt=x=>{const i=Math.round((x-meio())/864e5);return (i==0?'Hoje, ':i==1?'Amanhã, ':'')+DIAS[x.getDay()].toLowerCase()+' '+String(x.getDate()).padStart(2,'0')+'/'+String(x.getMonth()+1).padStart(2,'0')};
+const fs=document.getElementById('f-serv'),fd=document.getElementById('f-dia'),fh=document.getElementById('f-hora');
+if(fs)fs.innerHTML=SV.map(s=>`<option value="${s[1]} (R$ ${s[3]})">${s[1]} · R$ ${s[3]}</option>`).join('');
+const DD=proxDias();fd.innerHTML=DD.map((x,i)=>`<option value="${i}">${fmt(x)}</option>`).join('');
+function drawH(){const x=DD[+fd.value||0];const s=x?slots(x):[];if(fh.tagName=='SELECT'){fh.innerHTML=s.map(t=>`<option>${t}</option>`).join('')}else{if(!s.includes(fh.dataset.v))fh.dataset.v='';fh.innerHTML=s.map(t=>`<button type="button" class="${t==fh.dataset.v?'on':''}" data-t="${t}">${t}</button>`).join('');fh.querySelectorAll('button').forEach(b=>b.onclick=()=>{fh.dataset.v=b.dataset.t;drawH()})}}
+fd.onchange=drawH;drawH();
+document.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.pick;if(window.SEL){SEL.has(i)?SEL.delete(i):SEL.add(i);if(window.updSel)updSel();return}if(fs)fs.selectedIndex=i;document.getElementById('agendar').scrollIntoView({behavior:'smooth'})}));
+function servTxt(){if(window.SEL){return SEL.size?[...SEL].map(i=>SV[i][1]+' (R$ '+SV[i][3]+')').join(', '):'ainda vou escolher'}return fs.value}
+document.getElementById('bk').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const hora=fh.tagName=='SELECT'?fh.value:fh.dataset.v;if(!hora){alert('Escolha um horário');return}const x=DD[+fd.value||0];
+zap(`${GREET}\nNome: ${f.get('nome')}\nServiço: ${servTxt()}\nDia: ${x?fmt(x):''}\nHorário: ${hora}`+(f.get('obs')?`\nObservação: ${f.get('obs')}`:''))});
+</script>
+</body>
+</html>
