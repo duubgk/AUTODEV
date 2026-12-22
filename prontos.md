@@ -20,3 +20,13 @@
 - glow-hair-studio-de-beleza-jardim-umarizal | https://duubgk.github.io/AUTODEV/exemplos/glow-hair-studio-de-beleza-jardim-umarizal/ | 2026-12-21
 - studio-lara-mendes-jardim-umarizal-campo-limpo | https://duubgk.github.io/AUTODEV/exemplos/studio-lara-mendes-jardim-umarizal-campo-limpo/ | 2026-12-21
 - studio-ingrid-fernandes-jardim-mitsutani | https://duubgk.github.io/AUTODEV/exemplos/studio-ingrid-fernandes-jardim-mitsutani/ | 2026-12-21
+- studio-beauty-n-g-parque-reboucas | https://duubgk.github.io/AUTODEV/exemplos/studio-beauty-n-g-parque-reboucas/ | 2026-12-21
+- paloma-manoela-nail-designer-jardim-olinda | https://duubgk.github.io/AUTODEV/exemplos/paloma-manoela-nail-designer-jardim-olinda/ | 2026-12-21
+- studio-a-senhora-beleza-parque-regina | https://duubgk.github.io/AUTODEV/exemplos/studio-a-senhora-beleza-parque-regina/ | 2026-12-21
+- tadashi-lanchonete-vila-pirajussara | https://duubgk.github.io/AUTODEV/exemplos/tadashi-lanchonete-vila-pirajussara/ | 2026-12-21
+- casa-do-atum-jardim-olinda | https://duubgk.github.io/AUTODEV/exemplos/casa-do-atum-jardim-olinda/ | 2026-12-21
+- santo-tempero-jardim-macedonia | https://duubgk.github.io/AUTODEV/exemplos/santo-tempero-jardim-macedonia/ | 2026-12-21
+- restaurante-delicias-da-ro-parque-regina | https://duubgk.github.io/AUTODEV/exemplos/restaurante-delicias-da-ro-parque-regina/ | 2026-12-21
+- pizzaria-nos-ares-jardim-umuarama | https://duubgk.github.io/AUTODEV/exemplos/pizzaria-nos-ares-jardim-umuarama/ | 2026-12-21
+- pizzaria-krb-jardim-germania | https://duubgk.github.io/AUTODEV/exemplos/pizzaria-krb-jardim-germania/ | 2026-12-21
+- pizzaria-la-crostiny-di-rei-parque-reboucas | https://duubgk.github.io/AUTODEV/exemplos/pizzaria-la-crostiny-di-rei-parque-reboucas/ | 2026-12-21
