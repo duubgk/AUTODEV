@@ -30,3 +30,13 @@
 - pizzaria-nos-ares-jardim-umuarama | https://duubgk.github.io/AUTODEV/exemplos/pizzaria-nos-ares-jardim-umuarama/ | 2026-12-21
 - pizzaria-krb-jardim-germania | https://duubgk.github.io/AUTODEV/exemplos/pizzaria-krb-jardim-germania/ | 2026-12-21
 - pizzaria-la-crostiny-di-rei-parque-reboucas | https://duubgk.github.io/AUTODEV/exemplos/pizzaria-la-crostiny-di-rei-parque-reboucas/ | 2026-12-21
+- tonton-burguer-campo-limpo | https://duubgk.github.io/AUTODEV/exemplos/tonton-burguer-campo-limpo/ | 2026-12-21
+- 4b-burger-s-jardim-casablanca | https://duubgk.github.io/AUTODEV/exemplos/4b-burger-s-jardim-casablanca/ | 2026-12-21
+- estacao-do-sabor-burger-marmitaria-jardim-germania | https://duubgk.github.io/AUTODEV/exemplos/estacao-do-sabor-burger-marmitaria-jardim-germania/ | 2026-12-21
+- casa-burger-bar-parque-regina | https://duubgk.github.io/AUTODEV/exemplos/casa-burger-bar-parque-regina/ | 2026-12-21
+- restaurante-elohim-vila-pirajussara | https://duubgk.github.io/AUTODEV/exemplos/restaurante-elohim-vila-pirajussara/ | 2026-12-21
+- gt-burguer-vila-pirajussara | https://duubgk.github.io/AUTODEV/exemplos/gt-burguer-vila-pirajussara/ | 2026-12-21
+- restaurante-dona-bete-campo-limpo-campo-limpo | https://duubgk.github.io/AUTODEV/exemplos/restaurante-dona-bete-campo-limpo-campo-limpo/ | 2026-12-21
+- restaurante-dona-vigari-jardim-umarizal | https://duubgk.github.io/AUTODEV/exemplos/restaurante-dona-vigari-jardim-umarizal/ | 2026-12-21
+- restaurante-parque-regina-parque-regina | https://duubgk.github.io/AUTODEV/exemplos/restaurante-parque-regina-parque-regina/ | 2026-12-21
+- mottabar-bearia-vila-plana | https://duubgk.github.io/AUTODEV/exemplos/mottabar-bearia-vila-plana/ | 2026-12-21
