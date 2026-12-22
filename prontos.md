@@ -40,3 +40,13 @@
 - restaurante-dona-vigari-jardim-umarizal | https://duubgk.github.io/AUTODEV/exemplos/restaurante-dona-vigari-jardim-umarizal/ | 2026-12-21
 - restaurante-parque-regina-parque-regina | https://duubgk.github.io/AUTODEV/exemplos/restaurante-parque-regina-parque-regina/ | 2026-12-21
 - mottabar-bearia-vila-plana | https://duubgk.github.io/AUTODEV/exemplos/mottabar-bearia-vila-plana/ | 2026-12-21
+- barbearia-rr-jardim-olinda | https://duubgk.github.io/AUTODEV/exemplos/barbearia-rr-jardim-olinda/ | 2026-12-22
+- studioluh-salao-de-beleza-parque-reboucas | https://duubgk.github.io/AUTODEV/exemplos/studioluh-salao-de-beleza-parque-reboucas/ | 2026-12-22
+- gil-burger-hamburgueria-artesanal-jardim-piracuama-campo-limpo | https://duubgk.github.io/AUTODEV/exemplos/gil-burger-hamburgueria-artesanal-jardim-piracuama-campo-limpo/ | 2026-12-22
+- mvg-restaurante-auria-jardim-umuarama-campo-limpo | https://duubgk.github.io/AUTODEV/exemplos/mvg-restaurante-auria-jardim-umuarama-campo-limpo/ | 2026-12-22
+- refugio-jardins-jardim-paulista-jardins | https://duubgk.github.io/AUTODEV/exemplos/refugio-jardins-jardim-paulista-jardins/ | 2026-12-22
+- studio-aleixo-parque-esmeralda | https://duubgk.github.io/AUTODEV/exemplos/studio-aleixo-parque-esmeralda/ | 2026-12-22
+- carla-maria-especialista-em-beleza-jardim-mitsutani | https://duubgk.github.io/AUTODEV/exemplos/carla-maria-especialista-em-beleza-jardim-mitsutani/ | 2026-12-22
+- studio-thais-versignassi-sobrancelhas-jardim-mitsutani | https://duubgk.github.io/AUTODEV/exemplos/studio-thais-versignassi-sobrancelhas-jardim-mitsutani/ | 2026-12-22
+- lumine-lash-brow-vila-prel-campo-limpo | https://duubgk.github.io/AUTODEV/exemplos/lumine-lash-brow-vila-prel-campo-limpo/ | 2026-12-22
+- espaco-dellas-parque-reboucas | https://duubgk.github.io/AUTODEV/exemplos/espaco-dellas-parque-reboucas/ | 2026-12-22
