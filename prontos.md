@@ -50,3 +50,13 @@
 - studio-thais-versignassi-sobrancelhas-jardim-mitsutani | https://duubgk.github.io/AUTODEV/exemplos/studio-thais-versignassi-sobrancelhas-jardim-mitsutani/ | 2026-12-22
 - lumine-lash-brow-vila-prel-campo-limpo | https://duubgk.github.io/AUTODEV/exemplos/lumine-lash-brow-vila-prel-campo-limpo/ | 2026-12-22
 - espaco-dellas-parque-reboucas | https://duubgk.github.io/AUTODEV/exemplos/espaco-dellas-parque-reboucas/ | 2026-12-22
+- kah-studio-beauty-jardim-olinda | https://duubgk.github.io/AUTODEV/exemplos/kah-studio-beauty-jardim-olinda/ | 2026-12-22
+- silvana-silva-cabeleireira-jardim-olinda | https://duubgk.github.io/AUTODEV/exemplos/silvana-silva-cabeleireira-jardim-olinda/ | 2026-12-22
+- studio-fernanda-cardoso-jardim-macedonia-capao-redondo | https://duubgk.github.io/AUTODEV/exemplos/studio-fernanda-cardoso-jardim-macedonia-capao-redondo/ | 2026-12-22
+- estudio-cris-cabelos-fashion-jardim-macedonia-capao-redondo | https://duubgk.github.io/AUTODEV/exemplos/estudio-cris-cabelos-fashion-jardim-macedonia-capao-redondo/ | 2026-12-22
+- salao-de-beleza-fio-a-fio-jardim-macedonia-capao-redondo | https://duubgk.github.io/AUTODEV/exemplos/salao-de-beleza-fio-a-fio-jardim-macedonia-capao-redondo/ | 2026-12-22
+- studio-lumi-parque-regina | https://duubgk.github.io/AUTODEV/exemplos/studio-lumi-parque-regina/ | 2026-12-22
+- studio-mah-morais-parque-regina | https://duubgk.github.io/AUTODEV/exemplos/studio-mah-morais-parque-regina/ | 2026-12-22
+- cinthia-hair-studio-parque-regina | https://duubgk.github.io/AUTODEV/exemplos/cinthia-hair-studio-parque-regina/ | 2026-12-22
+- studio-thay-up-jardim-maria-sampaio-campo-limpo | https://duubgk.github.io/AUTODEV/exemplos/studio-thay-up-jardim-maria-sampaio-campo-limpo/ | 2026-12-22
+- studio-kerolin-hipolito-jardim-maria-sampaio-campo-limpo | https://duubgk.github.io/AUTODEV/exemplos/studio-kerolin-hipolito-jardim-maria-sampaio-campo-limpo/ | 2026-12-22
