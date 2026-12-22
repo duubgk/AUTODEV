@@ -644,3 +644,323 @@ Quando o site estiver no ar, o Duet escreve o id e o link no prontos.md (ou ERRO
 - Destaques: Avaliações do Google não aparecem sem login (nota 4,8); Instagram tem destaques 'clientes' e 'Amigos e Clientes' e vídeos de cortes degradê.
 - Seções: início, serviços, sobre, avaliações, localização, contato
 - Observações: A primeira mensagem pro cliente promete: site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: Av. das Belezas, 849 - Vila Plana, São Paulo - SP, 05731-250 (perto da estação Vila das Belezas, Linha 5-Lilás, citada nos posts). Instagram @motta.barbearia: 2.036 seguidores, 328 posts, link de WhatsApp na bio (não copiar). ATENÇÃO: eles atendem por ordem de chegada e dizem 'não precisa agendar', então o botão de WhatsApp deve ser 'chamar no WhatsApp/ver fila' e não 'agendar'. A marca tem 3 unidades; esta ficha é a da Av. das Belezas. O @mottabarbearia é outra barbearia (Dourados-MS), não usar.
+
+## id: barbearia-rr-jardim-olinda
+- Nome: Barbearia rr
+- Ramo: Barbearia
+- Bairro/cidade: Jardim Olinda, São Paulo - SP
+- O que vende ou faz: Cortes masculinos e barba (barbearia); na foto aparece uma tabela de preços na parede com o título "BARBEARIA", mas os itens e valores não são legíveis; preços não encontrados
+- Horário: Parcial: segunda-feira fechado; abre terça às 09:00 (o horário completo da semana não aparece no Maps sem login)
+- Nota no Google: 4,8 (número de avaliações não aparece)
+- Cores dominantes: Do interior (única foto no Google): piso xadrez preto #111111 e branco #F5F5F5, parede cinza com efeito cimento queimado #6E6E6E, parede lateral marrom-café #5A4A42, móveis pretos, detalhe em madeira de pallet #A07850 e capa de corte listrada vermelho #C0392B, branco e azul #2C3E8F; logo não encontrado
+- Logo/personagem/mascote: não encontrado (sem Instagram, sem site; não há foto da fachada com placa)
+- Frases e palavras da loja: Só o nome "Barbearia rr"; cartaz de preços com o título "BARBEARIA" (itens ilegíveis na foto); nenhum slogan encontrado
+- Estilo da loja: Barbearia urbana moderna e simples: piso xadrez preto e branco clássico, parede cimento queimado, porta de vidro com perfil preto, cadeira de barbeiro preta, sofá preto sobre base de pallets, prateleiras brancas flutuantes, TV na parede e luz branca de painéis LED quadrados
+- Links de fotos: https://www.google.com/maps/place/Barbearia+rr/data=!4m7!3m6!1s0x94ce5379d966b95f:0x61c85d969c1e3534!8m2!3d-23.6317888!4d-46.7542818!16s%2Fg%2F11h5n7q25f!19sChIJX7lm2XlTzpQRNDUenJZdyGE https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5pgy4NcMlFFC2PARZVZu-yYvvZeF_2DoRdkYRg8DGaBCWjYh3H4XB5qpxNXWFOTpxMomEpOigQNNAN-P_0AJ70sIo10OVFg_cyvSygI7A-6OjluNjIG0alUhiahLMFe6J3YFcYqXsEZ3I=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 4,8)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Chimarrão - Jardim Olinda, São Paulo - SP, 05766-360 (sem número no Google). Sem Instagram, sem site e sem link de WhatsApp no Google; só a nota 4,8 e uma foto do interior (nov/2026). Preços e lista exata de serviços não publicados: usar serviços genéricos de barbearia (corte, barba, sobrancelha, pezinho) SEM preço ou marcados como exemplo. A cadeira com capa listrada vermelho/branco/azul é um bom detalhe visual para o tema.
+
+## id: studioluh-salao-de-beleza-parque-reboucas
+- Nome: StudioLuh - Salão de beleza
+- Ramo: Salão de beleza com foco em cílios (alongamento/extensão de cílios)
+- Bairro/cidade: Parque Rebouças, São Paulo - SP
+- O que vende ou faz: Alongamento e extensão de cílios (o nome completo na listagem pública do Fresha é "StudioLuh - Salão de beleza - Cílios - alongamento de cílios - extensão de cílios"); o Fresha também lista coloração de cílios, lash lifting e lash lifting com coloração (página automática, não confirmada pelo salão); preços não encontrados
+- Horário: Segunda fechado; terça a sábado 08:00–20:00; domingo fechado (listagem pública do Fresha; o Google confirma só segunda fechado)
+- Nota no Google: 4,9 (número de avaliações não aparece)
+- Cores dominantes: Rosa pink/magenta #D81B7A (uniforme), rosa claro #F4B6CC (fundo de pelúcia da foto) e dourado #E0A050 (logo bordado), com palha natural #C8A165 da poltrona suspensa
+- Logo/personagem/mascote: Logo bordado em dourado no uniforme pink: um pequeno selo oval com as iniciais "SL" entrelaçadas em traço fino e, abaixo, o nome "StudioLuh" em letra fina/cursiva
+- Frases e palavras da loja: "StudioLuh"; "Salão de beleza - Cílios - alongamento de cílios - extensão de cílios"; Google marca o perfil como "Empresa que acolhe a comunidade LGBTQ+"; slogan não encontrado
+- Estilo da loja: Feminino, delicado e moderno: foto profissional com fundo de pelúcia rosa, poltrona suspensa de palha (balanço) e uniforme pink com logo dourado
+- Links de fotos: https://www.google.com/maps/place/StudioLuh+-+Sal%C3%A3o+de+beleza/data=!4m7!3m6!1s0x94ce552f6d0c24e7:0xf535314a7f79f7f6!8m2!3d-23.6260313!4d-46.7521632!16s%2Fg%2F11pqbkyxbm!19sChIJ5yQMbS9VzpQR9vd5f0oxNfU https://lh3.googleusercontent.com/grass-cs/AL4_8WgUKo80Sn1A98MP-Z2mF7xGCkcnsU-tJtT_66fqAeJjgBczr0D2n6qz_vWGkHRU0XhnEn7gxh-kVQoRfVRWqe2ZC9kIGls8p5Hu489ZtRI8zupFezcQAfHe3o5gjye59Ao9S7TX=w1200-h1200-k-no https://www.fresha.com/pt/lvp/salao-de-beleza-studioluh-rua-sebastiao-jose-da-costa-PVvDM9
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 4,9)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: Rua Egydio Martins da Costa, 340 - Parque Rebouças, São Paulo - SP, 05756-380. O Google tem botão de WhatsApp (link wa.me) e aponta como site um Instagram que hoje dá "Profile isn't available" (perfil removido ou trocado). A foto do Google mostra a profissional de uniforme pink: NÃO usar o rosto dela nem o nome pessoal no site. Preços não publicados: deixar como exemplo/sob consulta.
+
+## id: gil-burger-hamburgueria-artesanal-jardim-piracuama-campo-limpo
+- Nome: Gil Burger - Hamburgueria Artesanal
+- Ramo: Hamburgueria artesanal, restaurante, açaí e choperia
+- Bairro/cidade: Jardim Piracuama (Campo Limpo), São Paulo - SP
+- O que vende ou faz: Cardápio 2025 publicado no site (PDF): X-Salada R$ 27,99, X-Bacon R$ 31,99, X-Tudo R$ 34,99, X-Duplo Bacon R$ 38,99, X-Ypê R$ 28,99, X-Campo Limpo R$ 27,99, X-Egg R$ 28,99 (pão brioche, burger de costela 120 g, maionese verde); Alfavile Salada (picanha fatiada) R$ 33,99; Paulista Salada (frango) R$ 26,99; especiais Super Burger R$ 40,99, Australian Gold R$ 39,99, White Horto R$ 40,99, Incrível Burger R$ 41,99, Gaspar Duplo R$ 53,99, Cupim Duplo R$ 52,99, Piscininha do Gil R$ 51,99; burgers doces Sweet Burguer e Honey Burguer R$ 51,99; combos com fritas e refri (ex.: Combo Salada R$ 37,99, Combo Super R$ 50,99); também pratos (picanha, contra filé, baião de dois, feijoada), caldos, porções, açaí, sobremesas, sucos, cervejas e drinks
+- Horário: Parcial: segunda fechado; abre terça às 16:00 (Maps mostra "Outros horários" mas não a semana completa); Instagram: música ao vivo de sexta a domingo
+- Nota no Google: 4,8 (número de avaliações não aparece)
+- Cores dominantes: Preto #1A1A1A e amarelo-mostarda #F7C21B (logo e fachada), com madeira rústica #8B6B4A e tijolinho #7A3B2E no cardápio; fachada preta com letreiro iluminado em luz quente
+- Logo/personagem/mascote: Selo redondo preto com borda dourada fina; no centro "GIL" em letras grossas amarelas em que o "I" é um hambúrguer empilhado (pão, carne, queijo) com uma chaminha em cima, e "BURGER" embaixo; em volta, escrito em branco: "HAMBURGUERIA • AÇAÍ • ARTESANAL • CHOPERIA" (no cardápio: "HAMBURGUERIA ARTESANAL • RESTAURANTE • AÇAÍ")
+- Frases e palavras da loja: "BORA GIL"; "O PARAÍSO DOS BURGERS Artesanais"; "MEGA CARDÁPIO: BURGERS | PRATOS | DRINKS | AÇAÍS | PORÇÕES | E MUITO MAIS..."; site: "O lugar perfeito", "Saboreie o melhor lanche artesanal do bairro"; bio: "Ambiente familiar com a melhor culinária e música ao vivo de sexta a domingo"; nomes locais nos lanches: X-Campo Limpo, X-Ypê, White Horto, Gaspar Duplo, Piscininha do Gil
+- Estilo da loja: Rústico-urbano e aconchegante: fachada preta com logo retroiluminado, jardineira de tijolo com plantas, grade preta, interior com luz amarela quente e luminárias de parede; cardápio com fundo de madeira e parede de tijolos; Google descreve "decoração colorida"
+- Links de fotos: https://www.google.com/maps/place/Gil+Burger+-+Hamburgueria+Artesanal+no+Campo+Limpo/data=!4m7!3m6!1s0x94ce53b27970ec41:0xd40bd2cb735c5135!8m2!3d-23.6477534!4d-46.7630027!16s%2Fg%2F11jwysncg3!19sChIJQexwebJTzpQRNVFcc8vSC9Q https://www.instagram.com/gilburgeroficial/ https://gilburgerartesanal.com.br/ https://heyzine.com/flip-book/3dbd943a38.html https://cdnm.heyzine.com/files/uploaded/v3/3dbd943a38ba87a398088f409bd7164d25854861.pdf https://lh3.googleusercontent.com/grass-cs/AL4_8WgR-GtT-QjLknyRYVenDbt_hTuI_bpUTOVqEnA_y3qvd0-FpfL7vKS87Y7pNu8nFVTw4mhW5gYTbZwTfWqM-uGigGTNd3kc6Vx-V4lneUM-IhFgcwupoeNyauE5_1EXM3-aEB9FNxVnr3E=w1200-h1200-k-no
+- Destaques: Avaliações do Google exibidas no site deles: "Lugar aconchegante, com variedades de porções, lanches e um bom atendimento", "Ótimo atendimento, boa música sim e preços justos", "Ambiente familiar", "Os combos de hambúrguer são uma delícia, em especial a maionese da casa", "com som ao vivo", garçons "extremamente simpáticos e atenciosos"
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online pra vocês, com o pedido chegando direto no WhatsApp, sem comissão por pedido. Endereço: R. Gaspar Coqueiro, 26 - Jardim Piracuama, São Paulo - SP, 05763-390. ATENÇÃO: já tem site próprio (gilburgerartesanal.com.br, com cardápio em flipbook PDF e links de iFood e 99Food), Instagram @gilburgeroficial com 13 mil seguidores e 1.587 posts (destaques: BURGERS, SOBREMESAS, LOCAL, DRINKS, PRATOS, MÚSICOS DA CASA, CARDÁPIO, DELIVERY, HORÁRIOS) e "Pedir on-line" no Google; o diferencial a mostrar é o pedido direto no WhatsApp com carrinho, sem comissão. O widget do site diz "EXCELENTE - Com base em 833 avaliações" (Trustindex), mas isso não aparece no Maps. Preços são do PDF "CARDÁPIO GIL BURGUER 2025". O linktr.ee/gilburgeroficial é de OUTRA Gil Burger (Capivari/Piracicaba): não usar. Perfil marcado como "Empresa que acolhe a comunidade LGBTQ+".
+
+## id: mvg-restaurante-auria-jardim-umuarama-campo-limpo
+- Nome: MVG Restaurante Auria
+- Ramo: Restaurante brasileiro (almoço, pratos feitos e lanches)
+- Bairro/cidade: Jardim Umuarama (Campo Limpo), São Paulo - SP
+- O que vende ou faz: Almoço e lanches (bio); pratos vistos: baião de dois com churrasco e salada de maionese, contra filé com arroz, feijão, farofa e fritas, calabresa acebolada com fritas; quadro de pratos numa foto de ago/2023: parmegiana de frango, contra filé, mini contra, milanesa de carne, milanesa de frango, filé de frango, fígado acebolado, calabresa, omelete e bisteca (acompanham arroz, feijão, farofa, fritas ou salada), sucos naturais e de polpa, refrigerantes e porções (batata frita, contra filé, calabresa, frango à passarinho); preços atuais não encontrados (a foto de 2023 mostra pratos entre R$ 17,90 e R$ 28,90)
+- Horário: Segunda-feira 10:00–22:00 (Maps); bio do Instagram: "10h às 22h" (dias da semana não especificados)
+- Nota no Google: 4,9 (número de avaliações não aparece)
+- Cores dominantes: Preto #111111 e dourado #D4A537 (logo do Instagram); faixa da fachada preta com barra laranja-âmbar #F39C12 e marrom #7A4A1E; quadro de cardápio laranja #F28C00 com letras pretas; móveis de madeira #8B5A2B
+- Logo/personagem/mascote: Instagram: círculo preto com moldura dourada ornamentada (arabescos), garfo e colher cruzados em dourado no topo e "MVG" grande em dourado com "RESTAURANTE" numa faixa embaixo; na faixa da fachada: "MVG" em fita marrom com três panelas brancas desenhadas acima e "RESTAURANTE" em letras brancas
+- Frases e palavras da loja: "MVG RESTAURANTE"; "A MELHOR COMIDA DA REGIÃO!" (faixa da fachada); "AURIA"; bio: "Almoço • Lanches", "Campo Limpo SP", "10h às 22h", "Peça pelo WhatsApp"; post: "Nosso baião de dois com churrasco e salada de maionese"
+- Estilo da loja: Simples e popular, comida caseira: porta aberta para a calçada, mesas e cadeiras dobráveis de madeira, paredes claras texturizadas, quadro de cardápio laranja na parede, faixa preta com fotos dos pratos na fachada de pedra bege
+- Links de fotos: https://www.google.com/maps/place/MVG+Restaurante+Auria/data=!4m7!3m6!1s0x94ce536cf55584f9:0x2b5786eb208a1de2!8m2!3d-23.6473342!4d-46.7690943!16s%2Fg%2F11vlhx_t19!19sChIJ-YRV9WxTzpQR4h2KIOuGVys https://www.instagram.com/mvg_restaurante/ https://www.instagram.com/mvg_restaurante/p/Cx3KOcUr2l2/ https://www.instagram.com/mvg_restaurante/p/Cv29jFPvaR-/ https://lh3.googleusercontent.com/grass-cs/AL4_8WiH4Iot6vYotlsEe0iYFEOLJbwpACig-m82qXbv-R871n749fPYWda0-yjJa7f8endBPlQE_y-LqHzx3o4Pnb2FmloD_f7AxTF8stph8FFR8btXl8cUHWNn9E7ZjSgxF2odowQ=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 4,9)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online pra vocês, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Monforte de Lemos, 490 - Jardim Umuarama, São Paulo - SP, 05783-170 (número 490 aparece na fachada). Instagram @mvg_restaurante: 524 seguidores, 22 posts, último post antigo; pede pedidos pelo WhatsApp na bio, sem cardápio digital. Os preços do quadro são de uma foto de 2023: se usar, marcar como exemplo/a confirmar. No Instagram o nome aparece só como "MVG Restaurante". iFood não conferido.
+
+## id: refugio-jardins-jardim-paulista-jardins
+- Nome: Refúgio Jardins
+- Ramo: Restaurante de cozinha brasileira afetiva (brasa, forno e fogão à lenha) com carta de vinhos
+- Bairro/cidade: Jardim Paulista (Jardins), São Paulo - SP
+- O que vende ou faz: Cozinha de sabores do interior com churrasqueira e fogão à lenha, charcutaria artesanal, queijos de pequenos produtores e mais de 140 rótulos de vinho; pratos com preço na imprensa (Estadão, 2024): salada de abobrinha e abóbora cruas R$ 38, vinagrete de lulas na brasa R$ 57, pamonha salgada R$ 47, bife ancho R$ 126, assado de tiras R$ 126, peixe do dia R$ 118, paleta de cordeiro com canjiquinha R$ 116, Malvento (lombo curado) R$ 33, ambrosia com sorvete de laranja R$ 29; Veja SP (checado ago-set/2026): vinagrete de lula R$ 58; Folha (dez/2026): rabanada com calda de doce de leite R$ 8; também pato na brasa, caldinho de siri, Caesar salad, pão de fermentação natural, cremoso de chocolate e menu kids
+- Horário: Segunda a quinta 12h–15h30 e 19h–00h; sexta e sábado 12h–00h; domingo 12h–18h (cardápio digital Live Menu; o Maps confirma segunda 12:00–15:30 e 19:00–00:00)
+- Nota no Google: 4,9 (número de avaliações não aparece)
+- Cores dominantes: Vinho/ameixa #6B4752 com branco (logo), verde-escuro #1F3B2D (mármore e paredes nos posts), madeira natural #8A5A3C, tijolinho aparente #B5785A e luz quente âmbar #E8B062
+- Logo/personagem/mascote: Perfil do Instagram: monograma branco em traço fino dentro de um círculo cor vinho/ameixa com aro branco; nos posts o nome "REFÚGIO" aparece em letras serifadas finas e espaçadas
+- Frases e palavras da loja: "Seu Refúgio preferido em São Paulo." (bio); "Seu almoço pode começar por aqui."; "Seu próximo evento tem um Refúgio."; destaques do Instagram: "Horários", "Evento", "Localização", "Mídia", "Seu Refúgio"
+- Estilo da loja: Rústico-chique tipo casa de fazenda: mesas de madeira, cadeiras de couro escuro, tijolinho aparente, luminárias pendentes de cobre, quadro de galo colorido, prateleiras com vinhos, cozinha com fogo à vista; sala privativa verde-escura com mesa comprida de madeira para eventos
+- Links de fotos: https://www.google.com/maps/place/Ref%C3%BAgio+Jardins+%7C+Restaurante/data=!4m7!3m6!1s0x94ce5927ad2bf511:0x55a31ee29c311e0b!8m2!3d-23.5611201!4d-46.664763!16s%2Fg%2F11vpbs3kp5!19sChIJEfUrrSdZzpQRCx4xnOIeo1U https://www.instagram.com/refugiojardins/ https://beacons.ai/refugiojardins https://livemenu.app/menu/65bd0dc44b869e006c680277 https://vejasp.abril.com.br/estabelecimento/refugio/ https://www.estadao.com.br/paladar/por-ai/restaurante-nos-jardins-tem-cardapio-que-celebra-sabores-do-interior/ https://lh3.googleusercontent.com/grass-cs/AL4_8WiHqCDj5mCC_NR0Dndwckg2AqZndK9RuVbWJ71bTcVvHvagvtkopigqUILT1QP0l9g4IeVnRyaCIeIpqG7EMY79QOlnmsMYQfF-5eJZzVqC-GrwOiPo6R1D4SzXUc8c0qnEhu8PNg=w1200-h1200-k-no
+- Destaques: Imprensa (não avaliações do Google): Estadão chama o ambiente de "acolhedor" e "reconfortante, rústico", com "forno e fogão à lenha e uma bela churrasqueira, tudo à vista"; Boa Forma destaca o pão de fermentação natural ("must-have") e o bife ancho; carta com mais de 140 rótulos
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online pra vocês, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Alameda Franca, 1225 - Jardim Paulista, São Paulo - SP, 01422-001; funciona nos fundos da importadora de vinhos Casa do Porto (salão no subsolo e varanda). ATENÇÃO: NÃO é zona sul e já é um restaurante consolidado: Instagram com 24,4 mil seguidores e 509 posts, matérias na Veja SP, Estadão, Folha e Boa Forma, e JÁ TEM cardápio digital (Live Menu/Tagme, com Main Menu, Kids, Desserts e Drinks) e link de WhatsApp no beacons.ai; a promessa de carrinho e QR code de mesa concorre com o que eles já usam. Preços da imprensa podem estar desatualizados: marcar como exemplo. Veja SP: capacidade 83 lugares, acessível, permite levar vinho (rolha R$ 90).
+
+## id: studio-aleixo-parque-esmeralda
+- Nome: Studio Aleixo
+- Ramo: Salão de beleza unissex
+- Bairro/cidade: Parque Esmeralda, São Paulo - SP
+- O que vende ou faz: Segundo a página do Facebook: tratamento capilar, manicure e pedicure, barba e cabelo, depilação feminina, penteado e make; pela foto do salão também tem esmalteria (parede de esmaltes) e cadeiras de cabeleireiro; preços não encontrados
+- Horário: Parcial: segunda-feira fechado (o restante da semana não aparece no Maps sem login)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Logo: bordô/vinho em degradê #8B0F1E a #4A0610 com dourado-creme #F0D9A8; salão: rosa pink #E0408A (colunas e painéis), poltronas rosa-coral #E8546A, cadeiras nude/salmão #D8A48C, papel de parede cinza com galhos de flor de cerejeira rosa, madeira clara e branco
+- Logo/personagem/mascote: Fundo bordô com degradê radial; no centro uma coroa dourada-creme, um colar de pérolas/pontinhos na horizontal e o nome "Studio Aleixo" em letra cursiva elegante, emoldurado em cima e embaixo por arabescos ornamentais clássicos (estilo vintage/realeza)
+- Frases e palavras da loja: "Studio Aleixo"; Facebook: "Salão de Beleza Unissex", "Tratamento Capilar", "Manicure & Pedicure", "Barba & Cabelo", "Depilação Feminina", "Penteado", "Make"; slogan não encontrado
+- Estilo da loja: Feminino, romântico e colorido, de bairro: papel de parede de tijolinho cinza com flores de cerejeira, detalhes pink, parede de madeira com prateleiras de esmaltes, poltronas rosa com mantinhas brancas, bancada de vidro preto com espelhos e luz de trilho; logo com ar clássico/luxo
+- Links de fotos: https://www.google.com/maps/place/STUDIO+ALEIXO/data=!4m7!3m6!1s0x94ce55f4d75437db:0x9921b3a0e8d8c2f!8m2!3d-23.6212947!4d-46.7612509!16s%2Fg%2F11h582xlxc!19sChIJ2zdU1_RVzpQRL4yNDjobkgk https://www.facebook.com/Studioaleixo2019/ https://lh3.googleusercontent.com/grass-cs/AL4_8WiqcWwQhUVlCwk4bcu40MoQ3U3hhdgiV1YqMikfciNfuxRvHAn0wEmDg6y9dSykb1pgq2iHzr92bJD_E6BFco_Jqxw67oac0bDfhcghWtFsluqZS9PGFCddXaze-V9Mt6hbrvPxzNk6SLt5=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 5,0)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Prof. Joaquim Onofre de Araújo, 124 - Parque Esmeralda, São Paulo - SP, 05784-140. Sem Instagram encontrado; o site no Google é a página do Facebook (224 seguidores, "47 were here", criada por volta de 2019). Perfil do Google NÃO reivindicado (aparece "Reivindicar esta empresa"). Preços não publicados: marcar como exemplo/sob consulta. Por ser unissex, incluir serviços masculinos (barba e cabelo).
+
+## id: carla-maria-especialista-em-beleza-jardim-mitsutani
+- Nome: Carla Maria especialista em beleza
+- Ramo: Salão de beleza / estética (sobrancelhas e beleza)
+- Bairro/cidade: Jardim Mitsutani, São Paulo - SP
+- O que vende ou faz: A foto do Google mostra trabalho de sobrancelha (sobrancelha preenchida e desenhada, estilo design/micropigmentação, o tipo exato não é informado); a listagem automática do Fresha cita tratamento facial, tratamento facial para acne, microdermoabrasão e maquiagem (não confirmado pela profissional); preços não encontrados
+- Horário: Segunda fechado; terça a sábado 10:00–18:00; domingo fechado (listagem pública do Fresha; o Google confirma segunda fechado)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Logo em preto #111111 sobre fundo claro (marca d'água minimalista); tons de pele/nude #D9A88A nas fotos; não há foto da fachada
+- Logo/personagem/mascote: Selo redondo de linha preta fina: em cima o nome da marca (o mesmo do campo Nome, sem o "especialista em beleza") em letras maiúsculas espaçadas, embaixo "ESPECIALISTA EM BELEZA"; no centro as iniciais "cm" em letra cursiva de traço único e, logo abaixo, o desenho de uma sobrancelha
+- Frases e palavras da loja: O nome da marca (campo Nome) e "Especialista em beleza" no logo; Google: "Se identifica como uma empresa de empreendedoras"; slogan não encontrado
+- Estilo da loja: Minimalista e elegante (logo preto em linha fina); ambiente físico não encontrado
+- Links de fotos: https://www.google.com/maps/place/Carla+Maria+especialista+em+beleza/data=!4m7!3m6!1s0x94ce5384f183dfbd:0x8c4e0fd09e0abbd9!8m2!3d-23.6442858!4d-46.7800232!16s%2Fg%2F11j7x9gylm!19sChIJvd-D8YRTzpQR2bsKntAPTow https://www.fresha.com/pt/lvp/carla-maria-especialista-em-beleza-rua-vitoriano-de-oliveira-A80j3E https://lh3.googleusercontent.com/grass-cs/AL4_8WhFXxyu-0irScsFUyPucxKoj0iIBNnO3saXpqi68yxNTk9bgWd6MAEl5kUc1vWGgx66hVdsRlPpJp3bzisMKr9inC3u7ThELgohD7NS0gIKi5YDd_m8T5OODwelkzVKTcXDx4pK=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 5,0)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Vitoriano de Oliveira, 33 - Jardim Mitsutani, São Paulo - SP, 05791-280. Sem Instagram, sem site e sem link de WhatsApp encontrados. O nome da marca é o nome da profissional: usar só como nome da marca, sem falar dela em primeira pessoa. Serviço principal visível nas fotos: sobrancelhas; serviços do Fresha são automáticos, então tratar como possíveis. Preços: exemplo/sob consulta.
+
+## id: studio-thais-versignassi-sobrancelhas-jardim-mitsutani
+- Nome: Studio Thais Versignassi Sobrancelhas
+- Ramo: Estúdio de sobrancelhas e cílios
+- Bairro/cidade: Jardim Mitsutani, São Paulo - SP
+- O que vende ou faz: Design de sobrancelhas (foto do Google: sobrancelha cheia com fios penteados para cima, efeito laminação/brow lamination); a listagem automática do Fresha cita modelagem e coloração de sobrancelhas, extensão de cílios e lash lifting (não confirmado pelo estúdio); preços não encontrados
+- Horário: Segunda a sexta 08:00–18:00; sábado 07:00–17:00; domingo fechado (listagem pública do Fresha; o Google confirma segunda 08:00–18:00)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (só uma foto de sobrancelha em close; tons de pele/nude #C99A7A e castanho escuro #2B1E1A); sem logo ou fachada
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: Só o nome da marca (campo Nome); Google: "Se identifica como uma empresa de empreendedoras"; slogan não encontrado
+- Estilo da loja: não encontrado (só foto de resultado em close, bem feita e iluminada)
+- Links de fotos: https://www.google.com/maps/place/Studio+Thais+Versignassi+Sobrancelhas/data=!4m7!3m6!1s0x94ce53a9a556b0df:0x13574f6bf444432c!8m2!3d-23.6487901!4d-46.784874!16s%2Fg%2F11qh96hvph!19sChIJ37BWpalTzpQRLENE9GtPVxM https://www.fresha.com/pt/lvp/studio-thais-versignassi-sobrancelhas-rua-koto-mitsutani-D7Rk00 https://lh3.googleusercontent.com/grass-cs/AL4_8Wj6_Or67jdj-X1BM-wwKzYlRNOU5dmyNwzp5inXlGiOtxVJUxOp2UR2ZH2K3JUm2RpKceUYJjFZEq6UtGbaGXWfCIHIcz1EhlfldFCtoax9UOeSfdyXmoL4Sqs7Xrs2JHz06mwm70jBNN1q=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 5,0)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Koto Mitsutani, 534 - Jardim Mitsutani, São Paulo - SP, 05791-250. Sem Instagram encontrado e sem link de WhatsApp no Google; o Fresha aponta um antigo site do Google (negocio.site), serviço que o Google já desativou. O nome da marca contém o nome da profissional: usar só como nome da marca. Sem cores próprias: sugerir paleta neutra/nude coerente com sobrancelhas. Preços: exemplo/sob consulta.
+
+## id: lumine-lash-brow-vila-prel-campo-limpo
+- Nome: Lumine Lash & Brow
+- Ramo: Centro estético (cílios e sobrancelhas)
+- Bairro/cidade: Vila Prel (Campo Limpo), São Paulo - SP
+- O que vende ou faz: Pelo nome: cílios (lash) e sobrancelhas (brow); serviços detalhados e preços não encontrados
+- Horário: Parcial: segunda-feira fechado (o restante da semana não aparece no Maps sem login)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Tons neutros e quentes da foto do Google: branco/off-white #F4F1EC (blusas e luminárias), marrom-caramelo #7A4B32 (saia e calça de couro do uniforme), bege-greige #CFC6B8 (paredes), mármore branco com veios cinza #E6E3DF
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "Lumine Lash & Brow"; Google: "Se identifica como uma empresa de empreendedoras"; slogan não encontrado
+- Estilo da loja: Moderno, clean e sofisticado: balcão de mármore branco, paredes bege, luminárias pendentes brancas em formato de cúpula, piso claro e sofá cinza ao fundo; a dupla de profissionais usa blusas claras e peças marrom-couro
+- Links de fotos: https://www.google.com/maps/place/Lumine+Lash+%26+Brow/data=!4m7!3m6!1s0x94ce53a6449a8a6b:0xde30bc7683b0c672!8m2!3d-23.633834!4d-46.7702704!16s%2Fg%2F11yd0w4m9j!19sChIJa4qaRKZTzpQRcsawg3a8MN4 https://lh3.googleusercontent.com/grass-cs/AL4_8WjSYAk_U0cPDFNeKwOL2dNlhmh4PAybpSYiPPqwQzvJf97AlM1-GuTSs69smJvy4u6X_LkVbdskDWqyBtE1U4yfGcWEOLRVnYe_1vgdpqWkTFWydDRB-GpaW5A8xT-hGjDiI29goc324Qg=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 5,0)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: Estr. do Campo Limpo, 2776 - Vila Prel, São Paulo - SP, 05777-000. Sem Instagram, site ou WhatsApp encontrados (existe CNPJ "LUMINE LASH & BROW LTDA"). A foto do Google é das duas profissionais (provavelmente sócias): NÃO usar os rostos. Serviços sugeridos pelo nome (extensão de cílios, design de sobrancelhas, lash lifting, brow lamination) devem ficar como exemplo, sem preço inventado.
+
+## id: espaco-dellas-parque-reboucas
+- Nome: Espaço Dellas
+- Ramo: Salão de beleza
+- Bairro/cidade: Parque Rebouças, São Paulo - SP
+- O que vende ou faz: Cabelo: a foto do Google mostra resultado de cabelo liso, alinhado e brilhante (escova/alisamento, tipo não informado); outros serviços e preços não encontrados
+- Horário: Parcial: segunda-feira 09:00–19:00 (o restante da semana não aparece no Maps sem login)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Parede rosa-chiclete #F2B8D9 e capa de pelúcia creme #F1E6C8 vistas na foto; logo não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "Espaço Dellas"; Google: "Empresa que acolhe a comunidade LGBTQ+"; slogan não encontrado
+- Estilo da loja: Feminino e simples: parede rosa, espelho de moldura branca, capa felpuda creme
+- Links de fotos: https://www.google.com/maps/place/Espa%C3%A7o+Dellas/data=!4m7!3m6!1s0x94ce536931ba55af:0x2dbfdfe59cb1bb79!8m2!3d-23.6259909!4d-46.7502828!16s%2Fg%2F11w1rhf01y!19sChIJr1W6MWlTzpQRebuxnOXfvy0 https://lh3.googleusercontent.com/grass-cs/AL4_8WhFYNv_JFIIbaJm5S4UJbffJ7sT9L1mWyHrCVwhrzkhVCOKXOjMccj_InSm-LIUj3qFpmOmJIgbGrvGiru0ClIamQGtu0HwJgIaMe6a092tqp3eHzM2Ig9SV-1Zx6Pho2dwqcznGQ=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 5,0)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Castanho Mirim, 157 - Parque Rebouças, São Paulo - SP, 05735-050; o Google diz "Localizado em: Supermercados Rod & Raf" (fica no mesmo endereço/prédio do supermercado, bom ponto de referência). Sem Instagram, site ou WhatsApp encontrados. Existe uma empresa "ESPACO DELLAS STUDIO DE BELEZA LTDA" na Receita, sem confirmação de que é a mesma. Preços: exemplo/sob consulta.
+
+## id: kah-studio-beauty-jardim-olinda
+- Nome: Káh Studio Beauty
+- Ramo: Estúdio de cílios e sobrancelhas (lash designer)
+- Bairro/cidade: Jardim Olinda, São Paulo - SP
+- O que vende ou faz: Escrito na vitrine: "Design de sobrancelha", "Extensão de cílios", "Brow lamination" e "Design com henna"; no Instagram: extensão de cílios volume (fios bem pretos e cheios) e design de sobrancelhas personalizado; preços não encontrados
+- Horário: Parcial: segunda-feira 08:00–19:00 (o restante da semana não aparece no Maps sem login)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Rosa antigo/rosé #C98FA0 (faixa e adesivos redondos da vitrine), branco #FFFFFF (letras e paredes internas), cinza-grafite #4A4A4A (toldo), flores pink #E85A9B na decoração, preto (maca) e fachada terracota-rosada #B07A6A
+- Logo/personagem/mascote: Na faixa: "Káah" em letra cursiva branca grande com "Studio" em cursiva fina, "LASH DESIGNER" embaixo, ramo de folhas desenhado em linha branca à esquerda e fotos de olhos com cílios em círculos à direita; no toldo: "Kaàh" em cursiva branca enorme; Instagram usa foto da profissional (não é logo)
+- Frases e palavras da loja: "Káah Studio – LASH DESIGNER" (faixa); "Kaáh Studio Beauty" (toldo); bio: "Especialistas em Cílios e Designer Personalizado", "Mais que Cílios e Sobrancelhas um olhar único!", "Agendamento & informações"; adesivos: "DESIGN DE SOBRANCELHA", "EXTENSÃO DE CÍLIOS", "BROW LAMINATION", "DESIGN COM HENNA"
+- Estilo da loja: Pequeno estúdio de porta de vidro, delicado e feminino: faixa rosé, toldo cinza, sala branca com maca preta, gaveteiro branco, difusor de aromas e guirlanda de flores pink na parede
+- Links de fotos: https://www.google.com/maps/place/K%C3%A1h+Studio+Beauty/data=!4m7!3m6!1s0x94ce53002d7c3c61:0xc8d2a506ddf9552f!8m2!3d-23.631338!4d-46.7533338!16s%2Fg%2F11nqy80766!19sChIJYTx8LQBTzpQRL1X53Qal0sg https://www.instagram.com/kah_studiobeauty/ https://lh3.googleusercontent.com/grass-cs/AL4_8WgPTwdBWSPcHShMZXDnqFytJKgP1Hn5st7rZ4nT1ZG1ljCfbmZGrl-mY3oR34hKbWI90QxPgqBB78CdlrayKzmUoH0tLCcXBo6bb3X4eNAAVHx0nGOamu1_QoCL3VlrdBNw0gqTwkwtqGTH=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 5,0)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Chimarrão, 201 - Jardim Olinda, São Paulo - SP, 05766-360 (mesma rua da Barbearia rr). Instagram @kah_studiobeauty: 176 seguidores, 36 posts, link de WhatsApp na bio; o nome de exibição no Instagram usa o nome pessoal da profissional (não usar). A grafia do nome varia (Káh / Káah / Kaàh / Kaáh): usar "Káh Studio Beauty" como no Google. Apesar da categoria "Salão de Beleza" no Google, o foco é cílios e sobrancelhas. Preços: exemplo/sob consulta.
+
+## id: silvana-silva-cabeleireira-jardim-olinda
+- Nome: Silvana Silva Cabeleireira
+- Ramo: Cabeleireira
+- Bairro/cidade: Jardim Olinda, São Paulo - SP
+- O que vende ou faz: Serviços de cabeleireira (categoria do Google); serviços específicos e preços não encontrados
+- Horário: Parcial: segunda-feira 07:00–20:00 (o restante da semana não aparece no Maps sem login)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (sem fotos no Google, sem Instagram ou Facebook)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: Só o nome da marca (campo Nome); nada mais encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: https://www.google.com/maps/place/Silvana+Silva+Cabeleireira/data=!4m7!3m6!1s0x94ce53e7fd53cd01:0x25be458c6efa1929!8m2!3d-23.6284843!4d-46.7557658!16s%2Fg%2F11wq8_gll5!19sChIJAc1T_edTzpQRKRn6boxFviU
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 5,0)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Ituna, 76 - Jardim Olinda, São Paulo - SP, 05765-240. Quase nenhuma informação: perfil do Google NÃO reivindicado ("Reivindicar esta empresa"), sem fotos, sem Instagram, site ou WhatsApp. Atende cedo (abre 07:00 na segunda). O nome da marca é o nome da profissional: usar só como nome da marca. Usar serviços genéricos de cabeleireira (corte, escova, coloração, hidratação, progressiva) como exemplo, sem preços inventados, e paleta neutra.
+
+## id: studio-fernanda-cardoso-jardim-macedonia-capao-redondo
+- Nome: Studio Fernanda Cardoso
+- Ramo: Cabeleireira
+- Bairro/cidade: Jardim Macedônia (Capão Redondo), São Paulo - SP
+- O que vende ou faz: Cabelo: a foto do Google mostra resultado de cabelo cacheado definido, com cachos médios e reflexos acobreados (tipo do serviço não informado); serviços e preços não encontrados
+- Horário: Segunda-feira aparece como "Atendimento 24 horas" no Google (provavelmente atendimento com hora marcada; o restante da semana não aparece)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Parede azul-turquesa #1EC8D2 vista na foto do salão; logo não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: Só o nome da marca (campo Nome); nada mais encontrado
+- Estilo da loja: Simples, de bairro, com parede turquesa vibrante (só uma foto de resultado)
+- Links de fotos: https://www.google.com/maps/place/Studio+Fernanda+Cardoso/data=!4m7!3m6!1s0x94ce531db3a73523:0xc6f28f508e0a39a4!8m2!3d-23.6517174!4d-46.7874984!16s%2Fg%2F11yrt906by!19sChIJIzWnsx1TzpQRpDkKjlCP8sY https://lh3.googleusercontent.com/grass-cs/AL4_8WjXKpQ7TJhJY0Wq5keWRO17Ss1KqVi8R2NFWA06vcOUGuGZbDATpVqRlZyBWaKqj0kvw7v24071X31-M-Ya_ZOaNR71cQV7U7U1t1DV-oN6iamJdCzZrt5FYV8c5rdua8GKX2vR6fORzvQ9=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 5,0)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Serra do Pilar - Jardim Macedônia, São Paulo - SP, 05894-420 (sem número no Google). Sem Instagram, site ou WhatsApp encontrados. O nome da marca é o nome da profissional: usar só como nome da marca. A foto sugere especialidade em cachos: dá para destacar cabelos cacheados, mas sem afirmar técnica nem preço.
+
+## id: estudio-cris-cabelos-fashion-jardim-macedonia-capao-redondo
+- Nome: Estúdio Cris Cabelos Fashion
+- Ramo: Cabeleireira e manicure
+- Bairro/cidade: Jardim Macedônia (Capão Redondo), São Paulo - SP
+- O que vende ou faz: Cabelo (categoria Cabeleireiro; a listagem automática do Fresha cita coloração capilar) e unhas: a foto do Google mostra esmaltação em vermelho-alaranjado com uma unha cobre metalizada; preços não encontrados
+- Horário: Segunda, terça, quinta e sexta 09:00–18:00; quarta fechado; sábado 08:00–18:00; domingo fechado (listagem pública do Fresha; o Google confirma segunda 09:00–18:00)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado para a marca; na foto: esmalte vermelho-alaranjado #E0401A e cobre metálico #B5461E sobre tecido vermelho
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: Só o nome da marca (campo Nome; destaque para "Cabelos Fashion"); Google: "Se identifica como uma empresa de empreendedoras"; slogan não encontrado
+- Estilo da loja: não encontrado (só uma foto de unhas)
+- Links de fotos: https://www.google.com/maps/place/Est%C3%BAdio+Cris+Cabelos+Fashion/data=!4m7!3m6!1s0x94ce530c8b5ac251:0xd6bf2874df1c04a0!8m2!3d-23.6530051!4d-46.7914358!16s%2Fg%2F11fmxzzjwr!19sChIJUcJaiwxTzpQRoAQc33Qov9Y https://www.fresha.com/pt/lvp/estudio-cris-cabelos-fashion-rua-jose-botelho-carvalho-8J2Gr3 https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7RCrYXQDmk7N7V8DkcguP-CmHCrCqR-U2KhM5TByl5fHf7_sXfNK9kc3Q2DDUBfMO6DgsVikBMwJ2TJHo087d0X5I9H9i-4cwfM5eWyVN2hoiu7nciVuEiQEzyRmUIEEefUmtFBydzwSU=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 5,0)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. José Botelho Carvalho, 124 - Jardim Macedônia, São Paulo - SP, 05894-340. Sem Instagram, WhatsApp ou site ativo (o Fresha aponta um antigo site do Google, negocio.site, serviço já desativado). Atenção: fecha às quartas. Preços: exemplo/sob consulta; paleta livre (sugestão: tons quentes vermelho/cobre como na foto).
+
+## id: salao-de-beleza-fio-a-fio-jardim-macedonia-capao-redondo
+- Nome: Salão de beleza fio a fio
+- Ramo: Salão de beleza
+- Bairro/cidade: Jardim Macedônia (Capão Redondo), São Paulo - SP
+- O que vende ou faz: Serviços de salão de beleza (categoria do Google); serviços específicos e preços não encontrados
+- Horário: Parcial: segunda-feira fechado (o restante da semana não aparece no Maps sem login)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (sem fotos no Google, sem Instagram ou Facebook)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: Só o nome "Salão de beleza fio a fio"; nada mais encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: https://www.google.com/maps/place/Sal%C3%A3o+de+beleza+fio+a+fio/data=!4m7!3m6!1s0x94ce53773dd69d63:0x3b6bfc13293a3ec!8m2!3d-23.6512337!4d-46.7902903!16s%2Fg%2F11hcfncmf4!19sChIJY53WPXdTzpQR7KOTMsG_tgM
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 5,0)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Louis Carrand, 26 - Jardim Macedônia, São Paulo - SP, 05894-360. Quase nenhuma informação: perfil do Google NÃO reivindicado, sem fotos, sem Instagram, site ou WhatsApp. O nome "fio a fio" pode ser explorado no visual (fios de cabelo), mas sem inventar especialidade. Usar serviços genéricos de salão como exemplo, sem preços inventados.
+
+## id: studio-lumi-parque-regina
+- Nome: Studio Lumi
+- Ramo: Salão de beleza (cabelo)
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: Cabelo: a foto do Google mostra cabelo castanho longo com mechas/iluminado caramelo e pontas modeladas em cachos largos (escova modelada); serviços detalhados e preços não encontrados
+- Horário: Parcial: segunda-feira fechado (o restante da semana não aparece no Maps sem login)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Dourado #C9A96E e preto #1A1A1A (logo na parede) sobre parede off-white #F3EEE8; detalhes dourados e vidro na decoração
+- Logo/personagem/mascote: Logo na parede em letras de acrílico: monograma "S" dourado grande dentro de um arco circular dourado fino, abaixo "ST..." pequeno com traço e "LUMI" em letras pretas serifadas grandes (o cabelo da cliente cobre parte do logo na foto)
+- Frases e palavras da loja: "Studio Lumi" (no Google o nome vem seguido de "Por" + o nome pessoal da profissional); slogan não encontrado
+- Estilo da loja: Moderno, elegante e clean: parede clara com logo em acrílico preto e dourado, bandeja espelhada dourada, pote de vidro decorativo
+- Links de fotos: https://www.google.com/maps/place/Studio+Lumi+%7C+Por+Bianca+Rocha/data=!4m7!3m6!1s0x94ce536d2e038535:0xa663c34c5c3d5a4b!8m2!3d-23.6330007!4d-46.7504425!16s%2Fg%2F11zd94bn2s!19sChIJNYUDLm1TzpQRS1o9XEzDY6Y https://lh3.googleusercontent.com/grass-cs/AL4_8WgKXFdw5deO3ucgzvZxrEOOZncDeTvUhtNSXP_OpuFpzoljeoe7oKnIESeXeMHxE--y58VMa7VqqH517e2MIKMt7NqS4Lh8VcyVap4HnWYZIyJ8u35DRsxNAbw2qazGY8uug5jWj9YHB1DQ=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 5,0)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Cauaxi, 132 - Parque Regina, São Paulo - SP, 05774-240. No Google o nome completo traz "Studio Lumi | Por" + o nome pessoal da profissional: no site usar só "Studio Lumi". Sem Instagram, site ou WhatsApp encontrados. Perfil novo no Google. Paleta sugerida pelo logo: off-white, preto e dourado. Preços: exemplo/sob consulta.
+
+## id: studio-mah-morais-parque-regina
+- Nome: Studio Mah Morais
+- Ramo: Salão de beleza (unhas/manicure)
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: Unhas: a foto do Google mostra esmaltação vinho com unhas de glitter rosé e unhas brancas com arte floral (flor roxa com folhas verdes) e strass; a listagem automática do Fresha cita depilação com linha (não confirmado); preços não encontrados
+- Horário: Segunda fechado; terça a sábado 09:00–19:00; domingo fechado (listagem pública do Fresha; o Google confirma segunda fechado)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado para a marca; na foto: vinho/bordô #8B1C3D, glitter rosé #C76B8A, branco #FFFFFF, detalhes pink #E0457B e dourado #C9A227 (apoio de mão em forma de diamante)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: Só o nome da marca (campo Nome); nada mais encontrado
+- Estilo da loja: não encontrado (só foto de unhas sobre toalha branca, com apoio de mão dourado em formato de diamante e objetos pink ao fundo)
+- Links de fotos: https://www.google.com/maps/place/Studio+Mah+Morais/data=!4m7!3m6!1s0x94ce53f8bc8ca127:0xc0a2d87d559ce76a!8m2!3d-23.6323585!4d-46.7496109!16s%2Fg%2F11j58wcpj4!19sChIJJ6GMvPhTzpQRauecVX3YosA https://www.fresha.com/pt/lvp/studio-mah-morais-rua-catauara-xZP4GY https://lh3.googleusercontent.com/grass-cs/AL4_8Whk-lm9XekNsfLKBkieHIGDOu4OvVOU4CST-n8_jpUJGtdcVFjHPPlQp4-Hv7UJ5Nqj1L8BL2mwLpNMQdHdRdOdn8vQeVNA9QV8ce239vtAUL7Ju1jSbMAMuWXXMOq8lhNwZWWL=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 5,0)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Catauara, 2 - Parque Regina, São Paulo - SP, 05774-220. Sem Instagram, site ou WhatsApp encontrados. O nome da marca contém o nome da profissional: usar só como nome da marca. Fresha lista como manicure em Campo Limpo. Foco visual: nail art (unhas decoradas). Preços: exemplo/sob consulta.
+
+## id: cinthia-hair-studio-parque-regina
+- Nome: Cinthia hair studio
+- Ramo: Salão de beleza (cabelo)
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: Cabelo: a foto do Google é um antes e depois de cabelo castanho escuro muito liso, alinhado e brilhante (alisamento/progressiva, técnica não informada); preços não encontrados
+- Horário: Parcial: segunda-feira 09:00–22:00 (o restante da semana não aparece no Maps sem login)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Do salão na foto: ripado de madeira com luz quente âmbar #C8823A, verde de samambaias #4E8A3A, orquídeas brancas, prateleiras pretas; moldura verde-sálvia acinzentado #9DA59C no post; logo não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: Só o nome da marca (campo Nome); nada mais encontrado
+- Estilo da loja: Aconchegante e moderno: painel ripado de madeira com iluminação quente, samambaias penduradas, orquídeas brancas, espelho grande e nichos pretos
+- Links de fotos: https://www.google.com/maps/place/Cinthia+hair+studio/data=!4m7!3m6!1s0x94ce539ae9fa0a4f:0xfee8e6a6156dabd1!8m2!3d-23.6340658!4d-46.7537567!16s%2Fg%2F11ykhdlxzf!19sChIJTwr66ZpTzpQR0attFabm6P4 https://lh3.googleusercontent.com/grass-cs/AL4_8WjlZA8O4BwfjlP0u5p5zJ_AmmpAqN3VgDY3xQhU5Y-HMEgVVwwkbzRjMICcZhbCS08U1TJlwFWLDtv4D_BDEX5kMTBylUkBXYhL8gEw4Z5aBNPbHOkcqXWBT79HJmspJjoCUeJ7VosIGDyi=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 5,0)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Geraldo Cubas Ferreira, 6B - Parque Regina, São Paulo - SP, 05773-050. Sem Instagram, site ou WhatsApp encontrados; perfil novo no Google. Atende até 22:00 na segunda. Destaque visual: cabelos lisos e alinhados (antes e depois). O nome da marca contém o nome da profissional: usar só como nome da marca. Preços: exemplo/sob consulta.
+
+## id: studio-thay-up-jardim-maria-sampaio-campo-limpo
+- Nome: Studio Thay Up
+- Ramo: Salão de beleza (cílios)
+- Bairro/cidade: Jardim Maria Sampaio (Campo Limpo), São Paulo - SP
+- O que vende ou faz: A foto do Google mostra extensão de cílios em volume (fios pretos cheios e curvados) com sobrancelha desenhada; outros serviços e preços não encontrados
+- Horário: Segunda-feira aparece como "Atendimento 24 horas" no Google (provavelmente com hora marcada; o restante da semana não aparece)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (só foto em close de cílios: preto #111111 e tons de pele #D2A07E)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "Studio Thay Up"; Google: "Empresa que acolhe a comunidade LGBTQ+"; slogan não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: https://www.google.com/maps/place/Studio+Thay+Up/data=!4m7!3m6!1s0x94ce535117bb8995:0xd38b3e144a25912a!8m2!3d-23.6402135!4d-46.7836933!16s%2Fg%2F11ysc031cl!19sChIJlYm7F1FTzpQRKpElShQ-i9M https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5VXaXC6eNAktoA3YElu0Gba9j-Uv-RGVDkrR30EPZCChTt3qcUrJayZLEes231ACHzNxvfy9emyv0LX5tx8C7-Lhg3vI9tlWLvFYH7RApwc0Jgm1RQjFo1ZFo5NVAn7zoMHChqJiV16eB=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; só a nota 5,0)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Dr. Dib Gebara, 209 - Jardim Maria Sampaio, São Paulo - SP, 05790-230. Sem Instagram, site ou WhatsApp encontrados; perfil novo no Google. Apesar da categoria "Salão de Beleza", a única foto é de extensão de cílios: destacar cílios e sobrancelhas sem inventar técnicas nem preços.
+
+## id: studio-kerolin-hipolito-jardim-maria-sampaio-campo-limpo
+- Nome: Studio Kerolin Hipólito
+- Ramo: Estética facial e corporal, sobrancelhas, unhas e cabelo
+- Bairro/cidade: Jardim Maria Sampaio (Campo Limpo), São Paulo - SP
+- O que vende ou faz: Segundo a página do Facebook ("Kerolin Estética"): estética corporal e facial, drenagem linfática, massagem modeladora, massagem relaxante, limpeza de pele, epilação na cera, design de sobrancelha, manicure e pedicure e cabelo; preços não encontrados
+- Horário: Parcial: segunda fechado; abre terça às 09:00 (Maps mostra "Outros horários" mas não a semana completa)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Parede lilás-rosado #E6C9DA, nichos e prateleiras amarelo-gema #F2C51C, branco (móveis e parede de tijolinho pintada), creme envelhecido #E8D9B5 (cadeira antiga), cortina rendada bege-dourado; foto de perfil em fundo lilás com blazer branco
+- Logo/personagem/mascote: não encontrado (o Facebook usa foto da profissional como perfil)
+- Frases e palavras da loja: Facebook: "Corporal e Facial", "•Drenagem Linfática•Modeladora•Massagem Relaxante•Limpeza de pele•Epilação na cera•Design de sobrancelha•Manicure&Pedicure•Cabelo"; post: "Desgn de sobrancelha"; Google: "Empresa que acolhe a comunidade LGBTQ+" e "Se identifica como uma empresa de empreendedoras"
+- Estilo da loja: Simples, colorido e acolhedor, de bairro: parede lilás, nichos amarelos, cadeira de barbeiro antiga creme restaurada, ring light, parede de tijolinho branco, cortina de renda, prateleira de esmaltes e balcão branco com placas de QR code (WhatsApp, Pix, Instagram)
+- Links de fotos: https://www.google.com/maps/place/Studio+Kerolin+Hip%C3%B3lito/data=!4m7!3m6!1s0x94ce53b5da8c1b03:0x67ee6821fd85fe0f!8m2!3d-23.6400759!4d-46.785235!16s%2Fg%2F11y8lqsw7y!19sChIJAxuM2rVTzpQRD_6F_SFo7mc https://www.facebook.com/people/Kerolin-Est%C3%A9tica/61569036516076/ https://lh3.googleusercontent.com/grass-cs/AL4_8WgLlxdGFZTMJVvKF6Hhbdo7I20iaKVeauJ8Jb0vz-s5bRhakdLaiyCPCk0szExcff6w6i44nBFBQh44W4uLxlypJ8marv2icvWxoA7cv35aXiTKStVgEcmVpskRM3uEDQZc3Sq_Ugx8rA8=w1200-h1200-k-no
+- Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; o Facebook ainda não tem avaliações)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Dr. Antônio Barbosa da Cunha, 178 - Jardim Maria Sampaio, São Paulo - SP, 05790-210. Facebook "Kerolin Estética" com 71 seguidores (cita Instagram, mas os perfis não abriram). O nome da marca contém o nome da profissional: usar só como nome da marca, sem foto dela. Na categoria do Google é "Esteticista". Preços: exemplo/sob consulta.
