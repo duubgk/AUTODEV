@@ -324,3 +324,323 @@ Quando o site estiver no ar, o Duet escreve o id e o link no prontos.md (ou ERRO
 - Destaques: não encontrado (o Google Maps sem login não mostra o texto das avaliações)
 - Seções: início, serviços (cílios, unhas, sobrancelhas), sobre, galeria, cuidados e manutenção, avaliações, localização, contato
 - Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço no Google sem número: Estrada Pirajussara-Valo Velho - Jardim Mitsutani, São Paulo - SP, 05791-220. Instagram @guid_lash (451 seguidores, 563 posts, muito ativo) sem link na bio; sem site nem agendamento online; Google sem link de WhatsApp. A marca no Instagram é "Guid Lash"; o nome no Google contém o nome da profissional, por isso o campo dono ficou vazio.
+
+## id: studio-beauty-n-g-parque-reboucas
+- Nome: Studio Beauty N.G
+- Ramo: Salão de beleza (design de sobrancelhas)
+- Bairro/cidade: Parque Rebouças, São Paulo - SP
+- O que vende ou faz: Salão de beleza; a única foto publicada no Google é de um 'Design com Aplicação de Henna' (sobrancelha). Outros serviços e preços: não encontrado.
+- Horário: Parcial: segunda-feira fechado; o Google mostrou 'Abre ter. às 09:00'. Restante da semana não encontrado.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (sem logo nem fachada nas fotos; a única foto tem fundo escuro e toques de rosa-claro #F2D3DA)
+- Logo/personagem/mascote: não encontrado (o ícone do perfil no Google é um círculo pequeno rosa-claro, ilegível)
+- Frases e palavras da loja: Categoria no Google: 'Salão de Beleza'; legenda da foto publicada pela própria loja: 'Design com Aplicação de Henna'.
+- Estilo da loja: não encontrado (não há fotos do espaço)
+- Links de fotos: https://www.google.com/maps/place/Studio+Beauty+N.G/data=!4m7!3m6!1s0x94ce531b503528f5:0xd1049f176e4c8643!8m2!3d-23.6271163!4d-46.7501121!16s%2Fg%2F11mwkwp_3n!19sChIJ9Sg1UBtTzpQRQ4ZMbhefBNE https://www.instagram.com/studiobeauty_ng https://lh3.googleusercontent.com/grass-cs/AL4_8WjUEP09jvXmjNwXAThxJGZshZGaOqsFHzyOGmvEmJby6TIwWKIv_QY0kKw-9CkerRORhy_uOQSKCucg5RQuzpUD25Eyihw3oSLoYg2Q61NAk7xamG-gLkzngnhhlkuKxxktkj2c=w900
+- Destaques: não encontrado (avaliações não aparecem sem login no Google); só a nota 5,0
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Clodoaldo Pedroso, 89 - Parque Rebouças, São Paulo - SP, 05735-110. O Google tem link de WhatsApp e de Instagram (@studiobeauty_ng), mas o perfil do Instagram aparece como 'indisponível' (removido ou renomeado). O número do link de WhatsApp no Google é diferente do telefone listado no Google: conferir qual usar no botão. Sem site e sem preços publicados: usar 'consulte valores' em vez de inventar preços.
+
+## id: paloma-manoela-nail-designer-jardim-olinda
+- Nome: Paloma Manoela Nail Designer
+- Ramo: Nail designer / manicure (unhas em gel, tradicional e nail art)
+- Bairro/cidade: Jardim Olinda, São Paulo - SP
+- O que vende ou faz: Unhas em gel, unhas tradicionais e nail art (bio do Instagram). Fotos mostram: francesinha branca sobre nude leitoso com detalhe em moldura dourada, unhas amendoadas prateadas/cromadas, nail art estampa animal marrom/caramelo com linhas douradas. Preços: não publicados (a página de agendamento diz 'Nenhum preço disponível no momento').
+- Horário: não encontrado (Google sem horário; agendamento pela página online da profissional)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: nude/pêssego #DDB397 (capas dos destaques do Instagram, com aro branco), off-white #F5F0EB com confetes rosé/dourado (post 'Sobre mim'), verde-oliva #5E6B4F e cinza #8A8A8A (foto de perfil), toques dourados #C9A227
+- Logo/personagem/mascote: Sem logo; a foto de perfil é a profissional (cabelo black power, blazer verde-oliva, segurando um esmalte vermelho na frente do rosto, fundo cinza). Capas dos destaques: círculos nude com texto em fonte de máquina de escrever.
+- Frases e palavras da loja: Bio: '👑 Especialista em transformar unhas em autoestima', '✨ Unhas em gel/ Tradicional/ Nail Art', '💅🏼Unhas saudáveis, lindas e que duram', '📲 Agende seu horário', 'NAIL DESIGNER/CAMPO LIMPO - SÃO PAULO'; post 'SOBRE MIM' termina com 'Suas unhas, do jeito que você merece!'; destaques: 'Indicações', 'Tutorial', 'Reforma Studio', 'Clientes', 'Feedback', 'O começo'; política: 'Agendamento somente com sinal'.
+- Estilo da loja: delicado e feminino, tons nude e off-white, tipografia serifada fina e elegante
+- Links de fotos: https://www.google.com/maps/place/Paloma+Manoela+Nail+Designer/data=!4m7!3m6!1s0x94ce5339f0ab6f47:0x1d402dd0e7662cab!8m2!3d-23.630871!4d-46.7577771!16s%2Fg%2F11yx5nq504!19sChIJR2-r8DlTzpQRqyxm59AtQB0 https://www.instagram.com/manoela.paloma https://www.nailstudiopro.com.br/page/paloma-manoela https://lh3.googleusercontent.com/grass-cs/AL4_8WiXqu44VGKFxMZF1_Mw32WPmDbzA5Bxe8WN0U5JD4dotQcdR0gFzJw7PfMSIh-xyJ7eOj2F9pvb4lh2YXfYFq0gv3uWMbMLKyqvGmAseB591e_zmDATwzs8lGWz72B8uiRw8Y2JSrXP4N0=w900
+- Destaques: não encontrado no Google (avaliações não aparecem sem login); o Instagram tem destaques 'Clientes' e 'Feedback'
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Alessandro Algardi, 20A - Jardim Olinda, São Paulo - SP, 05765-140. O nome do negócio é o próprio nome da profissional (no site, preferir 'Nail Designer' e evitar repetir o nome pessoal fora da marca). Já tem página de agendamento online (Nail Studio Pro) no link da bio, sem preços. Instagram (link acima): 565 seguidores, 205 posts. Google sem horário e sem link de WhatsApp.
+
+## id: studio-a-senhora-beleza-parque-regina
+- Nome: Studio A Senhora Beleza
+- Ramo: Salão de beleza / studio especializado em sobrancelhas
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: Serviços listados na placa da fachada: Progressivas, Selagem capilar, Escova capilar, Corte capilar, Tratamentos capilares, Hidratação capilar, Coloração capilar, Tranças capilares, Tranças nagô, Colocação de aplique capilar, Design de sobrancelhas, Micropigmentação de sobrancelha, Micropigmentação labial, Limpeza de pele, Manicure, Pedicure, Spa dos pés, Banho em gel, Alongamento de unhas. No Instagram também: cílios, cursos ('Cursos', 'Curso iniciante') e destaque 'Aten. Masculino'. Preços: não encontrado.
+- Horário: Parcial: segunda-feira fechado; demais dias não aparecem no Google.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: vermelho #C0262C (azulejos da fachada com rejunte branco), cinza-chumbo #3A3D40 com letras brancas (placa), rosa #F2A7B8 (parede interna) e pink #E0457B (textos do Instagram), madeira clara #C8A27A (painel ripado)
+- Logo/personagem/mascote: Monograma 'SB' em letra cursiva branca dentro de um oval com raminhos de flores desenhados à mão dos dois lados e o texto 'STUDIO A SENHORA BELEZA' em volta (placa da fachada, fundo cinza-escuro).
+- Frases e palavras da loja: Placa: 'Aqui trabalhamos para ressaltar a sua beleza', 'Venha conhecer o nosso espaço!', 'É muito mais!', 'Aceitamos cartões, pix e dinheiro'; bio: '✨Somos especialistas em Sobrancelhas!', '📍Campo Limpo - SP'; post: 'Conhecendo o Studio A Senhora Beleza'; destaques: 'Nossas clientes', 'Localização', 'Mini Senhoras', 'Feedback', 'Unhas', 'Dicas', 'Cursos', 'Aten. Masculino', 'Trabalhos'; Google: 'Empresa que acolhe a comunidade LGBTQ+', 'Se identifica como uma empresa de empreendedoras'.
+- Estilo da loja: fachada colorida de azulejo vermelho com porta de vidro; dentro é moderno e feminino: parede rosa, painel de madeira ripada, plantas pendentes, piso estampado preto e branco
+- Links de fotos: https://www.google.com/maps/place/Studio+A+Senhora+Beleza/data=!4m7!3m6!1s0x94ce539122ec301d:0xb345126ab3764b32!8m2!3d-23.6348159!4d-46.7519952!16s%2Fg%2F11spzssz3f!19sChIJHTDsIpFTzpQRMkt2s2oSRbM https://www.instagram.com/_asenhorabelezaof23/ https://lh3.googleusercontent.com/grass-cs/AL4_8WjudtdDam2G7_Zu06TylhLXXcaiB7_MRwNZQaC6_J0BAwAm57JYg8sqG_u7S7F6kObPYeuoMeVrTeFHgdowDHuLLntzBvhek2CdLO1fC4st3XNJ6JDrdqxOfiCdSPlgXbAfHWnTZpnp_hdT=w900
+- Destaques: Avaliações do Google não aparecem sem login; o Instagram mostra muitas fotos de clientes com sobrancelhas desenhadas, micropigmentação labial, cílios e cabelos lisos/ruivos, e tem destaques 'Nossas clientes' e 'Feedback'.
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Gonçalo da Costa Temudo, 115 - Parque Regina, São Paulo - SP, 05775-190. Instagram @_asenhorabelezaof23: 942 seguidores, 200 posts, link de WhatsApp na bio. A bio cita parceiras de tranças e de manicure pelo @ (não usar nomes). Aceita Visa, Mastercard, Hipercard, Elo, pix e dinheiro (placa). Sem site e sem preços publicados.
+
+## id: tadashi-lanchonete-vila-pirajussara
+- Nome: Tadashi lanchonete
+- Ramo: Lanchonete (lanches, porções e feijoada)
+- Bairro/cidade: Vila Pirajussara, São Paulo - SP
+- O que vende ou faz: Hambúrgueres (post 'Suculento e irresistível!' com hambúrguer de carne, cheddar, alface e tomate), batata frita e porções (aparecem no logo), feijoada (vários posts 'Hoje é dia de FEIJOADA – EXPERIMENTE!'); a fachada também tem placa 'Tadashi Espetos' (espetinhos) e chopp Brahma. Preços: não encontrado.
+- Horário: Parcial: segunda-feira 11:00–18:30; demais dias não aparecem no Google.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: vermelho #D7261E e amarelo-laranja #F5A623 (logo, sol nascente), preto #111111 e branco (logo e fachada), marrom madeira #5A3A22 e laranja #F7931E (posts da feijoada), rosa-avermelhado #E0395A (letreiro da fachada)
+- Logo/personagem/mascote: Círculo branco com borda preta: sol nascente vermelho e amarelo (estilo bandeira japonesa) atrás de um hambúrguer e um copo vermelho de refrigerante, 'TADASHI' em letras vermelhas grossas com contorno amarelo, faixa 'LANCHONETE' e uma bandeja com batata frita, molhos e rolinhos. Placa da fachada: círculo preto 'TADASHI ESPETOS' com o kanji 味 num círculo vermelho. Posts da feijoada usam um coraçãozinho rosa de desenho animado.
+- Frases e palavras da loja: 'Hoje é dia de FEIJOADA', 'EXPERIMENTE!', 'ESTRADA DO CAMPO', 'SUCULENTO E IRRESISTÍVEL!', 'Ingredientes selecionados', 'Sabor que você ama', 'Feito com carinho', 'ESTAMOS NO iFood'; fachada: 'TADASHI ESPETOS'.
+- Estilo da loja: lanchonete de rua simples com tema japonês (sol nascente, kanji, posts com monte Fuji e pagode); fachada preta com tenda branca, mesas e bancos de madeira dobráveis
+- Links de fotos: https://www.google.com/maps/place/Tadashi+lanchonete/data=!4m7!3m6!1s0x94ce557ac583cbf7:0xe10f3cd24d83f3c6!8m2!3d-23.6216668!4d-46.7582628!16s%2Fg%2F11mlwt2v14!19sChIJ98uDxXpVzpQRxvODTdI8D-E https://www.instagram.com/tadashilanchonete https://lh3.googleusercontent.com/grass-cs/AL4_8Wjt85b0KH-iyjYRSGQij_5IHMLG0ZJ8aGdXMUF56kKU9Lfy7ZHN8wo7p4okdUs6W5IdM9dKxhFTmxFPQJm_NyElnrRr6q8CzbbLn5zZLD3nxF97AdUyxwniorx_ZFoyvwUKE6uv-QHzQAZR=w900
+- Destaques: não encontrado (avaliações não aparecem sem login no Google)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Estr. do Campo Limpo, 5303 (entrada) - Vila Pirajussara, São Paulo - SP, 05787-000. Instagram @tadashilanchonete: 588 seguidores, 38 posts (bio só tem um @ pessoal). A fachada divulga @tadashiespetos, mas esse perfil aparece indisponível. Post diz que está no iFood. Google: 'Empresa que acolhe a comunidade LGBTQ+'. Nenhum cardápio com preços publicado: montar categorias (lanches, porções, feijoada, espetinhos, bebidas) sem inventar valores ou marcar como exemplo. O nome 'Tadashi' é também o nome da marca (pode usar); não usar o primeiro nome pessoal do dono.
+
+## id: casa-do-atum-jardim-olinda
+- Nome: Casa do Atum
+- Ramo: Churrascaria (categoria do Google)
+- Bairro/cidade: Jardim Olinda, São Paulo - SP
+- O que vende ou faz: não encontrado (o Google só informa a categoria 'Churrascaria'; nenhum cardápio, foto ou preço publicado)
+- Horário: não encontrado (Google sem horário)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado (só o nome 'Casa do Atum')
+- Estilo da loja: não encontrado (sem fotos no Google)
+- Links de fotos: https://www.google.com/maps/place/Casa+do+Atum/data=!4m7!3m6!1s0x94ce55b2520ca631:0x5b4fd51d88743f3d!8m2!3d-23.6277924!4d-46.7582431!16s%2Fg%2F11txh1729h!19sChIJMaYMUrJVzpQRPT90iB3VT1s
+- Destaques: não encontrado
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua Doutor Hugo Lacorte Vitale, Viela 4 - Jardim Olinda, São Paulo - SP, 05756-370. Ficha do Google não reivindicada ('Reivindicar esta empresa'), sem fotos, sem horário e sem site. O Instagram ligado ao Google é um perfil pessoal (2 seguidores, 0 posts), não serve para o site. Muito pouca informação: o exemplo vai ter que usar estrutura genérica de churrascaria, sem preços inventados.
+
+## id: santo-tempero-jardim-macedonia
+- Nome: Santo Tempero
+- Ramo: Restaurante de comida caseira / delivery (feijoada, frango assado e lasanha)
+- Bairro/cidade: Jardim Macedônia, São Paulo - SP
+- O que vende ou faz: Delivery de feijoada, frango assado e lasanha (bio do Instagram); fotos de feijoada em cumbucas de barro com arroz, couve, farofa e torresmo, frango assado na máquina de assar, marmitas de frango com batata e farofa, lasanha bolonhesa gratinada em marmitas de alumínio, bisteca. Cardápio de Natal publicado: Ave Natalina Assada R$ 149,90 (acompanha farofa com bacon), Frango Inteiro Assado R$ 59,90 (com farofa comum), Lombo Suíno Recheado R$ 99,90; guarnições por kg: Arroz à Grega R$ 63,90, Arroz Branco R$ 24,90, Maionese R$ 64,90, Macarronese R$ 64,90, Salpicão R$ 69,90, Farofa Natalina R$ 54,90; 'Assamos para você': traga seu peru, frango, chester ou ave temperada e assamos por R$ 30,00 por peça. Preços do dia a dia: não encontrado.
+- Horário: Parcial: segunda-feira fechado; demais dias não aparecem no Google.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: marrom-café #4A2C22 (logo), bege/creme #F1E3D3 (fundo do logo e dos posts), vermelho-tijolo #B5413A (logo na camiseta preta do uniforme), preto #111111 (uniforme)
+- Logo/personagem/mascote: Panela vista de frente em marrom-café com alças, com garfo, colher e uma casinha desenhados em linha branca dentro, escrito 'SANTO TEMPERO' e uma linha menor embaixo com o nome da cozinheira (não usar o nome), sobre círculo bege. Mesmo logo aparece em vermelho na camiseta preta do uniforme e nas embalagens.
+- Frases e palavras da loja: Bio: '🛵 Delivery de Feijoada, Frango Assado e Lasanha', '💳 Aceitamos VR', '📍 Zona Sul de SP'; nome no Instagram: 'Santo Tempero - Frango Assado e Feijoada Campo Limpo'; posts: 'Quem somos?', 'O Santo Tempero é feito de pessoas sonhadoras, assim como você', 'Tudo aqui é feito com ingredientes selecionados e muito carinho', 'Feijoada bem servida, produtos de qualidade e tudo embalado com cuidado', 'Cardápio de Natal Santo Tempero', 'Assamos para você'; 'Aceitamos débito, crédito, vale-refeição e Pix'.
+- Estilo da loja: caseiro e acolhedor, comida de família; artes em bege com tipografia serifada elegante; fotos reais da comida em panelas de barro e marmitas
+- Links de fotos: https://www.google.com/maps/place/Santo+Tempero/data=!4m7!3m6!1s0x94ce538804788a19:0x4691babb00cb1c35!8m2!3d-23.6509856!4d-46.7871632!16s%2Fg%2F11nr6f65lt!19sChIJGYp4BIhTzpQRNRzLALu6kUY https://www.instagram.com/santotemper0 https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-F6gEpvx8QWv_OLJD1NJrRbll9XE0PDPwiEf2Vpy68bum2ehtt74PTPtf7QZxc4S28htqapSZgBLX_59pckMcOlBeKp3j0bB7AhksA_SdtAa2vnIzyve39YBH5ycQ0uwTDB_RBcsLZFaq=w900
+- Destaques: Avaliações do Google não aparecem sem login; post do Instagram mostra avaliações de app de delivery: 'Simplesmente maravilhoso!', 'Delicioso, loja super atenciosa e ágil. Frango suculento e muito macio. Vale a pena comprar', 'saboroso, macio, molhadinho e é bem temperado'; cliente no WhatsApp: 'Feijoada top, faz tempo que não como uma bisteca tão bem temperada'.
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Presciliana de Almeida, 255 - Jardim Macedônia, São Paulo - SP, 05894-410. Instagram @santotemper0: 555 seguidores, 12 posts; a bio mostra dois telefones (não copiar). Aceita VR, débito, crédito e Pix. Avaliações citadas vêm de 'plataforma' de delivery (não do Google). O logo traz o nome da cozinheira: no site usar só 'Santo Tempero'. Os preços publicados são do cardápio de Natal (encomendas até 22/12): no cardápio do dia a dia não inventar valores.
+
+## id: restaurante-delicias-da-ro-parque-regina
+- Nome: Restaurante Delícias da Rô
+- Ramo: Restaurante de comida brasileira (categoria 'Restaurante brasileiro')
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: não encontrado em detalhe; a única foto do Google mostra um baião de dois (arroz, feijão-fradinho, carne-seca/bacon, queijo coalho e cheiro-verde) numa panela vermelha. Preços: não encontrado.
+- Horário: Parcial: segunda-feira 08:00–15:00; demais dias não aparecem no Google.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (sem logo nem fachada; a foto tem panela vermelha #B22222)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: Google: 'Restaurante brasileiro', 'Empresa que acolhe a comunidade LGBTQ+'.
+- Estilo da loja: não encontrado (sem fotos do local)
+- Links de fotos: https://www.google.com/maps/place/Restaurante+Del%C3%ADcias+da+R%C3%B4/data=!4m7!3m6!1s0x94ce5335d1eac067:0xba57ea8b15eb6fd!8m2!3d-23.6346854!4d-46.7558271!16s%2Fg%2F11l1yc7y8s!19sChIJZ8Dq0TVTzpQR_bZesah-pQs https://lh3.googleusercontent.com/grass-cs/AL4_8WhcXog0f9DksM2Jez31gWp9BO-s1TwJEN8QJk40gkEP16vBBIb02kcO3uY6YcxLYWFqUxEvFmARUV8gLWycRqSSsT-bL4l-riaAedxUlC2Bz1vO1-wueJXKmqkDzGp4oKrERYB18Q=w900
+- Destaques: não encontrado (avaliações não aparecem sem login)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Melo Coutinho, 262 - Parque Regina, São Paulo - SP, 05775-230. O Instagram ligado ao Google (@restaurante_deliciasdaro) aparece como indisponível; existe um @restaurantedeliciasdaro, mas é de outra cidade (DDD 31), não usar. Funciona de manhã até 15h na segunda (cara de almoço/prato feito, mas não confirmado). A foto do Google pode ser ilustrativa. Pouca informação: cardápio com estrutura genérica de almoço caseiro, sem preços inventados.
+
+## id: pizzaria-nos-ares-jardim-umuarama
+- Nome: Pizzaria Nos Ares
+- Ramo: Pizzaria (delivery e salão)
+- Bairro/cidade: Jardim Umuarama, São Paulo - SP
+- O que vende ou faz: Pizzas; fotos mostram pizza de muçarela com azeitona e orégano (queijo esticando), pizzas meio a meio (calabresa/carne com cebola e azeitona + frango com catupiry/queijo), pizza doce de chocolate com morango e massa crocante servida em cestinha. Pedido pelo WhatsApp e pelo Keeta. Preços: não encontrado.
+- Horário: Instagram: terça a sábado 19h às 02:30, domingo 19h às 01:30. Google mostra segunda-feira 19:00–02:30 (os dois não batem; confirmar).
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: preto #111111 (fundo do logo), branco (letras), laranja #F28C28 (detalhe do logo); feed com tons quentes das pizzas
+- Logo/personagem/mascote: Círculo preto com 'Pizzaria nos ares' em letra cursiva branca no alto, a palavra 'Pizza' grande em script branco com um traço/fatia laranja e 'Express' embaixo.
+- Frases e palavras da loja: Bio: 'Delivery e Salão 🍕', 'Ter á Sab 19h ás 02:30h', 'Dom 19h ás 01:30h', 'Faça seu pedido pelo nosso WhatsApp 📲'; destaques: 'Destaques', 'parcerias', 'Clientes', 'cliente explicando onde tudo começou', 'endereço', 'Pizza fechada'.
+- Estilo da loja: pizzaria de bairro jovem e descontraída; feed com vídeos de clientes e parcerias com criadores de conteúdo; logo preto e branco simples
+- Links de fotos: https://www.google.com/maps/place/Pizzaria+Nos+Ares/data=!4m7!3m6!1s0x94ce537476d352a1:0xf98ba5fd22610de2!8m2!3d-23.6478816!4d-46.7702017!16s%2Fg%2F11y20h4wk0!19sChIJoVLTdnRTzpQR4g1hIv2li_k https://www.instagram.com/pizzarianosares https://lh3.googleusercontent.com/grass-cs/AL4_8WixI89eoA230SbZiqIfVAtUHt3l7j0H9vPTaJEDBYkql0sMZp2DAGErs6xwlpoDqSxg1BL8k7nQu8IcoV7SduMPihbM3kx5FY_Oavf5dTiIDoUG5H9j6847TayT2kSPlNzEX95bLm5gOpDE=w900
+- Destaques: Avaliações do Google não aparecem sem login; Instagram tem destaque 'Clientes' e vídeos de clientes abrindo a caixa da pizza.
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Monforte de Lemos, 736 - Jardim Umuarama, São Paulo - SP, 05783-170. Instagram @pizzarianosares: 901 seguidores, 47 posts, link wa.me na bio. No Google o botão 'Pedir on-line' leva ao Keeta (app de delivery). Um post fala de 'Pizza na Mão Jardins - Recomendado no guia Michelin 2016' (contexto não confirmado, não usar como fato). Sem cardápio com preços publicado.
+
+## id: pizzaria-krb-jardim-germania
+- Nome: Pizzaria KRB
+- Ramo: Pizzaria e restaurante (forno a lenha)
+- Bairro/cidade: Jardim Germânia, São Paulo - SP
+- O que vende ou faz: Pizzas no forno a lenha, atendimento no local e pedido pelo WhatsApp. Fotos: pizza doce de chocolate ao leite e branco com biscoito Oreo, pizza de morango com chocolate, pizza com muçarela, rodelas de tomate, azeitona e manjericão, pizza de calabresa/presunto com muçarela, pizza coberta com salgadinho crocante tipo nacho. Nome no Instagram: 'KRB Pizzaria e Restaurante'. Preços: não encontrado.
+- Horário: Parcial: segunda-feira 18:00–00:30; demais dias não aparecem no Google.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: preto #111111 (toldo e fundo do logo), laranja-fogo #F57C00 e amarelo #FFC107 (letras em chamas do logo), vermelho-coral #E0565B (paredes da fachada), creme #EDE0C8 (parede interna), madeira #8B5A2B (cadeiras)
+- Logo/personagem/mascote: Círculo preto com 'PIZZARIA' em arco e 'KRB' em letras grandes com textura de fogo/brasa (laranja, amarelo e vermelho) e 'FORNO A LENHA' em arco embaixo.
+- Frases e palavras da loja: Bio: 'O sabor que só o forno a lenha pode dar 🔥', 'Atendemos no local', 'Peça pelo WhatsApp 👇📞'; toldo: 'PIZZARIA KRB'.
+- Estilo da loja: pizzaria de bairro simples: toldo preto com letras brancas, salão pequeno com cadeiras de madeira dobráveis, balcão com geladeira de bebidas, pilha de caixas de pizza e bolsas vermelhas de entrega
+- Links de fotos: https://www.google.com/maps/place/PIZZARIA+KRB/data=!4m7!3m6!1s0x94ce5316757dedbb:0xdda6739b675fd5f7!8m2!3d-23.6599849!4d-46.7598177!16s%2Fg%2F11yqdc2bnh!19sChIJu-19dRZTzpQR99VfZ5tzpt0 https://www.instagram.com/pizzariakrb https://lh3.googleusercontent.com/grass-cs/AL4_8WgPU4KRRkxwPpFImxi4eF1BwaP3BvkFo_yW3yGT0Wbq9v-zuWhO3ZHpiR9Uqq8NEtK-TT9JmIS4uhkQ7_xCiudxO3SEUDXLE-D9fK2PXXeFPIpdkrOk7il_PM6bGSIAvPqO13xxU_YiJZfN=w900
+- Destaques: não encontrado (avaliações não aparecem sem login)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua Theodomiro Garcia, 202 - Jardim Germânia, São Paulo - SP, 05848-160. Instagram @pizzariakrb: 171 seguidores, 7 posts, link wa.me na bio (mesmo número do toldo, não copiar). 'Pedir on-line' do Google leva ao Keeta. Sem cardápio com preços publicado. Destaque a usar: forno a lenha.
+
+## id: pizzaria-la-crostiny-di-rei-parque-reboucas
+- Nome: Pizzaria La Crostiny Di Rei
+- Ramo: Pizzaria (delivery)
+- Bairro/cidade: Parque Rebouças, São Paulo - SP
+- O que vende ou faz: Pizzas salgadas e doces; posts mostram 'Banana Caramelizada' ('Sobremesa que é pizza'), chocolate com morango, chocolate com uva verde, 'Frango/Sensação' (meia frango com azeitona, meia chocolate com morango), 'Marguerita', calabresa/presunto. Promoção anunciada: '15 sabores de pizzas' (valor ilegível na imagem). Pedidos por WhatsApp, telefone e Keeta. Preços: não encontrado.
+- Horário: Parcial: segunda-feira fechado; demais dias não aparecem no Google.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: preto #111111 (fundo do logo e letreiro), vermelho #C62828 (colunas da fachada e detalhes do logo), dourado #F2B705 (coroa), branco (letras), verde e vermelho da bandeira da Itália
+- Logo/personagem/mascote: Personagem pizzaiolo de bigode, com chapéu de chef e uma coroa dourada por cima, lenço vermelho no pescoço, segurando uma pizza numa mão, com bandeirinha da Itália; embaixo 'Lá Crostiny' em letra cursiva branca contornada de vermelho e a faixa 'DI REI'.
+- Frases e palavras da loja: Letreiro: 'PIZZARIA', 'La Crostiny DIREI'; Instagram 'LÁ CROSTINY DI REI 🍕', 'Cardápio 👇'; posts: 'A nossa querida Banana Caramelizada', 'Sobremesa que é pizza', 'Esses são nossos pizzaiolos', 'Sua pizza chegou!', 'Promoção 15 sabores de pizzas (oferta por tempo limitado)', 'irresistível'.
+- Estilo da loja: fachada moderna e iluminada à noite: letreiro preto com logo colorido, colunas vermelhas, balcão de vidro; marca com personagem 'rei pizzaiolo' estilo italiano
+- Links de fotos: https://www.google.com/maps/place/pizzaria+lacrostiny+di+rei/data=!4m7!3m6!1s0x94ce537b2feb0bfd:0x9d29fc3b1ab681d5!8m2!3d-23.6275566!4d-46.7509785!16s%2Fg%2F11z8h279ks!19sChIJ_QvrL3tTzpQR1YG2Gjv8KZ0 https://www.instagram.com/pizzarialacrostiny https://lh3.googleusercontent.com/grass-cs/AL4_8WhJowburhn7HjY5vegl1BFjqa8j9s-_T54Pp2nKv-MEuUtw7Jhn5Qmq5CBr-tk0JLnxqrhbb2hkUE8q7Gfeo1622ZCLMH5OK9-qFQ1SV3fT1Lr_deQ2F0REGiSR04R5Kp59oeM23jLG1aU=w900
+- Destaques: não encontrado (avaliações não aparecem sem login)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Clemente Rocha - Parque Rebouças, São Paulo - SP, 05735-090 (número não aparece no Google; a caixa da pizza mostra um número pequeno ilegível). Grafia varia: Google 'pizzaria lacrostiny di rei', letreiro 'La Crostiny DIREI', Instagram 'LÁ CROSTINY DI REI' (@pizzarialacrostiny, 342 seguidores, 31 posts). A bio tem 1 WhatsApp e 2 fixos (não copiar). 'Pedir on-line' do Google leva ao Keeta; caixa mostra ícones de apps de delivery. Google: 'Empresa que acolhe a comunidade LGBTQ+'.
+
+## id: tonton-burguer-campo-limpo
+- Nome: TonTon Burguer
+- Ramo: Hamburgueria artesanal (delivery)
+- Bairro/cidade: Campo Limpo, São Paulo - SP
+- O que vende ou faz: Cardápio publicado (Brendi): Hambúrguer artesanal 160g: Artesanal Burguer R$ 22,00; Artesanal Salada R$ 24,00; Artesanal Salada Especial (catupiry) R$ 28,00; Artesanal Bacon R$ 32,00; Artesanal Bacon Egg R$ 34,00; Artesanal Bacon Cheddar R$ 34,00; Artesanal Bacon Catupiry R$ 35,00; Artesanal Bacon Nacho (com Doritos) R$ 37,00; Artesanal Suggar (cebola caramelizada e barbecue) R$ 39,00. Duplo 320g: Artesanal Suggar Duplo queijo R$ 47,00; Artesanal Duplo Tudo R$ 48,00. Hambúrguer industrial: X-Salada R$ 12,00; X-Bacon R$ 14,00; X-Egg R$ 16,00; X-Nugguets R$ 16,00. Também categorias Combos, Porção, Molhos (pote) e Bebidas (Coca Cola 600ml R$ 8,49, Suco Del Valle 450ml R$ 7,99, Coca Zero 350ml R$ 6,99). Fotos com batata frita coberta de cheddar e bacon.
+- Horário: Instagram: delivery de terça a domingo, das 18:30 às 21:30. Google: segunda-feira fechado.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: amarelo-alaranjado #F7A21B / #FFC93C (letras 'TONTON'), branco com contorno preto (letras 'BURGUER'), fundo escuro #1A1A1A e cinza-grafite, tons dourados do pão
+- Logo/personagem/mascote: Logo: as palavras 'TONTON' (amarelo-laranja em degradê, contorno preto) e 'BURGUER' (branco, contorno preto) inclinadas na frente de um hambúrguer duplo realista com cheddar e alface. Mascote em post: um hambúrguer com cara brava (olhos e sobrancelhas franzidas no pão de gergelim) abaixo do logo.
+- Frases e palavras da loja: Bio: 'Delivery🍟🍔🥤 das 18:30 as 21:30', 'De Terça feira a Domingo', 'Cupon 5% off: PRIMEIRACOMPRA01', 'Acesse já nossa cardápio 👇🍔🍟🥤'; destaques: 'Feedbacks', '160g', 'Combos', 'Duplo 320g'; descrições do cardápio: 'Pão fresquinho abraça hambúrguer artesanal de 160g'.
+- Estilo da loja: hamburgueria de delivery com visual moderno e chamativo (letras 3D amarelas sobre fundo escuro); fotos de lanches em tábua de madeira
+- Links de fotos: https://www.google.com/maps/place/TonTon+Burguer/data=!4m7!3m6!1s0x94ce51b887237c35:0x4dd5af4bd8847a9b!8m2!3d-23.6316711!4d-46.7460061!16s%2Fg%2F11ymvt5p34!19sChIJNXwjh7hRzpQRm3qE2Euv1U0 https://www.instagram.com/tontonburguer https://menu.brendi.com.br/tonton-burguer https://lh3.googleusercontent.com/grass-cs/AL4_8Wgc_cQZDi6fd7KuzQPXCMa-pgf53RPUft7D_0SIizEVIOKIFzbQ6BUzYeV-85lpnJNlL3MOYnGJHfemTzTg2kXsX-VJEq-jsLHMMgPoUTU_wtRiCl7JBpFgiooVe4hXkZQpz3kISlfltn2X=w900
+- Destaques: Avaliações do Google não aparecem sem login; Instagram tem destaque 'Feedbacks'.
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Agéladas - Campo Limpo, São Paulo - SP, 05736-020 (sem número no Google). Já usa cardápio digital Brendi (menu.brendi.com.br/tonton-burguer, pedido mínimo R$ 20,00, entrega 25-35 min), que aparece no botão 'Pedir on-line' do Google e na bio. Instagram @tontonburguer: 279 seguidores, 19 posts. Preços acima são do Brendi (no Brendi aparece 'a partir de').
+
+## id: 4b-burger-s-jardim-casablanca
+- Nome: 4B Burger's
+- Ramo: Hamburgueria artesanal (smash e blend 160g), delivery e retirada
+- Bairro/cidade: Jardim Casablanca, São Paulo - SP
+- O que vende ou faz: Cardápio publicado (Saipos, valores 'a partir de'): Smash 80g: Smash Burguer R$ 22,00; Smash Salada R$ 25,00; Smash Doritos R$ 25,00; Smash Melt Cheddar R$ 25,00; Smash Pepperoni R$ 26,00; Smash Bacon R$ 29,00; Smash Duplo R$ 31,00; Smash Provolone R$ 35,00; Smash Catupiry R$ 39,00; Smash 3.0 R$ 46,00. Lanches 160g: Veg Burger R$ 28,00; Cheese Burger R$ 33,00; Salada Burger R$ 35,00; Cheese Bacon R$ 38,00; Australiano R$ 37,00; Chicken Crispy R$ 32,00; Gran 4B R$ 54,00; Onion Crispy Burger R$ 39,00; Supremo Catupiry R$ 46,00; Bacon e Brie Royale R$ 43,00; Monte o seu R$ 39,00. Combos de R$ 29,90 (Combo Smash Burger) a R$ 119,90 (Combo Família). Porções: Batata frita R$ 13,00, Batata rústica R$ 13,00, Batata grande R$ 26,00, Batata cheddar e bacon R$ 30,00, Onion rings R$ 12,00, Bolinho de toscana R$ 22,00, Provolone à milanesa R$ 28,00, Calabresa acebolada R$ 34,00. Molhos extras R$ 4,00. Sobremesas: brigadeiro R$ 5,00, brownie recheado de doce de leite R$ 13,00, fatias de torta R$ 17,00–20,00. Bebidas de R$ 3,50 a R$ 14,00.
+- Horário: Post do Instagram: segunda a quarta 16:00 às 22:00; quinta e domingo 11:00 às 23:00; sexta e sábado 11:00 às 00:00. Google mostra segunda-feira 16:00–22:00.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: caramelo/laranja #D4892A (logo e artes), marrom-escuro #3B2416 (letras), creme #F5E6D0 (fundo das artes), preto #111111 (barris e destaques); fachada pintada de vermelho-coral #D9534F com faixa laranja
+- Logo/personagem/mascote: '4B' em letras grossas caramelo com um pão de hambúrguer redondo (com gergelim e pequenos riscos de brilho) encaixado no 'B', 'burger's' em letra serifada por cima e o slogan 'Sua melhor mordida!' num círculo/borda. Capas dos destaques: ícones laranja de combo, hambúrguer e batata sobre fundo preto.
+- Frases e palavras da loja: 'Mais que um Burguer, uma experiência.', 'Sua melhor mordida!', '15% OFF no 1º pedido com o cupom: BEMVINDO15', 'Entrega rápida todos os dias', 'Peça agora!', 'Hamburgueria Artesanal', 'Do clássico ao inesquecível!', 'Explosão de sabor!', 'Feito com ingredientes premium', 'Grelhado no ponto perfeito', 'Cliente Satisfeita!', 'Sextou? Então vem pra 4B', 'Uma experiência para quem tem fome de verdade'; destaques: 'Combos 4B', 'Lanches', 'Acompanhamentos'.
+- Estilo da loja: artes modernas e profissionais (fotos de estúdio, tons quentes caramelo e marrom); a loja física é uma casa de esquina simples pintada de vermelho, com faixa laranja, barris pretos com logo e mesinha na calçada
+- Links de fotos: https://www.google.com/maps/place/4B+BURGUER%27S/data=!4m7!3m6!1s0x94ce5100664ce407:0xee90e05ce9318569!8m2!3d-23.6496893!4d-46.7437686!16s%2Fg%2F11yz9zyzmt!19sChIJB-RMZgBRzpQRaYUx6VzgkO4 https://www.instagram.com/4b.burgers https://linktr.ee/4bburgers https://4bburgers.saipos.com/home https://lh3.googleusercontent.com/grass-cs/AL4_8WglXRMTFo-cj3igvM68vZoNfAjAauMFOieVPo4iu7qdz0cJqq_47vzWHkhP_edSiwURZYv9RftcmH2CSSWXnRNjtnZG5OkNQWFckSMstRVpQJIrdEEJJdO-y5384uqB5d_8VYuxJiT9FdJ2=w900
+- Destaques: Avaliações do Google não aparecem sem login; post 'Cliente Satisfeita!' mostra mensagem de cliente: 'Estávamos em jejum de fast food... precisávamos quebrar o jejum com o seu lanche, ansiamos por esse dia!!'.
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua José Geniolli, 342 - Jardim Casablanca, São Paulo - SP, 05842-090. ATENÇÃO: já tem cardápio digital com pedido online (Saipos: 4bburgers.saipos.com), iFood, 99Food e Linktree com WhatsApp; o diferencial do exemplo precisa ser pedido direto no WhatsApp sem taxa de app e QR code de mesa. Instagram @4b.burgers: 615 seguidores, 74 posts. Google: 'Faça seu pedido pelo nossos canais de venda', 'Empresa que acolhe a comunidade LGBTQ+', 'Se identifica como uma empresa de empreendedoras'. Estão contratando chapeiro (post). No Google o nome está '4B BURGUER'S'; a marca usa '4B Burger's' (Instagram, Linktree e cardápio).
+
+## id: estacao-do-sabor-burger-marmitaria-jardim-germania
+- Nome: Estação do Sabor - Burger & Marmitaria
+- Ramo: Hamburgueria e marmitaria
+- Bairro/cidade: Jardim Germânia, São Paulo - SP
+- O que vende ou faz: Hambúrgueres e marmitas (pelo nome 'Burger & Marmitaria'); cardápio, pratos e preços: não encontrado. Pedido online pelo Keeta (Google).
+- Horário: Parcial: segunda-feira 11:00–22:00; demais dias não aparecem no Google.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: laranja/mostarda #E8A33D (paredes internas), tijolinho aparente #9C6B4E (churrasqueira/forno), madeira #8B5A2B (balcão), preto #1A1A1A (cadeiras e geladeiras) e creme (assentos)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: Nome no Google: 'ESTAÇÃO DO SABOR - BURGER & MARMITARIA'.
+- Estilo da loja: bar/lanchonete aconchegante e rústico: paredes laranja, churrasqueira/forno de tijolinho, balcão de madeira com banquetas pretas de assento creme, TVs na parede, lustre e plantas na área externa
+- Links de fotos: https://www.google.com/maps/place/ESTA%C3%87%C3%83O+DO+SABOR+-+BURGER+%26+MARMITARIA/data=!4m7!3m6!1s0x94ce531bbbed8d3d:0x9f281e7dc3512e6c!8m2!3d-23.6554441!4d-46.757896!16s%2Fg%2F11z7124q0n!19sChIJPY3tuxtTzpQRbC5Rw30eKJ8 https://lh3.googleusercontent.com/grass-cs/AL4_8WiFwW5WKGbob7BO3e84MIukEs4RXZ0QVTnW86XeTNaW98m-6apWqFRQsvBiy920bYpQl6ZPdvZzFbJJ2H4ZgeuEPN34FHuHC3heCyMLdwpJfY3GK7dBfhR9O7plnyIhHdUB7wcD6tk_nPMS=w900
+- Destaques: não encontrado (avaliações não aparecem sem login)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Dr. José Serra Ribeiro, 178 - Jardim Germânia, São Paulo - SP, 05849-280. Sem Instagram no Google; existe um @estacaodosaborburger vazio (0 posts), sem confirmação de que é o mesmo. 'Pedir on-line' do Google leva ao Keeta. Pouca informação: montar cardápio com duas grandes seções (hambúrgueres e marmitas) sem inventar preços.
+
+## id: casa-burger-bar-parque-regina
+- Nome: Casa Burger Bar
+- Ramo: Hamburgueria / burger bar (delivery e presencial)
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: Cardápio no Rappi (loja aparece temporariamente indisponível): Cheese Burger R$ 23,00; Cheese Salada R$ 25,00; Cheese Bacon R$ 26,00; Cheese Cheddar Bacon R$ 25,00; Catupiry Burger R$ 28,00; Catupiry Bacon ('O Mais Vendido') R$ 32,00; Catupiry Empanado R$ 37,00; Duplo Cheddar Bacon R$ 34,00; Duplo Bacon Salada R$ 36,00; Triplo Burger Mansão R$ 47,00; Casa Burger R$ 17,00; Cheddar Burger R$ 17,00; Chicken Burger Casa R$ 12,00; X-Salada R$ 12,00; X-Duplo R$ 14,00; Combo batata crinkle individual + refrigerante R$ 10,00; Seringa de cheddar R$ 12,00; Açaí 350ml R$ 18,00, 500ml R$ 23,00, 700ml R$ 29,00, G 780ml R$ 25,00, Barca de açaí R$ 38,00; Coca-Cola 350ml R$ 9,00; água R$ 6,00. Fotos: burgers no pão brioche com maionese verde de ervas, frango empanado crocante, cheddar.
+- Horário: Instagram: segunda a sábado, 19h30 às 23h55. Google: segunda-feira 19:00–23:30.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: preto #111111 e branco (logo e parede com letreiro 'CASA'), amarelo #F2C230 (ícone de hambúrguer do logo), tons dourados do pão brioche
+- Logo/personagem/mascote: Círculo preto com um losango de contorno branco; 'CASA' em letras brancas grossas e condensadas no centro, 'Burger Bar' em letra cursiva fina por cima e um pequeno ícone de hambúrguer amarelo embaixo. Mesmo logo nas capas dos destaques.
+- Frases e palavras da loja: Bio: '📍 Rua Zacaria dias cortes, 742/321 - Parque Regina.', '🗓️ Segunda á Sábado, 19h30 as 23h55.', '🛵 Delivery e presencial.', '☎️ Faça seu pedido 👇🏽'; produto 'Catupiry Bacon (O Mais Vendido)', 'Triplo Burger Mansão'.
+- Estilo da loja: burger bar moderno e escuro, preto e branco, parede com letreiro 'CASA' e losangos, fotos de lanche bem produzidas com sachês Heinz e latas de refrigerante
+- Links de fotos: https://www.google.com/maps/place/Casa+Burger+Bar/data=!4m7!3m6!1s0x94ce53d4ad848535:0xc0cb2bcc38070524!8m2!3d-23.6358389!4d-46.7533579!16s%2Fg%2F11v0ljz7rn!19sChIJNYWErdRTzpQRJAUHOMwry8A https://www.instagram.com/casaburgerbar https://www.rappi.com.br/restaurantes/900675557-casa-burger-bar https://lh3.googleusercontent.com/grass-cs/AL4_8WjB_7rne2Htu27rrZzf2MwBQwL6_-zMtcaHSXdmwcBwR6NqlLgXadFrslcB1nHPTrN0rtCOK1w0S5T1OQX5f1fs7qa-8amv1987KMfqNKII8NX2CEatIpwKNZSZhEefzNA1Fa8=w900
+- Destaques: Avaliações do Google não aparecem sem login; no Rappi o 'Catupiry Bacon' é marcado como 'O Mais Vendido'.
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Zacarias Dias Cortes, 742 - Parque Regina, São Paulo - SP, 05775-260 (no Instagram: '742/321'). Instagram @casaburgerbar: 448 seguidores, 51 posts (os posts visíveis são de 2023). Link wa.me na bio. 'Pedir on-line' do Google leva ao Rappi; preços acima são do Rappi e podem estar desatualizados (loja 'temporariamente indisponível' no app).
+
+## id: restaurante-elohim-vila-pirajussara
+- Nome: Restaurante Elohim
+- Ramo: Restaurante (categoria do Google 'Restaurante')
+- Bairro/cidade: Vila Pirajussara, São Paulo - SP
+- O que vende ou faz: não encontrado (sem cardápio publicado). A foto principal do Google, no mesmo endereço (5231 Loja 05), mostra a fachada do 'Empório do Norte Elohim - Produtos Naturais do Brasil', com prateleiras de produtos naturais, potes de granel e geladeira de queijos.
+- Horário: Parcial: o Google mostrou 'Fechado · Abre ter. às 08:00' e tem 'Outros horários'; semana completa não aparece.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: cinza-grafite #4A4F55 com letras brancas (letreiro do empório), detalhes em verde-folha e desenhos de cacto/milho em linha branca; interior branco com xadrez vermelho #C62828 (toalha) e amarelo #F2C230 (freezer)
+- Logo/personagem/mascote: Letreiro do empório: 'EMPÓRIO DO NORTE' em letras brancas finas e 'ELOHIM' em letras brancas grandes com textura rústica e uma estrelinha no 'I', ladeado de folhas, cacto e espigas desenhados em linha branca sobre fundo cinza com nuvens.
+- Frases e palavras da loja: Letreiro: 'EMPÓRIO DO NORTE ELOHIM', 'Produtos Naturais do Brasil', 'Estacionamento exclusivo para clientes', 'Aqui seu pet é bem-vindo!'; Google: 'Empresa que acolhe a comunidade LGBTQ+', 'Se identifica como uma empresa de empreendedoras', 'Entrada com acessibilidade para pessoas em cadeira de rodas'.
+- Estilo da loja: empório rústico-nordestino arrumado e iluminado: letreiro com desenhos de sertão, prateleiras brancas, potes de vidro, cadeira de corda na calçada
+- Links de fotos: https://www.google.com/maps/place/Restaurante+Elohim/data=!4m7!3m6!1s0x94ce55e17652c981:0x645e04d8531fe497!8m2!3d-23.6219707!4d-46.7591287!16s%2Fg%2F11mccdtr_p!19sChIJgclSduFVzpQRl-QfU9gEXmQ https://lh3.googleusercontent.com/grass-cs/AL4_8WgqylTn1mNfpcvVnE54mMivq61szbr6QK_2tEhTDM3bDMoDFcXKgBoXbwLvSFOTD2hwU-n_fcCoL61OGlDpFVL52VXcuKqIBXW3ALiEBsCYeffUAFsNBOo-OAlTQeQxTYdCc9NX_mCVPP6w=w900
+- Destaques: não encontrado (avaliações não aparecem sem login)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Estr. do Campo Limpo, 5231 - Lj 05 - Vila Pirajussara, São Paulo - SP, 05787-000. ATENÇÃO: a foto do Google é de um empório (Empório do Norte Elohim) no mesmo número; não ficou claro se o restaurante funciona junto ou se a ficha virou o empório — confirmar antes de vender cardápio de restaurante. O letreiro divulga @emporiodonorteelohim e um site (perfil indisponível e site fora do ar). Existe um @restauranteelohim privado (33 seguidores). 'Pedir on-line' do Google leva ao Keeta. Pouca informação sobre pratos e preços.
+
+## id: gt-burguer-vila-pirajussara
+- Nome: GT Burguer
+- Ramo: Hamburgueria de burger defumado e bar de drinks
+- Bairro/cidade: Vila Pirajussara, São Paulo - SP
+- O que vende ou faz: Cardápio publicado (DGuests): Entradas: Fritas R$ 18,00; Fritas com cheddar e bacon R$ 24,00; Smoked ball (bolinho de lombo defumado com maionese de hortelã) R$ 27,00; Onion rings R$ 24,00; Mini burguer (4 un) R$ 32,00; Tulipa de frango R$ 28,00; Barriga de porco com geleia de pimenta R$ 32,00. Hambúrgueres (pão brioche, burger defumado 120g): Gt burguer R$ 30,00; Pork Burguer R$ 30,00; Smoked one R$ 30,00; Smoked two R$ 36,00; Smoked pork R$ 35,00; Chunchy Gt R$ 30,00; Grape (gorgonzola e picles de uva) R$ 33,00; X-egg premium R$ 34,00; Pork triplo R$ 40,00; Love burguer R$ 34,00; Chilli burguer R$ 34,00; Gt chicken R$ 30,00. Combos: Big pork R$ 44,00; Gt Kids R$ 28,00; Banana burguer R$ 42,00. Sobremesa: Choco burguer R$ 26,00. Cervejas (Gt IPA 300ml R$ 15,00), gins autorais R$ 32,00, drinks clássicos R$ 28–29,00, caipis R$ 25,00, drinks da casa R$ 27–28,00, refrigerantes R$ 6,00.
+- Horário: Seg 18:00–00:00; Ter 17:00–23:00; Qua 17:00–23:00; Qui fechado; Sex, Sáb e Dom 18:00–00:00 (página DGuests; o Google mostra segunda 18:00–00:00).
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: preto #111111 e branco (logo do tubarão, mural na parede, capas dos destaques), madeira clara #C49A6C (balcão e tábuas), verde #2E7D32 (geladeira de bebidas)
+- Logo/personagem/mascote: Tubarão de boca aberta mostrando os dentes, desenhado em preto e branco, com o selo 'GT Bar' e o texto em arco 'SMOKED BURGUER'. O tubarão também aparece pintado na parede, nas capas dos destaques e no rótulo da garrafa de Negroni da casa.
+- Frases e palavras da loja: Bio: '🦈 O melhor Smoked Burguer da região & drinks exclusivos', '🕒 Sex a Seg: 18h–00h | Ter e Qua: 17h–23h', '📍 Rua Frei Pedro Crisólogo, 101', '👇 Peça agora!'; post: 'Tem lanche que mata fome e tem o X-EGG que incendeia tudo'; destaques: 'Clientes', 'Feedbacks', 'Delivery', 'Drinks', 'Lanches'.
+- Estilo da loja: bar de hambúrguer urbano e descolado, preto e branco com madeira, mural de tubarão, coquetelaria autoral e vídeos bem-humorados
+- Links de fotos: https://www.google.com/maps/place/Gt+burguer/data=!4m7!3m6!1s0x94ce5395a1fddc7d:0x39780462ffd225c1!8m2!3d-23.6429752!4d-46.7855806!16s%2Fg%2F11lth3ct_5!19sChIJfdz9oZVTzpQRwSXS_2IEeDk https://www.instagram.com/gt_burguer https://www.dguests.com/Gtsmokedburguer https://lh3.googleusercontent.com/grass-cs/AL4_8Wjs66kPeXDkXFY0SlmUnH0JKMxuxhZMqZdEXoLVdUxjz4wvMOJh0A4OVgUmbMC5jsMlIM8YwWFNXHVvUr1wQIbxnA2seLsWy8Kx0rIPy-QBqEYIJ0gaEgN5U-NlNZI6vdV37TI0E2ZzW68=w900
+- Destaques: Avaliações do Google não aparecem sem login; Instagram tem destaques 'Feedbacks' e 'Clientes' (3 álbuns).
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Frei Pedro Crisólogo, 101 - Vila Pirajussara, São Paulo - SP, 05790-260. Instagram @gt_burguer: 1.430 seguidores, 194 posts (cuidado: @gtburguer é outra loja, do Paraná). Já tem cardápio digital (DGuests, sem carrinho/pedido) e o Google leva ao Keeta para pedir: o exemplo pode destacar pedido direto no WhatsApp com carrinho. Foto principal do Google: asinhas de frango com barbecue numa travessa.
+
+## id: restaurante-dona-bete-campo-limpo-campo-limpo
+- Nome: Restaurante Dona Bete Campo Limpo
+- Ramo: Restaurante (categoria do Google 'Restaurante')
+- Bairro/cidade: Campo Limpo, São Paulo - SP
+- O que vende ou faz: não encontrado (sem cardápio publicado; pedido online pelo Keeta no Google)
+- Horário: Parcial: segunda-feira 07:00–19:00; demais dias não aparecem no Google.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: vermelho #C62828 e branco (toalhas xadrez das mesas), paredes brancas, cadeiras pretas, piso claro
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: Nome no Google: 'Restaurante Dona Bete Campo Limpo'.
+- Estilo da loja: restaurante simples e limpo, salão com várias mesas de toalha xadrez vermelha e branca, cadeiras pretas, paredes brancas, balcão com prateleiras e TV, porta de aço de frente pra rua (foto 360º do Google)
+- Links de fotos: https://www.google.com/maps/place/Restaurante+Dona+Bete+Campo+Limpo/data=!4m7!3m6!1s0x94ce553267e466c9:0xc43a300f20221027!8m2!3d-23.6322769!4d-46.7726875!16s%2Fg%2F11zxf21x2p!19sChIJyWbkZzJVzpQRJxAiIA8wOsQ https://lh3.googleusercontent.com/grass-cs/AL4_8Wg9Uk5LKIlqK5YgEXvM_Ssvp8tdeAHhTHhznAgkeyEPtEMCkh4VygQJ5puiNCKYlTyyzSuJkdAwKXoOjH5UWIvTZCX9-eEm_XebZ0Yl8jBgLqq9IO6ii9BaV9ziDK3qqxtT5cLSj3sWdDpo=w900
+- Destaques: não encontrado (avaliações não aparecem sem login)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Padronelo, 88 - Campo Limpo, São Paulo - SP, 05788-390. Sem Instagram no Google. Existe um @restaurantedonabete (hambúrgueres, porções e refeições), mas o endereço dele é Rua Bromélia, 17 e o WhatsApp é outro: provavelmente outro restaurante, não usar. Abre cedo (7h), cara de café da manhã + almoço, não confirmado. Pouca informação: cardápio genérico de restaurante caseiro sem preços inventados.
+
+## id: restaurante-dona-vigari-jardim-umarizal
+- Nome: Restaurante Dona Vigari
+- Ramo: Restaurante de comida caseira (buffet, marmita, retirada e delivery)
+- Bairro/cidade: Jardim Umarizal, São Paulo - SP
+- O que vende ou faz: Comida caseira com buffet, retirada no local e delivery de marmitas (letreiro e bio). Foto publicada: filé à parmegiana com arroz e batata chips. Está no iFood, 99Food e Keeta. Preços: não encontrado (iFood bloqueado para leitura).
+- Horário: Parcial: segunda-feira 09:30–16:30; demais dias não aparecem no Google.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: rosa-magenta #C8509B (toldo da fachada), rosa-claro #F8C8D8 (fundo do logo no Instagram), vinho/magenta escuro #8E2457 (desenho do logo), branco; toalha xadrez vermelha e branca na foto do prato
+- Logo/personagem/mascote: Chapéu de chef com um coração no meio, desenhado em linha, acima de 'DONA VIGARI' em letras serifadas, com as frases 'Retirada no local • Buffet • Delivery' e 'Comida feita com amor' em arco e um raminho de folhas; tudo dentro de um círculo.
+- Frases e palavras da loja: Letreiro: 'DONA VIGARI', 'Retirada no local • Buffet • Delivery', 'Comida feita com amor', '@restaurantedonavigari'; bio: 'Restaurante de Comida Caseira | Delivery Marmita'.
+- Estilo da loja: simples e feminino: toldo rosa iluminado com spots, logo delicado de chef com coração; salão pequeno com cadeiras plásticas pretas e grade na porta
+- Links de fotos: https://www.google.com/maps/place/Restaurante+Dona+Vigari/data=!4m7!3m6!1s0x94ce5545cacc4081:0xc94d7233d04e26fc!8m2!3d-23.6272932!4d-46.75756!16s%2Fg%2F11p1kdryvj!19sChIJgUDMykVVzpQR_CZO0DNyTck https://www.instagram.com/restaurantedonavigari https://lh3.googleusercontent.com/grass-cs/AL4_8Wgy16b2p0gbZQZnCpUHEF8rkG-sVHW5LA4F3Y30TmBVvDBaGGDGmGit81N8nriaB9ZHoBV7hQyVWL-DFStIIMwWf_Cq-rQjLyLVQnRVQLQ5QuuIbSaoxKU6XGb6xcoxElvNMwakSO6ETvg=w900
+- Destaques: não encontrado (avaliações não aparecem sem login)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Dr. Hugo Lacorte Vitale, 413 - Jardim Umarizal, São Paulo - SP, 05756-370. Instagram @restaurantedonavigari: 98 seguidores, 1 post, link wa.me na bio (mesmo número do letreiro, não copiar). No Google o 'Pedir on-line' oferece iFood, 99Food e Keeta (paga taxa de app): o exemplo pode destacar marmita pedida direto no WhatsApp.
+
+## id: restaurante-parque-regina-parque-regina
+- Nome: Restaurante Parque Regina
+- Ramo: Restaurante de comida brasileira (categoria 'Restaurante brasileiro')
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: Foto principal do Google: prato feito com arroz, feijoada/feijão preto com linguiça e carnes, macarrão alho e óleo, couve refogada e torresmo/banana, acompanhado de limonada com limão. Cardápio e preços: não encontrado. Pedido online pelo Keeta (Google).
+- Horário: Parcial: o Google mostrou 'Fechado · Abre ter. às 11:00' e tem 'Outros horários'; semana completa não aparece.
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (sem logo nem fachada; a foto mostra mesa cinza #8A8D90, parede branca e louça branca)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: Google: 'Restaurante brasileiro', 'Se identifica como uma empresa de empreendedoras', 'Entrada com acessibilidade para pessoas em cadeira de rodas', 'Estacionamento com acessibilidade'.
+- Estilo da loja: simples e limpo (mesa cinza, parede branca, porta-guardanapo de madeira); fachada não encontrada
+- Links de fotos: https://www.google.com/maps/place/Restaurante+Parque+Regina/data=!4m7!3m6!1s0x94ce53005c84cfdd:0x602b1033453e8d13!8m2!3d-23.6326349!4d-46.7513568!16s%2Fg%2F11ycs8r19v!19sChIJ3c-EXABTzpQRE40-RTMQK2A https://lh3.googleusercontent.com/grass-cs/AL4_8Wia7DgetzbeAvd3XNui7SaUhKXS7MVvpdH-5RC5-V3sBQW0mcR9iFRjFSF-TMCnzNP9fCU6ecDTccy3TxLh38BxBDqDeJrWR6V6Uav9qQdN1iSpxxkmTi7zQeObqlrHqD5JNX0Wu0s9mtI=w900
+- Destaques: não encontrado (avaliações não aparecem sem login)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua José Antônio Bastos, 375 - Parque Regina, São Paulo - SP, 05775-120 (o Google diz 'Localizado em: Parque Regina'). Sem Instagram no Google. Um diretório de delivery lista um 'Pastel do Chef' no mesmo número da rua: pode dividir o endereço, não confirmado. Abre às 11h (almoço). Pouca informação: cardápio de almoço caseiro (pratos feitos/feijoada) sem preços inventados.
+
+## id: mottabar-bearia-vila-plana
+- Nome: Mottabar-bearia
+- Ramo: Barbearia com bar (bar-bearia)
+- Bairro/cidade: Vila Plana, São Paulo - SP
+- O que vende ou faz: Cortes masculinos (degradê/fade, cabelo e barba) com atendimento por ordem de chegada; bar com bebidas e drinks no salão (prateleiras de destilados); destaque 'Produtos' no Instagram (produtos à venda). São 3 unidades da marca. Preços: não encontrado.
+- Horário: Instagram (unidades 1 e 3): segunda 11h às 19h; terça a sexta até 21h; sábado 10h às 18h. Google: segunda-feira 11:00–19:00. Domingo: não encontrado.
+- Nota no Google: 4,8 (número de avaliações não aparece)
+- Cores dominantes: preto #111111 e dourado/amarelo #E8C547 (logo), tijolinho laranja #B5562F (parede), madeira (prateleiras), luz neon verde na fachada (foto de perfil) e laranja #E8742C nas paredes de uma unidade
+- Logo/personagem/mascote: Círculo preto com borda dourada: chapéu e bigode estilizado em forma de 'V' (lembra uma tesoura) em dourado, 'MOTTA' em letras douradas e 'BAR-BEARIA' embaixo. Numa unidade antiga o letreiro 'BAR ★ BEARIA' tem o desenho de um homem barbudo de óculos com chapéu e a faixa 'MOTTA'.
+- Frases e palavras da loja: Bio: 'Atendemos por ordem de chegada'; posts: 'Completamos 9 anos', 'Nossas três unidades funcionam de segunda a sábado, não precisa agendar e por ordem de chegada, escolha sua unidade favorita e vêm ficar na régua', 'Acesso fácil, próximo estação de metrô', 'Sextou'; placa interna: 'Sorria e tome um...'; destaques: 'começo de tudo', 'clientes', 'Amigos e Clientes', 'Produtos'.
+- Estilo da loja: rústico-industrial com bar: parede de tijolinho, prateleiras de madeira com garrafas, luminária pendente preta, cadeiras de barbeiro, piso xadrez preto e branco; fachada com palmeira e letreiro iluminado
+- Links de fotos: https://www.google.com/maps/place/Mottabar-bearia/data=!4m7!3m6!1s0x94ce5193f00a6343:0x1ce4b80a18107846!8m2!3d-23.6410138!4d-46.7459045!16s%2Fg%2F11fjxz_9vc!19sChIJQ2MK8JNRzpQRRngQGAq45Bw https://www.instagram.com/motta.barbearia https://lh3.googleusercontent.com/grass-cs/AL4_8WiKxQgRSjJ3jVRDHxpNEu96Zpp-5AunvEkt-rALrD4eRjU1iEabLUTdUX-QF4CKa4dP8tCd4LFuPiv_N2GwjvnSOL4alwFgepGX7LohrZZNLWO-jb6XM4XaEyeSqTFvMdWkhiHT=w900
+- Destaques: Avaliações do Google não aparecem sem login (nota 4,8); Instagram tem destaques 'clientes' e 'Amigos e Clientes' e vídeos de cortes degradê.
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: Av. das Belezas, 849 - Vila Plana, São Paulo - SP, 05731-250 (perto da estação Vila das Belezas, Linha 5-Lilás, citada nos posts). Instagram @motta.barbearia: 2.036 seguidores, 328 posts, link de WhatsApp na bio (não copiar). ATENÇÃO: eles atendem por ordem de chegada e dizem 'não precisa agendar', então o botão de WhatsApp deve ser 'chamar no WhatsApp/ver fila' e não 'agendar'. A marca tem 3 unidades; esta ficha é a da Av. das Belezas. O @mottabarbearia é outra barbearia (Dourados-MS), não usar.
