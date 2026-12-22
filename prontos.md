@@ -10,3 +10,13 @@
 - vila-grega-gastrobar-parque-esmeralda | https://duubgk.github.io/AUTODEV/exemplos/vila-grega-gastrobar-parque-esmeralda/ | 2026-12-21
 - sabor-da-terra-vila-pirajussara-campo-limpo | https://duubgk.github.io/AUTODEV/exemplos/sabor-da-terra-vila-pirajussara-campo-limpo/ | 2026-12-21
 - barbearia-ma-nel-jardim-campo-limpo | https://duubgk.github.io/AUTODEV/exemplos/barbearia-ma-nel-jardim-campo-limpo/ | 2026-12-21
+- val-barbearia-jardim-catanduva | https://duubgk.github.io/AUTODEV/exemplos/val-barbearia-jardim-catanduva/ | 2026-12-21
+- barbearia-leo-jardim-umarizal | https://duubgk.github.io/AUTODEV/exemplos/barbearia-leo-jardim-umarizal/ | 2026-12-21
+- js-barbearia-parque-esmeralda | https://duubgk.github.io/AUTODEV/exemplos/js-barbearia-parque-esmeralda/ | 2026-12-21
+- barbearia-brothers-jardim-mitsutani | https://duubgk.github.io/AUTODEV/exemplos/barbearia-brothers-jardim-mitsutani/ | 2026-12-21
+- barbearia-seu-mois-jardim-macedonia | https://duubgk.github.io/AUTODEV/exemplos/barbearia-seu-mois-jardim-macedonia/ | 2026-12-21
+- studio-v-viviane-ruzek-campo-limpo | https://duubgk.github.io/AUTODEV/exemplos/studio-v-viviane-ruzek-campo-limpo/ | 2026-12-21
+- studio-amanda-beauty-jardim-umuarama-campo-limpo | https://duubgk.github.io/AUTODEV/exemplos/studio-amanda-beauty-jardim-umuarama-campo-limpo/ | 2026-12-21
+- glow-hair-studio-de-beleza-jardim-umarizal | https://duubgk.github.io/AUTODEV/exemplos/glow-hair-studio-de-beleza-jardim-umarizal/ | 2026-12-21
+- studio-lara-mendes-jardim-umarizal-campo-limpo | https://duubgk.github.io/AUTODEV/exemplos/studio-lara-mendes-jardim-umarizal-campo-limpo/ | 2026-12-21
+- studio-ingrid-fernandes-jardim-mitsutani | https://duubgk.github.io/AUTODEV/exemplos/studio-ingrid-fernandes-jardim-mitsutani/ | 2026-12-21
