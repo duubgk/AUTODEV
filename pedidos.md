@@ -1796,3 +1796,419 @@ Quando o site estiver no ar, o Duet escreve o id e o link no prontos.md (ou ERRO
 - Destaques: Nota 4,6 no Google; Instagram com 899 seguidores; destaques 'CLIENTES' e 'PREPARATIVOS'
 - Seções: início, cardápio, sobre, avaliações, localização, contato
 - Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Monforte de Lemos, 660 - Jardim Umuarama, São Paulo - SP, 05783-170. JÁ TEM pedido online no Pedido Fácil (pedidofacil.online/1806, 'PIZZARIA LA FIORE, Rua Monforte de Lemos 12', entrega 30-40 min, retirada 25 min), link na bio. Possível mau encaixe pro cardápio prometido.
+
+## id: burgue-s-e-acai-ceg-jardim-macedonia
+- Nome: Burgue's e açaí CEG
+- Ramo: Hamburgueria e açaí
+- Bairro/cidade: Jardim Macedônia, São Paulo - SP
+- O que vende ou faz: Hambúrgueres/lanches e açaí (cardápio e preços não publicados)
+- Horário: Ter a sex e dom 10h–00h; sáb 10h–01h; seg fechado (dados do Google via exa.ai; Maps confirma qua 10:00–00:00)
+- Nota no Google: 4,6 (número de avaliações não aparece)
+- Cores dominantes: Fachada branca com porta de enrolar; piso e azulejos xadrez preto e branco (#000000/#FFFFFF); placa roxa de açaí (#6B2C91) com detalhes amarelos (#F5C400)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Lanchonete de bairro pequena e simples, mesas de madeira e cadeiras dobráveis, balcão com geladeira de bebidas
+- Links de fotos: https://www.google.com/maps/place/Burgue%27s+e+a%C3%A7a%C3%AD+CEG/data=!4m7!3m6!1s0x94ce536cafdb9b69:0x654fdd3e48d6de39!8m2!3d-23.6546015!4d-46.7862644!16s%2Fg%2F11gxh8qdlm!19sChIJaZvbr2xTzpQROd7WSD7dT2U ; https://lh3.googleusercontent.com/grass-cs/AL4_8WgJ35-Islw4azdqLew9pP4e_9OS_Hka-y7OjmQmWqR-jiDovQA_VGc9ckyy3OJTLyOYsuPjhiTgaV0eYLoKtUvE1OPAO-VDG-5Q5Xki_YiE99jHb1UiK4tzqG2EMPAOwevVAqc=w1200-h1200-k-no
+- Destaques: Resumo de avaliações (exa.ai): "Os lanches são os melhores"; alguns acham os preços um pouco altos
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Soriano de Albuquerque, 319 - Jardim Macedonia, São Paulo - SP, 05894-440. Sem Instagram/site encontrado; nenhum app de delivery visto no Maps. Foto do Maps mostra placa de açaí na porta.
+
+## id: lanchonete-do-bispo-jardim-macedonia
+- Nome: Lanchonete do bispo
+- Ramo: Lanchonete/bar
+- Bairro/cidade: Jardim Macedônia, São Paulo - SP
+- O que vende ou faz: Lanches e bebidas de bar (cardápio e preços não publicados)
+- Horário: Parcial: quarta 08:00–02:45 (Maps só mostra o dia atual)
+- Nota no Google: 4,6 (número de avaliações não aparece)
+- Cores dominantes: Parede verde-limão (#9ACD32), porta de aço verde-escura (#1F3B2D), mesa de sinuca vermelha (#C0392B), tijolinho aparente
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Bar/lanchonete de bairro bem simples, com mesa de sinuca na frente
+- Links de fotos: https://www.google.com/maps/place/Lanchonete+do+bispo/data=!4m7!3m6!1s0x94ce5375b6c13387:0x8d32570bc03676df!8m2!3d-23.6553502!4d-46.7885804!16s%2Fg%2F11f4pw6015!19sChIJhzPBtnVTzpQR33Y2wAtXMo0 ; https://lh3.googleusercontent.com/grass-cs/AL4_8WgqdbMQMsrKsz9juiJjzeRVAFiObLUbKyNojbJ72Be4Ms3mMPf7n5xJBu7b405argiVOFCaEu0SpoGCZ_uWDy2TrzwCQZctJ6Mcb7jnFL3Omm8qWDariaylbUzysylSnmkvRVY=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Francisco Antônio da Luz, 155 - Jardim Macedonia, São Paulo - SP, 05894-310. Google classifica como Bar. Sem Instagram, site ou app de delivery encontrados.
+
+## id: o-nosso-bar-pequeno-jardim-germania
+- Nome: # O Nosso Bar pequeno
+- Ramo: Bar e restaurante (barzinho com música ao vivo)
+- Bairro/cidade: Jardim Germânia, São Paulo - SP
+- O que vende ou faz: Drinks, petiscos, comida caseira e música ao vivo (sertanejo, forró); preços não publicados
+- Horário: Quarta a segunda, a partir das 18h (bio do Instagram); nesta quarta o Maps mostrou fechado, abrindo sáb. às 18h
+- Nota no Google: 4,5 (número de avaliações não aparece)
+- Cores dominantes: Banner preto (#111111) com letras amarelo-douradas (#F2B705) e brancas; ícones de caneca de chope; luz amarela quente no salão
+- Logo/personagem/mascote: Logo "#ONossoBar RESTAURANTE" com hashtag e ícone de canecas de chope brindando
+- Frases e palavras da loja: "O sabor tradicional caseiro"; "Barzinho em SP com drinks, petiscos e som ao vivo pra animar seu rolê!"; "O NOSSO Happy Hour, do nosso Jeito"; "Toda sexta feira música ao vivo"; "Sextou"
+- Estilo da loja: Bar animado e festivo, fachada de vidro com cobertura, balcão, bandeirinhas; noite com shows
+- Links de fotos: https://www.google.com/maps/place/%23+O+Nosso+Bar+pequeno/data=!4m7!3m6!1s0x94ce53c5855802d3:0x736c83ab1db4058f!8m2!3d-23.6579725!4d-46.7605565!16s%2Fg%2F11rhdsx6_7!19sChIJ0wJYhcVTzpQRjwW0HauDbHM ; https://lh3.googleusercontent.com/grass-cs/AL4_8Wj5obfgnZaNGOKYwfy1M3pKMqTg8Dig2HG7AYxIGFmocAb-cb7HtmE1g6hT0Rqgg7KpwclA-p6yh2CzcoZ1YT7RDC3NQwQbiMBu1Lnm8NN3E_K5r8HVL0GWym5DF2rcx6OIPFs=w1200-h1200-k-no ; https://www.instagram.com/onossobar.2018/ ; https://www.instagram.com/o.nossobar_/
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Av. Agostinho Rubin, 380 - Jardim Germania, São Paulo - SP, 05848-000. Instagram @onossobar.2018 com ~25 mil seguidores e destaque "Agenda Fixa"; JÁ TEM um site Wix no link da bio (wixsite) e recebe pedidos pelo Keeta via Google — conferir antes de enviar. Maps: empresa que acolhe a comunidade LGBTQ+.
+
+## id: bar-e-restaurante-reboucas-pinheiros
+- Nome: Bar e Restaurante Rebouças
+- Ramo: Bar e restaurante
+- Bairro/cidade: Pinheiros, São Paulo - SP
+- O que vende ou faz: Restaurante/bar de esquina (cardápio e preços não publicados)
+- Horário: Parcial: quarta 06:00–23:00 (Maps só mostra o dia atual)
+- Nota no Google: 4,5 (número de avaliações não aparece)
+- Cores dominantes: Prédio bege (#E8DCC0) de esquina, toldo vinho/vermelho (#8E1B1B), placa "Rebouças" colorida (amarelo, verde e vermelho)
+- Logo/personagem/mascote: Placa com o nome "Rebouças" em letras coloridas
+- Frases e palavras da loja: "Rebouças" (placa)
+- Estilo da loja: Bar-restaurante tradicional de esquina, com mesas de madeira na calçada e geladeira de refrigerante
+- Links de fotos: https://www.google.com/maps/place/Bar+e+Restaurante+Rebou%C3%A7as/data=!4m7!3m6!1s0x94ce5735ff15a567:0x5352ca50d4403176!8m2!3d-23.567969!4d-46.6882856!16s%2Fg%2F11swcx4478!19sChIJZ6UV_zVXzpQRdjFA1FDKUlM ; https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5GhKAWn0CyQDBLwYkRATFtTU96zcl0GCk9dTBVORfv0TFf4ywRBM93WGRUiZebvcF1jsfU2eLXSsm6HrGkv9RnrqIbH8K3IC822rQPs4vDOjjJvahcHS9AmfexnGevCPKUSYAZg=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. dos Pinheiros, 1103 - Pinheiros, São Paulo - SP, 05422-012. ATENÇÃO: fica em Pinheiros (zona oeste), fora da região do lote. Recebe pedidos pelo Keeta via Google. Sem Instagram/site encontrado.
+
+## id: barbearia-peniel-vila-suzana-vila-suzana
+- Nome: Barbearia Peniel-vila suzana
+- Ramo: Barbearia por assinatura
+- Bairro/cidade: Vila Suzana, São Paulo - SP
+- O que vende ou faz: Corte de cabelo R$ 54,99; corte na tesoura R$ 65; corte e barba R$ 105; barboterapia R$ 90; sobrancelha na navalha R$ 25; limpeza facial (máscara negra) R$ 50; platinado a partir de R$ 200; prótese capilar; planos de assinatura
+- Horário: Parcial: quarta 10:00–20:00 (Maps); página de agendamento dizia "Aberto até 21:00"
+- Nota no Google: 4,9 (número de avaliações não aparece)
+- Cores dominantes: Interior preto (#1A1A1A) com tijolinho aparente (#A0522D), luzes brancas embutidas; capas pretas com logo
+- Logo/personagem/mascote: Logo "PENIEL" (marca registrada ®) nas capas
+- Frases e palavras da loja: "Bem-vindo à sua barbearia por assinatura"; "+ de 1.000 assinantes"; "Agende seu horário"
+- Estilo da loja: Barbearia moderna e urbana, tijolo aparente, cadeiras pretas, iluminação de trilho
+- Links de fotos: https://www.google.com/maps/place/Barbearia+Peniel-vila+suzana/data=!4m7!3m6!1s0x94ce5755f40774c1:0x731f9ac6b42deb40!8m2!3d-23.619338!4d-46.731617!16s%2Fg%2F11f79tbrz5!19sChIJwXQH9FVXzpQRQOsttMaaH3M ; https://lh3.googleusercontent.com/grass-cs/AL4_8WiqEJsI6MuFNGejsiSh9ORgO4hHDRs_DHJVX3fJyKUqLJlHOVU4xj4fLmLDLL2ZOSYb67zOfSPUqvcJKmK1wBLbLgdBRObc07r73sieGTAkjlhHhYDVXo7MwmQqU0vr8M1T9zmuMGcOfsna=w1200-h1200-k-no ; https://www.instagram.com/barbearia_peniel/ ; https://barbeariapeniel.bemp.online/680
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: R. Dr. Francisco Degni, 132 - Vila Suzana, São Paulo - SP, 05665-050 (Unidade 1 Vila Suzana/Paraisópolis). ATENÇÃO: é rede com unidades em Paraisópolis, Morumbi, Moema e Butantã, 16 mil seguidores, agenda própria no Bemp (link haircut.tech do Maps está quebrado) — provável mau encaixe. Destaques do Instagram: Unidades, Prótese, Kids, Assinatura, Espaço.
+
+## id: boby-barbershop-jardim-macedonia
+- Nome: Boby.barbershop
+- Ramo: Barbearia
+- Bairro/cidade: Jardim Macedônia, São Paulo - SP
+- O que vende ou faz: Cortes degradê/fade, risquinhos/freestyle, botox capilar (preços não publicados)
+- Horário: Parcial: quarta 09:00–19:00 (Maps só mostra o dia atual)
+- Nota no Google: 4,3 (número de avaliações não aparece)
+- Cores dominantes: Paredes pintadas de galáxia azul-escuro/preto com estrelas (#0B1A3A), neon azul (#3FA9F5) e vermelho (#E53935); interior com azulejo branco
+- Logo/personagem/mascote: Letreiro neon "BOBY BARBER SHOP" (BOBY e SHOP em azul, BARBER em vermelho); mural do Goku (Dragon Ball) na entrada e mural de asas
+- Frases e palavras da loja: "Nunca Foi Sorte Sempre foi Deus"; "Acompanha time, botox"
+- Estilo da loja: Barbearia de quebrada estilosa, grafite/geek, ambiente jovem com bancos de madeira na calçada
+- Links de fotos: https://www.google.com/maps/place/Boby.barbershop/data=!4m7!3m6!1s0x94ce53260aefd76f:0x9c04a878b80b476a!8m2!3d-23.6534715!4d-46.7913439!16s%2Fg%2F11mtd2wxms!19sChIJb9fvCiZTzpQRakcLuHioBJw ; https://lh3.googleusercontent.com/grass-cs/AL4_8WjInAQgv3KhsU55Kyze6Ryn5DwfBJVcPPGn-kTlKTi4kzooSB462EXfU_wwUIM-Wk20tYklpeDOxST7y0VQjvLVFJHfA_JcFH6vAqh7nPyBOYlMXxmcvfPBGh8emqgEmYlRPi9v=w1200-h1200-k-no ; https://www.instagram.com/boby.barbershop/
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Louis Boulogne, 57 - Jardim Macedonia, São Paulo - SP, 05894-350. Instagram @boby.barbershop com ~7,1 mil seguidores (bio cita vários barbeiros da equipe). Sem agendamento online encontrado.
+
+## id: saint-barbearia-jardim-umuarama
+- Nome: Saint barbearia
+- Ramo: Barbearia
+- Bairro/cidade: Jardim Umuarama, São Paulo - SP
+- O que vende ou faz: Corte R$ 40; barba R$ 40; corte+barba R$ 75; corte+barba+sobrancelha R$ 90; barboterapia R$ 70; corte+pigmentação R$ 65; corte+selagem R$ 115; sobrancelha R$ 20; plano "Corte 4 vezes no mês" R$ 139,90
+- Horário: Seg a sáb 09h–12h e 13h–20h (AppBarber)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Cinza cimento queimado (#8A8A8A), branco, preto; cadeiras vermelhas (#D32F2F) e LED amarelo-quente nos espelhos
+- Logo/personagem/mascote: Logo "SAINT BARBEARIA" em letras finas, com o A sem traço (Λ), preto e branco (tapete e uniformes)
+- Frases e palavras da loja: "ESPECIALISTAS EM IMAGEM MASCULINA®"; "Para homens que procuram a sua melhor versão!"; "AGENDE SEU HORÁRIO"
+- Estilo da loja: Barbearia moderna e minimalista, paredes de cimento queimado, espelhos iluminados, atende família e crianças
+- Links de fotos: https://www.google.com/maps/place/Saint+barbearia/data=!4m7!3m6!1s0x94ce53a0f8d2601f:0x7b08c5a6648a2793!8m2!3d-23.6479332!4d-46.7720741!16s%2Fg%2F11zx72bl24!19sChIJH2DS-KBTzpQRkyeKZKbFCHs ; https://lh3.googleusercontent.com/grass-cs/AL4_8Wivmx_CxjPoe-8k1LvtBbAfbuRP5oWY5dMVYiJ4XtpJBHAgMpDEtS8hAGiquV3FP62tk5iapifusxkWCxx-sx4GrAeNIhT09YLbGfSjdunVgqZe65f1pfLlIv_qmBzraTRRSy2ueUw1dek=w1200-h1200-k-no ; https://www.instagram.com/barbearia.saint/ ; https://sites.appbarber.com.br/saintbarbearia-ifln
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: R. Odemis, 32 - Jardim Umuarama, São Paulo - SP, 05783-180. Agendamento: sites.appbarber.com.br/saintbarbearia-ifln (lista completa de serviços e preços lá). Comodidades no AppBarber: wi-fi, estacionamento, acessibilidade, atende crianças. Instagram ~480 seguidores.
+
+## id: barbearia-soares-jardim-germania
+- Nome: Barbearia Soares
+- Ramo: Barbearia
+- Bairro/cidade: Jardim Germânia, São Paulo - SP
+- O que vende ou faz: Corte R$ 50; barba R$ 50; corte e barba R$ 90; combo corte+barba+sobrancelha R$ 100; barba c/ esfoliação R$ 80; corte infantil R$ 50; progressiva/selagem a partir de R$ 100; platinado a partir de R$ 280
+- Horário: Ter a sex 10h–14h e 15h–20h; sáb 08h–14h e 15h–18h (AppBarber)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Branco, preto (uniformes e cadeira capitonê) e cinza (piso)
+- Logo/personagem/mascote: Logo "SOARES" com brasão/escudo preto na parede
+- Frases e palavras da loja: "Seja bem-vindo a Barbearia Soares!"; "Mais do que um corte, uma experiência de estilo, cuidado e confiança."; "autoestima renovada"
+- Estilo da loja: Barbearia nova, limpa e clean, poucas cadeiras, equipe de uniforme preto
+- Links de fotos: https://www.google.com/maps/place/Barbearia+Soares/data=!4m7!3m6!1s0x94ce536e80a79f89:0xedd8d65f7d6ab58e!8m2!3d-23.657891!4d-46.7609611!16s%2Fg%2F11z_rz7vs_!19sChIJiZ-ngG5TzpQRjrVqfV_W2O0 ; https://lh3.googleusercontent.com/grass-cs/AL4_8WiW2ixdW0NehYO6gmKawee_cfNfZg7hR2mIkuQ7_0goEaVJqd7dtwYXWY9gTcPq-sGJPnaYvzZQnItoud17o75AsMzQIZqbMetcRIPNH8_LPqZlgpiDVUEzQubkf7ojIiWl9mWtsJofc1s=w1200-h1200-k-no ; https://sites.appbarber.com.br/barbeariasoares2026
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: Av. Agostinho Rubin, 431 - Jardim Germania, São Paulo - SP, 05848-000. Agendamento: sites.appbarber.com.br/barbeariasoares2026 (nome lá: Barbearia Soares 431). Pagamento: dinheiro, crédito, débito, PIX. Instagram não encontrado (o @barbeariasoarres é de Rio Verde, outra empresa).
+
+## id: raimundo-barber-vila-prel
+- Nome: Raimundo Barber
+- Ramo: Barbearia
+- Bairro/cidade: Vila Prel, São Paulo - SP
+- O que vende ou faz: Corte R$ 45; barba express R$ 25; barbaterapia R$ 40; corte e barba express R$ 70; corte e sobrancelha R$ 55; botox R$ 90; progressiva a partir de R$ 90; limpeza de pele R$ 40; "Dia de rei" R$ 150
+- Horário: Seg, ter, qui e sex 10h–12h e 13h–21h; sáb 10h–12h e 13h–19h30; quarta fechado (AppBarber)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Cinza (parede tipo mármore/cimento), branco, LED branco no espelho, prateleiras de madeira
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Barbearia moderna com espelho de LED e prateleira de produtos; foco em degradê com desenho
+- Links de fotos: https://www.google.com/maps/place/Raimundo+Barber/data=!4m7!3m6!1s0x94ce5317c0d0c183:0xa4f05a02a101f4d1!8m2!3d-23.6484024!4d-46.7548251!16s%2Fg%2F11vyzy5qwk!19sChIJg8HQwBdTzpQR0fQBoQJa8KQ ; https://lh3.googleusercontent.com/grass-cs/AL4_8WjGn0pexTR9juHaBK_-a8rLNJjo5s6w-Mz8u_pC7QOcqEvmLwJrc-ILkZsczKoeSevicGPXUKbA6svVzGMg2VTuBkx3XK9fowHhE51fh_6kVBo1h5s2qm34IYBgXhlB-wuCr8aQqg=w1200-h1200-k-no ; https://sites.appbarber.com.br/raimundobarberbarbearia-h
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: Estr. do Campo Limpo, 117 - Vila Prel, São Paulo - SP, 05777-000. Agendamento: sites.appbarber.com.br/raimundobarberbarbearia-h; vários serviços com "plano disponível para contratação" (assinatura). Instagram não encontrado.
+
+## id: barbearia-lexux-campo-limpo
+- Nome: Barbearia Lexux
+- Ramo: Barbearia
+- Bairro/cidade: Campo Limpo, São Paulo - SP
+- O que vende ou faz: Cabelo R$ 45; barba R$ 40; cabelo+barba R$ 80; sobrancelha R$ 15; pezinho R$ 20; limpeza de pele R$ 35; selagem R$ 120; luzes R$ 80; platinado R$ 170
+- Horário: Parcial: quarta 09:00–20:00 (Maps só mostra o dia atual)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Verde-escuro (#1E5A43) com dourado (#C9A227), preto (cadeiras capitonê), piso amadeirado
+- Logo/personagem/mascote: Logo "LEXUX BARBEARIA" em letras douradas com uma navalha estilizada em cima, na parede verde
+- Frases e palavras da loja: "Estilo, precisão e atitude"; "Adivinha quem vai passar o Natal cabeludo e barbudo se não se organizar"
+- Estilo da loja: Barbearia premium nova: parede verde, letreiro dourado, cadeiras pretas capitonê, LED no teto
+- Links de fotos: https://www.google.com/maps/place/Barbearia+Lexux/data=!4m7!3m6!1s0x94ce53316e3c63a3:0x5a00a6a26e690c24!8m2!3d-23.6354349!4d-46.7761057!16s%2Fg%2F11nvvt080d!19sChIJo2M8bjFTzpQRJAxpbqKmAFo ; https://lh3.googleusercontent.com/grass-cs/AL4_8WgqnX9uM7SSLnTKzNPYzm9o8vRbFpkflwuvHuG7tOOD7pLFm5yO59FCwBC9VDc-T2iISHnEZjQ38QCyJTdSUcVHsFPaHtKFYTOMuoXaiGbB_95rmpIaYTROt2pGIZGfY3hbiceycvBZP1ZB=w1200-h1200-k-no ; https://www.instagram.com/lexuxbarbearia/ ; https://sites.appbarber.com.br/lexuxbarbearia-9prn
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: Av. Carlos Lacerda, 261 - Campo Limpo, São Paulo - SP, 05789-000. Agendamento AppBarber: sites.appbarber.com.br/lexuxbarbearia-9prn (o site do Maps aponta para sistema.appbarber genérico). Instagram @lexuxbarbearia ~250 seguidores.
+
+## id: san-francisco-barbershop-jardim-macedonia
+- Nome: SAN FRANCISCO BARBERSHOP
+- Ramo: Barbearia
+- Bairro/cidade: Jardim Macedônia, São Paulo - SP
+- O que vende ou faz: não encontrado
+- Horário: Parcial: quarta 10:00–21:00 (Maps); Fresha diz seg a sáb 10h–20h e dom 10h–16h (não confirmado)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: https://www.google.com/maps/place/SAN+FRANCISCO+BARBERSHOP/data=!4m7!3m6!1s0x94ce538d9b093765:0x5d45e91371e58b55!8m2!3d-23.6523589!4d-46.7912868!16s%2Fg%2F11qnjg3v_w!19sChIJZTcJm41TzpQRVYvlcRPpRV0
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: R. José Botelho Carvalho, 47 - Jardim Macedonia, São Paulo - SP, 05894-340. O link de agendamento do Maps (sites.appbarber.com.br/sanfranciscobarbershop-3n) dá erro 404 — conferir antes de prometer. Sem foto no Maps e sem Instagram encontrado.
+
+## id: ellos-barbearia-parque-regina
+- Nome: Ellos Barbearia
+- Ramo: Barbearia
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: Corte R$ 50; barba R$ 45; corte e barba (promoção) R$ 90; sobrancelha R$ 15; pezinho R$ 25; luzes a partir de R$ 95; nevou R$ 100; botox R$ 90; limpeza de pele R$ 45
+- Horário: Ter 10h–12h e 13h–18h; qua 09h–12h e 14h–20h; qui 09h–12h e 14h–21h; sex 08h–12h e 14h–21h; sáb 08h–12h e 13h–21h (AppBarber)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "Seu estilo começa aqui."; "cortes modernos, clássicos e personalizados"; "autoestima, confiança e um visual impecável em cada atendimento"
+- Estilo da loja: não encontrado
+- Links de fotos: https://www.google.com/maps/place/Ellos+Barbearia/data=!4m7!3m6!1s0x94ce530024efe62f:0xd157bad018a2a419!8m2!3d-23.6335632!4d-46.7569216!16s%2Fg%2F11npsy145k!19sChIJL-bvJABTzpQRGaSiGNC6V9E ; https://sites.appbarber.com.br/ellosbarbearia-e93r
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: R. Inácio Manuel Tourinho, 20 - Parque Regina, São Paulo - SP, 05773-070. Agendamento: sites.appbarber.com.br/ellosbarbearia-e93r. Sem foto no Maps; a descrição do AppBarber cita o Instagram pessoal do barbeiro (não usar). O @ellosbarbearia é de Recife (outra empresa).
+
+## id: sandrinha-cabeleleira-jardim-umarizal
+- Nome: Sandrinha Cabeleleira
+- Ramo: Salão de beleza (cabeleireira)
+- Bairro/cidade: Jardim Umarizal, São Paulo - SP
+- O que vende ou faz: Cortes femininos (ex.: chanel liso na foto do Maps); preços não publicados
+- Horário: Parcial: quarta 09:00–18:30 (Maps só mostra o dia atual)
+- Nota no Google: 4,5 (número de avaliações não aparece)
+- Cores dominantes: Branco (interior simples)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Salão de bairro simples e acolhedor
+- Links de fotos: https://www.google.com/maps/place/Sandrinha+Cabeleleira/data=!4m7!3m6!1s0x94ce540ffbda4995:0xa458ae7055150d96!8m2!3d-23.6197834!4d-46.7577924!16s%2Fg%2F1ptykp6w_!19sChIJlUna-w9UzpQRlg0VVXCuWKQ ; https://lh3.googleusercontent.com/grass-cs/AL4_8Wjl5o-5FdG7hXe6CuPFFw6B38VZsUqzL0CSBRh6PWvtAyV2F9FB952CVaHPYd6lhGALa2qKLJrwkczFKgdktkECU8Xv6rE-9VJbBPPTq3rzVVPuBNhUdmeIvnKfENfXdF9jxN3Rbg=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: Estr. do Campo Limpo, 5574 - Jardim Umarizal, São Paulo - SP, 05787-000. Maps tem um link bit.ly como botão de ação (não abriu sem consentimento de cookies). Sem Instagram encontrado.
+
+## id: cabeleireiro-e-barbearia-pedro-hair-parque-regina
+- Nome: Cabeleireiro e Barbearia Pedro hair 💈
+- Ramo: Cabeleireiro unissex e barbearia
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: Corte masculino degradê R$ 38; corte social R$ 38; barba R$ 38; corte+sobrancelha R$ 53; corte+barba R$ 76; corte+barba+sobrancelha R$ 91; pezinho R$ 15; serviços femininos e estética regenerativa (preços na agenda)
+- Horário: Ter a sáb 9h–19h; dom 9h–12h; seg fechado (dados do Google via exa.ai); nesta quarta o Maps mostra 09:00–18:00
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Branco e preto (uniforme), ambiente claro
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "Seu visual, nossa paixão!"; "Agende seu horário."
+- Estilo da loja: Salão unissex familiar e tradicional, atende homens e mulheres
+- Links de fotos: https://www.google.com/maps/place/Cabeleireiro+e+Barbearia+Pedro+hair+%F0%9F%92%88/data=!4m7!3m6!1s0x94ce53c7dfdb5fcf:0x4002b7d45f792dbf!8m2!3d-23.6342353!4d-46.7579096!16s%2Fg%2F11fy57ks2q!19sChIJz1_b38dTzpQRvy15X9S3AkA ; https://lh3.googleusercontent.com/grass-cs/AL4_8Wha_3OntE9W_F7MqnWNEmGuvV36rQ5iRG6-KbMaN9RN3OtYIfRJmAnGIhttpyIdOerO0KgRxBDzAruejAISog7bmu2lfR-zstvS87OKtpKcFgddzkIIuS3PVO6undUrdbHVrmc0RbNcEKM=w1200-h1200-k-no ; https://pedro-hair-cabeleireiro-unissex.domagenda.com/
+- Destaques: Resumo de avaliações (exa.ai): atendimento cordial e competente, resultados impecáveis em corte, escova e progressiva, ambiente agradável e confortável
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: R. Nelson Brissac, 1176 - Parque Regina, São Paulo - SP, 05773-110. Agendamento: pedro-hair-cabeleireiro-unissex.domagenda.com (21 serviços masculinos, 28 femininos, 1 de estética). Fonte exa.ai indica ~201 avaliações. Maps: empresa que acolhe a comunidade LGBTQ+.
+
+## id: pizzaria-e-pastelao-milena-jardim-ana-maria
+- Nome: Pizzaria e pastelão Milena
+- Ramo: Pizzaria e pastelaria
+- Bairro/cidade: Jardim Ana Maria, São Paulo - SP
+- O que vende ou faz: Pizza, pastelão e pastel frito, com delivery (sabores vistos: cheddar, portuguesa, carne seca, mussarela com azeitona); preços não publicados
+- Horário: Parcial: quarta 19:00–04:00 (Maps); bio: "Aberto hoje até as 04:00 da manhã"
+- Nota no Google: 4,4 (número de avaliações não aparece)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "Pizza, pastelão e pastel frito"; "Temos delivery"; "Campo limpo zona sul"; "Aberto hoje até as 04:00 da manhã"
+- Estilo da loja: Pizzaria de bairro madrugadora, fotos de preparo na bancada
+- Links de fotos: https://www.google.com/maps/place/Pizzaria+e+pastel%C3%A3o+Milena/data=!4m7!3m6!1s0x94ce54088a1df669:0x3ff88526b6d7c0ba!8m2!3d-23.6267291!4d-46.758436!16s%2Fg%2F11fxv2q6dg!19sChIJafYdighUzpQRusDXtiaF-D8 ; https://lh3.googleusercontent.com/grass-cs/AL4_8Wh8nCYK6Igxhh5DdH_25TsbLZ99oEBK1BfYZ4_blZhifhCNb3V1q_TtNqx4jrP_QmHsf7pPt2C7wUCv1SJsx-Zb2FOyzU1BJbIPcb6wXN1hZ3VWbHHFnrcYuKJAGVOQmO3zmQ=w1200-h1200-k-no ; https://www.instagram.com/pizzariamilena/ ; https://www.facebook.com/PizzariaMilenaPastelao/
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Diogo Martins, 319 - Jardim Ana Maria, São Paulo - SP, 05757-120. Instagram @pizzariamilena ~1,9 mil seguidores, destaques "Pastelões!" e "INFORMAÇÕES". Recebe pedidos pelo Keeta via Google; pedido também pelo WhatsApp da bio.
+
+## id: pizzaria-nonna-mangiare-campo-limpo-jardim-ana-maria
+- Nome: Pizzaria Nonna Mangiare - Campo limpo
+- Ramo: Pizzaria e esfiharia
+- Bairro/cidade: Jardim Ana Maria, São Paulo - SP
+- O que vende ou faz: Pizzas salgadas e doces, borda artesanal e esfihas (inclusive doces); salão, delivery e retirada; preços não publicados
+- Horário: Parcial: quarta 18:00–00:00 (Maps só mostra o dia atual)
+- Nota no Google: 4,4 (número de avaliações não aparece)
+- Cores dominantes: Vermelho (#D7261E) com faixas amarelas (#F5C400) na fachada; salão com tijolinho e madeira
+- Logo/personagem/mascote: Logo "Pizzaria Nonna Mangiare — A melhor da região" com mascote de vovó (nonna)
+- Frases e palavras da loja: "O sabor que conquista no primeiro pedaço!"; "A melhor da região"; "Domingo é dia de pedir pizza"; "Às vezes, tudo que você precisa é pedir uma esfiha doce"
+- Estilo da loja: Pizzaria familiar com salão aconchegante e marketing ativo em vídeos
+- Links de fotos: https://www.google.com/maps/place/Pizzaria+Nonna+Mangiare+-+Campo+limpo/data=!4m7!3m6!1s0x94ce550a1dc98395:0xe39ab5a5bf82e24a!8m2!3d-23.6258608!4d-46.7621727!16s%2Fg%2F11rk5dnv7s!19sChIJlYPJHQpVzpQRSuKCv6W1muM ; https://lh3.googleusercontent.com/grass-cs/AL4_8WhrRqfXSLeKezYwqcVr_NQN9DWHHz5QT52HhppwCgGW-OGG2vV-Eew7A5_tC9dD3u64VKEdm7XvdRIBQCS1pNt-v6B3Pw_BLp7norsVuwbg0fwkMw1wSvHPNvcDLfeJWhhrJRRw8FgOgK7u=w1200-h1200-k-no ; https://www.instagram.com/nonnamangiare/ ; https://linktr.ee/nonnageral
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Guilherme Mainard, 306 - Jardim Ana Maria, São Paulo - SP, 05757-180. Tem 2 unidades (Capão Redondo e Campo Limpo), Instagram ~8,7 mil seguidores com destaques Pizzas Salgadas, Borda artesanal, Pizzas Doces, Depoimentos. Recebe pedidos pelo Keeta via Google; linktree com links por unidade.
+
+## id: pizzaria-discovery-parque-regina
+- Nome: Pizzaria Discovery
+- Ramo: Pizzaria
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: 50+ sabores, ex.: Mussarela R$ 45 (broto R$ 32), Calabresa R$ 45 (broto R$ 39), Portuguesa R$ 50 (broto R$ 35), Discovery R$ 60 (broto R$ 42), Camarão R$ 70; doces como Brigadeiro R$ 50; marmitex seg–sex no almoço
+- Horário: 19h às 00h durante a semana e 19h à 01h nos fins de semana (bio do Instagram)
+- Nota no Google: 4,4 (número de avaliações não aparece)
+- Cores dominantes: Laranja (#F7841E) e branco, com contorno marrom-escuro (#3B2314) no logo
+- Logo/personagem/mascote: Mascote chef de bigode e chapéu branco segurando pizza e fazendo joinha; logo "Pizzaria Discovery" em letras laranja grossas
+- Frases e palavras da loja: "Melhor Pizza da região"; "Entrega rápida"; "Bordas grátis todos os dias"; "Temos marmitex"
+- Estilo da loja: Pizzaria delivery de bairro, cardápio colorido em laranja
+- Links de fotos: https://www.google.com/maps/place/Pizzaria+Discovery/data=!4m7!3m6!1s0x94ce53e43fa70a4b:0xd91ae3151eece665!8m2!3d-23.6367227!4d-46.7548523!16s%2Fg%2F11cs69r9v2!19sChIJSwqnP-RTzpQRZebsHhXjGtk ; https://lh3.googleusercontent.com/grass-cs/AL4_8WjTXGhdgQptRqNig0XtcNCMm4rM6zVl_ZUc36EzNDcbem1WdIv5CmsMmeyvM-Y36L_KiZ3k_V_n71UDx3COJaGkaGQj0ZwhKzu-3gAExPrv6RJoKkoZEJNmDog_-QmuCePU6kDitQ=w1200-h1200-k-no ; https://i.ibb.co/h1DbsvXY/CARD-PIO-PIZZARIA-DISCOVERY-OK.png ; https://www.instagram.com/discoverypizzaria/ ; https://www.instagram.com/pizzariadiscovery/
+- Destaques: Resumo de avaliações (exa.ai): pizza saborosa com recheio generoso, borda recheada grátis, atendimento personalizado, preço acessível; alguns citam demora na entrega
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua Professor Leitão da Cunha, 276 - Parque Regina, São Paulo - SP, 05775-200. Cardápio completo com preços está numa imagem (link ibb.co no site do Maps). Pedido pelo WhatsApp via Google. Panfleto antigo cita promoções e marmitex R$ 12,99 (conferir se vale). Entrega em Pq. Regina, Pq. Arariba, Morumbi Sul, Vila Andrade.
+
+## id: mrl-lanchonete-jardim-mitsutani
+- Nome: MRL lanchonete
+- Ramo: Lanchonete
+- Bairro/cidade: Jardim Mitsutani, São Paulo - SP
+- O que vende ou faz: Lanches e porções (ex.: batata frita com cheddar e bacon na foto do Maps); preços não publicados
+- Horário: Parcial: quarta 11:00–00:00 (Maps; outros horários 11:00–16:30 e 18:00–23:30)
+- Nota no Google: 4,5 (número de avaliações não aparece)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: https://www.google.com/maps/place/MRL+lanchonete/data=!4m7!3m6!1s0x94ce5514be5dbdaf:0x6b2b72285ec36dd0!8m2!3d-23.6446154!4d-46.7803039!16s%2Fg%2F11n_lzg14m!19sChIJr71dvhRVzpQR0G3DXihyK2s ; https://lh3.googleusercontent.com/grass-cs/AL4_8Wiv8T3lb6qENEvu8Wop6cgCInHr7W_8sV4LAGeb51H4YmHulX76sviqwHuuwZUppVWJGbdj8IqtDxP8pi8DdauGKDe8dONcjFZKM9b3k3Yx39qV_DH30ILRP1_LZW6Uw1Io9Xc=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Vitoriano de Oliveira, 352 - Jardim Mitsutani, São Paulo - SP, 05791-280. Sem Instagram, site ou app de delivery encontrados. Maps: empresa que acolhe a comunidade LGBTQ+.
+
+## id: amarelinhos-restaurante-jardim-germania
+- Nome: Amarelinhos Restaurante
+- Ramo: Restaurante de comida caseira
+- Bairro/cidade: Jardim Germânia, São Paulo - SP
+- O que vende ou faz: Comida caseira e pratos feitos; feijoada completa aos sábados; preços não publicados
+- Horário: Parcial: quarta 11:00–17:00 (Maps só mostra o dia atual)
+- Nota no Google: 4,4 (número de avaliações não aparece)
+- Cores dominantes: Amarelo (pelo nome), madeira rústica e vermelho da pimenta nas fotos de prato
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "SÁBADO É DIA DE FEIJOADA NO AMARELINHOS!"; "bem servida e com aquele temperinho caseiro que você ama"; "Restaurante comida caseira"
+- Estilo da loja: Restaurante popular de almoço, comida caseira caprichada
+- Links de fotos: https://www.google.com/maps/place/Amarelinhos+Restaurante/data=!4m7!3m6!1s0x94ce534c37cc6899:0x35dfb7f499b2544b!8m2!3d-23.6575956!4d-46.7609221!16s%2Fg%2F11hjb21wlf!19sChIJmWjMN0xTzpQRS1SymfS33zU ; https://lh3.googleusercontent.com/grass-cs/AL4_8Wg1P64zTBUjs00Pm8VkzZh-Xa4XC5U9owBKCAvo0E4WBMzya_iw_482CiVAzjUMUfhLMMUt5KeMylXp4YqrcopvsRKVohHJLjjtWS9goCQq8IISg1fTrSTuBMuvOrIYa5KACvjqtw=w1200-h1200-k-no ; https://www.facebook.com/p/Amarelinhos-Restaurante-100075781582841/
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Av. Agostinho Rubin, 440 - Jardim Germania, São Paulo - SP, 05848-000. Facebook ativo (post de 19/12 sobre feijoada), mesas ao ar livre. Recebe pedidos pelo Keeta via Google. Sem Instagram encontrado.
+
+## id: churrascaria-parque-regina
+- Nome: Churrascaria
+- Ramo: Churrascaria/marmitaria
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: Churrasco no almoço e marmitex (foto do Maps: linguiça assada com arroz, batata e acompanhamentos); preços não publicados
+- Horário: Parcial: quarta 12:00–15:30 (Maps só mostra o dia atual)
+- Nota no Google: 4,5 (número de avaliações não aparece)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Churrasco na brasa servido em marmitex de alumínio
+- Links de fotos: https://www.google.com/maps/place/Churrascaria/data=!4m7!3m6!1s0x94ce53b1a03a4d69:0xccaa38f625706bb6!8m2!3d-23.6343637!4d-46.7537708!16s%2Fg%2F11fs693031!19sChIJaU06oLFTzpQRtmtwJfY4qsw ; https://lh3.googleusercontent.com/grass-cs/AL4_8WhgflERV1FEHImR73p-hwj7QRGewrW2lo-YYRGvp3pCXDY5l4jp9HQCpa4kcD-XrLN5mjrL6Cm36t1ZOpyrZAb7ajhgb92C5pBzYWJ20mVcigsKg8wYur6f9VX0XtWQSS0gTDIC=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua Professor Leitão da Cunha, 1041 - Parque Regina, São Paulo - SP, 05775-230. No Google o nome é só "Churrascaria" (sem marca própria encontrada). Sem Instagram, site ou app de delivery.
+
+## id: jb-barbearia-jardim-macedonia
+- Nome: JB Barbearia
+- Ramo: Barbearia
+- Bairro/cidade: Jardim Macedônia, São Paulo - SP
+- O que vende ou faz: Corte masculino R$ 15,00 (placa na fachada)
+- Horário: Seg a sáb 9h–20h; dom 9h–13h (Fresha, dados do Google; Maps confirma qua 09:00–20:00)
+- Nota no Google: 4,2 (número de avaliações não aparece)
+- Cores dominantes: Fachada branca, porta de vidro; placa branca com letras pretas e vermelhas (#D32F2F)
+- Logo/personagem/mascote: Placa "J.B. BARBEARIA" simples
+- Frases e palavras da loja: "J.B. BARBEARIA"; "CORTE MASCULINO R$ 15,00"
+- Estilo da loja: Barbearia de bairro simples e barata
+- Links de fotos: https://www.google.com/maps/place/JB+Barbearia/data=!4m7!3m6!1s0x94ce53765cf0c139:0x5a099671ade6bda8!8m2!3d-23.651782!4d-46.7881743!16s%2Fg%2F11hcfqrdwv!19sChIJOcHwXHZTzpQRqL3mrXGWCVo ; https://lh3.googleusercontent.com/grass-cs/AL4_8Wj8aOvIirPVv0E0fdkTWDXILl3Z0S-_zOBM_RiXrEa_ZfQKgGshZVQw9pC2iIgXks102Zo0lcisyrEWuY96UeOXS1tpqHUp5O5Gn4S0IrxYaJ6EIlia_dBsjeC02z7_ltXD4_6b=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Agostinho de Paiva - Jardim Macedonia, São Paulo - SP, 05894-230 (sem número no Google). Sem Instagram ou agendamento online encontrados (o site jbbarbearia.com.br é de outra JB).
+
+## id: barbearia-family-hair-vila-franca
+- Nome: Barbearia Family Hair
+- Ramo: Barbearia
+- Bairro/cidade: Vila Franca, São Paulo - SP
+- O que vende ou faz: Serviços avulsos, combos corte normal e navalhado, combo para mais pessoas e planos de assinatura (preços na agenda online)
+- Horário: Parcial: quarta 08:00–20:00 (Maps só mostra o dia atual)
+- Nota no Google: 4,9 (número de avaliações não aparece)
+- Cores dominantes: Vermelho, azul e branco do poste de barbeiro sobre fundo cinza-claro
+- Logo/personagem/mascote: Logo "Instituto Barber Shop Family Hair" com poste de barbeiro (vermelho/azul/branco)
+- Frases e palavras da loja: "Atenção você de zona sul-SP e região!!!"
+- Estilo da loja: Barbearia de bairro com clube de assinatura
+- Links de fotos: https://www.google.com/maps/place/Barbearia+Family+Hair/data=!4m7!3m6!1s0x94ce53c670824ccf:0xad45379dfc6c1849!8m2!3d-23.6379356!4d-46.7472843!16s%2Fg%2F11mvwhfdq_!19sChIJz0yCcMZTzpQRSRhs_J03Ra0 ; https://lh3.googleusercontent.com/grass-cs/AL4_8WjOL-22l_6o0ezlAf_yL_hjBMkSNwjXU6mAyB6Np7bHYc28zRcq8XoZpWQ_kImddNG-y5WTZ3Q0Xo28kfl_8LQHnEsUcywLihxIj6YVurkOAmMNxXZmKyNmbeWvHRnVBgm8yXUU=w1200-h1200-k-no ; https://agendaservico.com/barbershopfamilyhair
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: n39A - R. José Pereira Bueno - Vila Franca, São Paulo - SP, 05776-430. Agendamento: agendaservico.com/barbershopfamilyhair (abre agendas.link; categorias de serviços, combos, assinaturas e agenda de assinantes seg a qui). Instagram não confirmado.
+
+## id: barbearia-dony-silva-jardim-samara
+- Nome: Barbearia Dony Silva
+- Ramo: Barbearia
+- Bairro/cidade: Jardim Samara, São Paulo - SP
+- O que vende ou faz: Cortes masculinos e barba (preços não publicados)
+- Horário: Parcial: quarta 10:00–20:00 (Maps); Fresha diz seg a sáb 9h–19h, dom fechado (não confirmado)
+- Nota no Google: 4,9 (número de avaliações não aparece)
+- Cores dominantes: Interior branco com bancada preta, LED branco
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Barbearia moderna e organizada, bancada preta cheia de máquinas e produtos
+- Links de fotos: https://www.google.com/maps/place/Barbearia+Dony+Silva/data=!4m7!3m6!1s0x94ce5538b46a3edd:0xba58b061e6de4828!8m2!3d-23.6297829!4d-46.7667999!16s%2Fg%2F11qk2n4_f6!19sChIJ3T5qtDhVzpQRKEje5mGwWLo ; https://lh3.googleusercontent.com/grass-cs/AL4_8WhWlV3iTif_tc62ciKfkuEmVMHXJnIQYPcN-T0ojH3ndyzrj0IwSPbidavYpaWn9_G5Ve42LARJGIX4f8VOEIzSM3ovkXB-ZJCpF_1j09VVNFhxuM8HhRJCM3KyN-PsWvMXOpo-6JCxfZ25=w1200-h1200-k-no ; https://topsalao.com/?id=115450
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: Rua Roque de Mingo, 197 - Jardim Samara, São Paulo - SP, 05759-290. Agendamento pelo app TopSalão (topsalao.com/?id=115450, nome lá: Barbearia Donysilva). Instagram não encontrado.
+
+## id: studio-da-nega-vila-prel
+- Nome: Studio da Nega
+- Ramo: Estúdio de sobrancelhas e depilação
+- Bairro/cidade: Vila Prel, São Paulo - SP
+- O que vende ou faz: Design de sobrancelhas, depilação feminina e em gestante, Hydralips, limpeza de pele, cursos de design e de depilação (preços não publicados)
+- Horário: Qui a sáb 10h–18h (dados do Google via exa.ai; Maps mostra quarta fechado)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Rosa-claro (#F6DDE3), rosa (#E68FA8) e preto, com corações brancos
+- Logo/personagem/mascote: Mascote cartoon de moça de cabelo escuro em círculo rosa; logo "STUDIO da nega" com letra cursiva rosa e "designer de sobrancelhas"
+- Frases e palavras da loja: "Cuidado com seu Bem Estar e Beleza"; "Designer de sobrancelhas é muito mais que remover pelos é renovar a sua auto estima!"; "Agende seu horário e realce sua beleza"
+- Estilo da loja: Estúdio feminino delicado e acolhedor, tons rosa
+- Links de fotos: https://www.google.com/maps/place/Studio+da+Nega/data=!4m7!3m6!1s0x94ce5349218747e5:0xb60bf82c0ad73d4b!8m2!3d-23.6480013!4d-46.7538589!16s%2Fg%2F11qnfw5qq_!19sChIJ5UeHIUlTzpQRSz3XCiz4C7Y ; https://lh3.googleusercontent.com/grass-cs/AL4_8WhH9Tpxa1fc62JER3QiuDvC-wgzAjqH2jHYYqH9JB0BuhMBmU5My-tI1njqzQTDeMeiVUEAwDex4L2vdOB7Rf-9538vFeQ17ykLkFsyZG0Od_c4XwIiqQow-jwWNTUolZgb3I1VeQ=w1200-h1200-k-no ; https://www.instagram.com/studio.danega/
+- Destaques: Resumo de avaliações (exa.ai): trabalho impecável, atendimento carinhoso, ambiente limpo e tranquilo, preços acessíveis, produtos de marcas renomadas
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: Rua Thereza Maia Pinto - Vila Prel, São Paulo - SP, 05780-390. Agenda pelo Trinks (trinks.com/studio-da-nega) e link.me na bio. Instagram ~670 seguidores, destaques Hydralips, Limpeza de Pele, Studio, Curso Design, Curso Depilação, Horário, Depoimentos.
+
+## id: call-fashion-hair-parque-reboucas
+- Nome: Call Fashion Hair
+- Ramo: Salão de beleza
+- Bairro/cidade: Parque Rebouças, São Paulo - SP
+- O que vende ou faz: Serviços de cabeleireiro (preços não publicados)
+- Horário: Ter a sáb 8h30–19h; dom e seg fechado (dados do Google via exa.ai; Maps confirma qua 08:30–19:00)
+- Nota no Google: 4,4 (número de avaliações não aparece)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Salão de clima familiar (segundo avaliações)
+- Links de fotos: https://www.google.com/maps/place/Call+Fashion+Hair/data=!4m7!3m6!1s0x94ce5400197b0341:0x8ec0cbae5c99ac83!8m2!3d-23.6247469!4d-46.7482425!16s%2Fg%2F11f15mq8ky!19sChIJQQN7GQBUzpQRg6yZXK7LwI4
+- Destaques: Resumo de avaliações (exa.ai): serviço de alta qualidade, profissionais competentes e dedicadas, ambiente acolhedor e familiar, funcionárias simpáticas
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: Rua Laide Barbosa da Silva - Parque Reboucas, São Paulo - SP, 05734-190 (sem número no Google). Sem foto no Maps, sem Instagram ou agendamento encontrados. Fonte exa.ai indica ~17 avaliações.
+
+## id: esfiha-mix-campo-limpo-campo-limpo
+- Nome: Esfiha Mix Campo Limpo
+- Ramo: Esfiharia, pizzaria e restaurante
+- Bairro/cidade: Campo Limpo, São Paulo - SP
+- O que vende ou faz: Esfihas, pizzas e almoço, com delivery (preços não vistos: Anota AI bloqueado)
+- Horário: Parcial: quarta 11:00–03:30 (Maps só mostra o dia atual)
+- Nota no Google: 4,3 (número de avaliações não aparece)
+- Cores dominantes: Fachada vermelha (#D71920) com letras brancas
+- Logo/personagem/mascote: Logo "Esfiha Mix" na fachada
+- Frases e palavras da loja: "Peça através do APP"; "Peça através do iFood"; "Pizzas"; "Almoço"
+- Estilo da loja: Loja grande de esfiharia popular, fachada vermelha, salão amplo
+- Links de fotos: https://www.google.com/maps/place/Esfiha+Mix+Campo+Limpo/data=!4m7!3m6!1s0x94ce552d7bfb637d:0x5ed68f2f3ef3c43b!8m2!3d-23.634407!4d-46.7754287!16s%2Fg%2F11f6cv24n0!19sChIJfWP7ey1VzpQRO8TzPi-P1l4 ; https://lh3.googleusercontent.com/grass-cs/AL4_8WgTh1ySXJUPotqHGPBoEIFph-EZnXGv8GuzSp8AvIujVdlYbudL129n2aHQb9w2C_0EVO6GAU2QW6X2tAj8t5zV69Uiy0lKjQev18htN50PjHcLPR3MfZHkm8ZTvS_FVLj1kgex7A=w1200-h1200-k-no ; https://linktr.ee/EsfihaMix_Oficial ; https://pedido.anota.ai/loja/esfiha-mix-campo-limpo-1
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Av. Carlos Lacerda, 90 - Campo Limpo, São Paulo - SP, 05789-000. ATENÇÃO: JÁ TEM cardápio digital (Anota AI), app próprio, iFood e Keeta; parece rede ("EsfihaMix_Oficial") — provável mau encaixe.
