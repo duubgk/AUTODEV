@@ -2212,3 +2212,419 @@ Quando o site estiver no ar, o Duet escreve o id e o link no prontos.md (ou ERRO
 - Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
 - Seções: início, cardápio, sobre, avaliações, localização, contato
 - Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Av. Carlos Lacerda, 90 - Campo Limpo, São Paulo - SP, 05789-000. ATENÇÃO: JÁ TEM cardápio digital (Anota AI), app próprio, iFood e Keeta; parece rede ("EsfihaMix_Oficial") — provável mau encaixe.
+
+## id: pizzaria-fratelli-parque-regina
+- Nome: Pizzaria Fratelli
+- Ramo: Pizzaria (delivery)
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: Pizzas de vários sabores e tamanhos com destaque para a borda recheada (descrição do Google); foto mostra pizza meia muçarela/presunto com azeitona e borda recheada; preços não publicados
+- Horário: Parcial: quarta 18:00–23:30 (Google Maps; demais dias não aparecem)
+- Nota no Google: 4,3 (número de avaliações não aparece)
+- Cores dominantes: Vermelho (#D7262B) e branco da caixa de pizza; detalhes verdes
+- Logo/personagem/mascote: Logo 'Pizzaria Fratelli' em faixa vermelha com mascote de pizzaiolo (chapéu de chef, bigode) segurando pizza, na caixa
+- Frases e palavras da loja: "Nossa qualidade faz a diferença", "Pizza é tudo de bom!", "Amo Pizza!", "Pizza é Vida!", "Adoro Pizza!", "Delivery"
+- Estilo da loja: Pizzaria de bairro simples, foco em entrega em domicílio
+- Links de fotos: Maps: https://www.google.com/maps/place/Pizzaria+Fratelli/data=!4m7!3m6!1s0x94ce53fc8380ca5d:0x919484cc9fcdc2df!8m2!3d-23.6346862!4d-46.7523882!16s%2Fg%2F11bwqltk7k!19sChIJXcqAg_xTzpQR38LNn8yElJE | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WgV07rdKwEy4yOj6wv2Q3yAZZBA8hV6RFNNt5gj3ZzsUkk7U40KCFvN922-FN0eizhGtD-Iz8CChkftqpM4C6rUm8XNyywOZVxOaa4UMBy6KfaLIohv0umgp0fJ-Rg7tlekNFgFHpsVhKBo=w1200-h1200-k-no
+- Destaques: Textos das avaliações não aparecem no Maps sem login; descrição do Google destaca a borda recheada e a variedade de sabores e tamanhos
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua Antônio José Bastos, 80 - Parque Regina, São Paulo - SP, 05775-120. Google 'Pedir on-line' leva para o Keeta; sem Instagram, site ou cardápio digital encontrados. Endereço impresso na caixa confirma o local.
+
+## id: pastelaria-primos-parque-regina
+- Nome: Pastelaria Primos
+- Ramo: Pastelaria e lanchonete
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: Pastéis, lanches, porções, crepes e bebidas em geral, com delivery (faixa da fachada); banner de produto no cone; preços não publicados
+- Horário: Google Maps diz 'Atendimento 24 horas' (conferir com o cliente)
+- Nota no Google: 4,4 (número de avaliações não aparece)
+- Cores dominantes: Faixa laranja (#F26B1D) a amarelo (#FFD200) com letras pretas e vermelhas; casa azul-clara (#A9C8DE) com telhado laranja
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "Pastelaria", "Lanches", "Porções", "Crêpes", "Bebidas em geral", "Delivery", "Uma delícia"
+- Estilo da loja: Ponto pequeno e simples de bairro, fachada com faixa de lona e varanda coberta
+- Links de fotos: Maps: https://www.google.com/maps/place/Pastelaria+primos/data=!4m7!3m6!1s0x94ce53224b3c7285:0x90ad012d42198767!8m2!3d-23.6359056!4d-46.7541353!16s%2Fg%2F11n01mcvv3!19sChIJhXI8SyJTzpQRZ4cZQi0BrZA | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WgPInh_OKGWAaItcdIwJMBJYClQbvDnvXKetUsa3UtoA6LO6v5YlG5lHV0q4jQXv7xGJ8dXnPAGnqGtPOfYxToDQ4S-xLpxgwzCmKDBnSDMqLX8M1Q0C9nA3cQY8rjP8SOpnvJZHg=w1200-h1200-k-no
+- Destaques: Textos das avaliações não aparecem no Maps sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua Professor Leitão da Cunha, 160 - Parque Regina, São Paulo - SP, 05775-200. Sem Instagram confirmado (os perfis 'pastelaria primos' achados são de outras cidades), sem cardápio digital nem app de delivery visto no Maps.
+
+## id: restaurante-morena-flor-jardim-mitsutani
+- Nome: Restaurante Morena Flor
+- Ramo: Restaurante de comida caseira / self-service e marmitas
+- Bairro/cidade: Jardim Mitsutani, São Paulo - SP
+- O que vende ou faz: Comida brasileira caseira, self-service, pratos feitos (arroz, feijão, bife, fritas, salada) e marmitas fit 'a partir de R$ 14,99' (post do Instagram); delivery
+- Horário: Parcial: quarta 11:30–15:30 (Google Maps); almoço
+- Nota no Google: 4,3 (número de avaliações não aparece)
+- Cores dominantes: Vermelho (#C8102E) da fachada, laranja (#E8622A) dos destaques do Instagram, toalhas laranja; logo com verde e vermelho
+- Logo/personagem/mascote: Ilustração de mulher morena com flores no cabelo e faixa 'MORENA FLOR' (logo do Instagram)
+- Frases e palavras da loja: "Comida Brasileira Caseira", "Marmitas fit para o seu dia a dia", "+10 mil pessoas já atendidas!", "Faça seu pedido agora!", "Self-Service"
+- Estilo da loja: Restaurante caseiro e acolhedor de almoço, mesas com toalha laranja
+- Links de fotos: Maps: https://www.google.com/maps/place/Restaurante+Morena+Flor/data=!4m7!3m6!1s0x94ce533f0b476ef9:0x3a1a0a6ce8a84be!8m2!3d-23.6496565!4d-46.7824807!16s%2Fg%2F11t1dt9btf!19sChIJ-W5HCz9TzpQRvoSKzqagoQM | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Whi9QShyfQF7kzZmJc7SjMVX6KNIwLt3qyBGcon7P-4WTD5_hdJn-WYRBQ1hlj5bJzhGve8bozjzkUqG31M8BbeG6yPz1EMP0GkdXWIwQBvvEcNWLI-r-7Pxvu_ofycSy3jWqsW=w1200-h1200-k-no | Instagram: https://www.instagram.com/morenaflor.restaurante_/
+- Destaques: Textos das avaliações não aparecem no Maps sem login; Instagram destaca '+10 mil pessoas já atendidas'
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Giovanni da Milano, 292 - Jardim Mitsutani, São Paulo - SP, 05791-090. Instagram @morenaflor.restaurante_ (3,1 mil seguidores; destaques Horário, Restaurante, Cardápio, Delivery; link contate.me) — perfil bate com o nome e a fachada 'Morena Flor Self-Service', endereço não aparece na bio. Google 'Pedir on-line' leva ao Keeta.
+
+## id: barbearia-discovery-parque-regina
+- Nome: Barbearia Discovery
+- Ramo: Barbearia
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: Corte R$ 45; Barba no vaporizador de ozônio R$ 45; Corte + barba no vaporizador R$ 90; Corte + sobrancelha R$ 65; Corte + barba na toalha quente R$ 95; Barba na toalha quente R$ 55; Corte + barba + sobrancelha R$ 105; Barba + pezinho R$ 65; Sobrancelha R$ 20; Pezinho R$ 20; Relaxamento a partir de R$ 65; Luzes a partir de R$ 120; Pigmentação a partir de R$ 35; Luzes + corte a partir de R$ 150; Corte infantil no carrinho R$ 45; Hidratação a partir de R$ 45; Depilação nariz R$ 20; Depilação ouvido R$ 25 (preços do Booksy)
+- Horário: Parcial: quarta 09:00–20:00 (Google Maps)
+- Nota no Google: 4,8 (número de avaliações não aparece)
+- Cores dominantes: Azul-marinho (#1B2A4A) na fachada com letras brancas; logo oval azul-claro; calçada em mosaico azul e branco
+- Logo/personagem/mascote: Placa oval com logo 'Barbearia Discovery' em azul (detalhe pequeno na foto)
+- Frases e palavras da loja: "Barbearia Discovery"
+- Estilo da loja: Barbearia de esquina moderna, fachada azul-marinho, vitrine de vidro, vasos de palmeira na entrada
+- Links de fotos: Maps: https://www.google.com/maps/place/Barbearia+Discovery/data=!4m7!3m6!1s0x94ce533a46a3b1b1:0x487706612038e4d0!8m2!3d-23.6311779!4d-46.7487463!16s%2Fg%2F11j1g2pbqm!19sChIJsbGjRjpTzpQR0OQ4IGEGd0g | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WhDI7U9_KAFCfUnvc2KPfzp6t7Vcic_3lRRqzBaO7nT0FT56YoKjZEj07dg-MbLzNf2Zd8uRMPFtTXCNgHI99zUeNR_cPDCpaDffao3sf8mMGKR46GfsxXC0rLcd4onrMDuG70voQ=w1200-h1200-k-no | Booksy (+50 fotos): https://booksy.com/pt-br/203104_barbearia-discovery_barbearias_1047773_sao-paulo
+- Destaques: No Booksy: nota 4,9 com 389 avaliações; comodidades: cartão de crédito e Wi-Fi; Google marca 'Empresa que acolhe a comunidade LGBTQ+'
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: R. Mário Linhares, 337 - Parque Regina, São Paulo - SP, 05736-160. Já usa Booksy para agendamento (botão 'Agendar on-line' do Google): https://booksy.com/pt-br/203104_barbearia-discovery_barbearias_1047773_sao-paulo. Instagram não confirmado (o @barbearia_discovery é de MG).
+
+## id: pizzaria-predilleta-jardim-mitsutani
+- Nome: Pizzaria Predilleta
+- Ramo: Pizzaria (delivery)
+- Bairro/cidade: Jardim Mitsutani, São Paulo - SP
+- O que vende ou faz: Pizzas; banner da fachada mostra pizzas, hambúrguer e esfihas/salgados; preços não publicados
+- Horário: Parcial: quarta 18:00–23:30 (Google Maps)
+- Nota no Google: 4,3 (número de avaliações não aparece)
+- Cores dominantes: Vermelho (#D32027) no prédio e na faixa, placa marrom-escura (#4A2A1A) com letras brancas e roxas
+- Logo/personagem/mascote: Mascote pássaro pizzaiolo (estilo pica-pau com chapéu de chef) segurando pizza, na placa lateral
+- Frases e palavras da loja: "Pizzaria Predilleta", "Baixe Nosso App", "Torno sua janta a melhor refeição do dia" (Instagram, não confirmado)
+- Estilo da loja: Pizzaria de bairro em sobrado vermelho de esquina, porta de enrolar
+- Links de fotos: Maps: https://www.google.com/maps/place/Pizzaria+Predilletacampolimpo/data=!4m7!3m6!1s0x94ce555c0a6b2b11:0xde819347e1feff39!8m2!3d-23.6493729!4d-46.7832086!16s%2Fg%2F11hzlzn6pl!19sChIJEStrClxVzpQROf_-4UeTgd4 | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WhrgRAySargvkqG_UT_xsxPGpl3ZlyywlxCeht1a4I5QCy3qQgufuZS2m8_bHFqjsE9zbDdUfql-wde6hDGmd6srbGlIZ-qowHdlNY_1YkJkm5PX6EXk-yIINjrMhdAjp6uIikb=w1200-h1200-k-no | Instagram (não confirmado): https://www.instagram.com/pizzaria.predilleta/
+- Destaques: Textos das avaliações não aparecem no Maps sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Joseph Bernard, 730 - Jardim Mitsutani, São Paulo - SP, 05791-140. ATENÇÃO: a fachada tem banner 'Baixe Nosso App' — provavelmente já tem app próprio de pedidos. Instagram possível @pizzaria.predilleta (479 seguidores, link wa.me), não confirmado pelo endereço.
+
+## id: pizzaria-sportello-jardim-iracema
+- Nome: Pizzaria Sportello
+- Ramo: Pizzaria e restaurante
+- Bairro/cidade: Jardim Iracema, São Paulo - SP
+- O que vende ou faz: Pizzas grandes e brotos (salgadas e doces) no forno a lenha, pastéis, pratos de janta, porções, yakissoba, lanches, sobremesas, bebidas e cervejas (categorias do cardápio Wappi; preços não lidos)
+- Horário: Seg a qui 18h–00h; sex a dom 18h–00h40 (cardápio Wappi); Google mostra quarta 12:00–00:00
+- Nota no Google: 4,2 (número de avaliações não aparece)
+- Cores dominantes: Verde-limão (#8DC63F) nas paredes internas, madeira natural nas mesas, luminárias vermelhas
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "Tradição há mais de 15 anos", "Pizzas assadas no tradicional forno a lenha!"
+- Estilo da loja: Salão amplo e informal com mesas de madeira, paredes verdes e porta aberta para a rua
+- Links de fotos: Maps: https://www.google.com/maps/place/Sportello+pizzaria/data=!4m7!3m6!1s0x94ce5381bc13fa7b:0x1add6840ec3c0b14!8m2!3d-23.6416243!4d-46.7845318!16s%2Fg%2F11c0rln053!19sChIJe_oTvIFTzpQRFAs87EBo3Ro | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wg3fWl-Q92iZjt-ZKag702Pv6iaVZcvHPRbdO82IlfhOIMBmanUl5ZcA3dVhRQEvCFBxA-9lUfW7qErR-C8_7fCDlpZTJdmnueUz2U9ZJemUo02SUuFOa2a9GGAjYBVAztflIQ=w1200-h1200-k-no | Cardápio Wappi: https://wappi.delivery/sportello
+- Destaques: Textos das avaliações não aparecem no Maps sem login; a casa se apresenta com mais de 15 anos e forno a lenha
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Paulo Aparecido Silvério, 5 - Jardim Iracema, São Paulo - SP, 05790-115. ATENÇÃO: já tem cardápio digital com pedido no Wappi (https://wappi.delivery/sportello, com app Android/iOS) e também Keeta e botão 'Encontrar mesa' — a promessa da mensagem já existe; possível mau encaixe. O Wappi cita Av. Augusto Barbosa Tavares 407 - Jd. Maria Sampaio.
+
+## id: dburgers-delivery-jardim-maria-sampaio
+- Nome: Dburgers Delivery
+- Ramo: Hamburgueria (delivery)
+- Bairro/cidade: Jardim Maria Sampaio, São Paulo - SP
+- O que vende ou faz: Hambúrgueres artesanais (foto: cheeseburger com bacon no pão brioche); preços não publicados
+- Horário: Parcial: quarta 12:00–23:30 (Google Maps)
+- Nota no Google: 4,3 (número de avaliações não aparece)
+- Cores dominantes: Tons quentes da foto: dourado do pão, marrom da carne, amarelo do cheddar, fundo escuro
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Delivery de hambúrguer, sem salão identificado
+- Links de fotos: Maps: https://www.google.com/maps/place/dburgers+delivery/data=!4m7!3m6!1s0x94ce53e1414f5031:0x2e67f9070a762de2!8m2!3d-23.6410772!4d-46.7853402!16s%2Fg%2F11gxr2n7v0!19sChIJMVBPQeFTzpQR4i12Cgf5Zy4 | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WiZfD4qAES5yDwM5EqR1oAUf1fQfwNO3_nBOkK1ft4e5S8SRk0oh3P9IAp4FocJQfvVrvCYAe5_7aVC-2HDEMpHGZFIRFKFvu-kPCGKBdBr1Wq3fmtQZBgygCPl62IDreVgwCPrFg=w1200-h1200-k-no
+- Destaques: Textos das avaliações não aparecem no Maps sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Dr. Antônio Barbosa da Cunha, 69 - Jardim Maria Sampaio, São Paulo - SP, 05790-210. A única foto do Maps parece foto genérica/de banco de imagens. Sem Instagram, site ou app de delivery encontrados.
+
+## id: dy-claudia-baguncinha-s-campo-limpo
+- Nome: Dy & Claudia Baguncinha's
+- Ramo: Lanchonete
+- Bairro/cidade: Campo Limpo, São Paulo - SP
+- O que vende ou faz: não encontrado
+- Horário: Google Maps diz 'Atendimento 24 horas' (conferir)
+- Nota no Google: 4,3 (número de avaliações não aparece)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: Maps: https://www.google.com/maps/place/DY+%26+CLAUDIA+BAGUNCINHA%C2%B4S/data=!4m7!3m6!1s0x94ce53eb4bc00063:0x72ede179aeb6bcc!8m2!3d-23.6369107!4d-46.7550115!16s%2Fg%2F11j7b_yw01!19sChIJYwDAS-tTzpQRzGvrmhfeLgc
+- Destaques: Textos das avaliações não aparecem no Maps sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua Professor Leitão da Cunha - Campo Limpo, São Paulo - SP, 05766-280. Sem fotos no Maps, sem Instagram e sem endereço com número (só a rua). Pouca informação para o site; confirmar com o cliente.
+
+## id: malakai-bar-bistro-gastronomia-vila-prel
+- Nome: Malakai Bar Bistrô & Gastronomia
+- Ramo: Bar e bistrô com música ao vivo
+- Bairro/cidade: Vila Prel, São Paulo - SP
+- O que vende ou faz: Bar, bistrô e gastronomia; palco para shows/agenda de música (posts 'Segue nossa agenda'); cardápio e preços não encontrados
+- Horário: Parcial: quarta 18:00–00:00 (Google Maps)
+- Nota no Google: 4,3 (número de avaliações não aparece)
+- Cores dominantes: Roxo/lilás (#7B3FA0) e rosa neon da iluminação, madeira escura do teto, piso claro
+- Logo/personagem/mascote: Neon roxo com violão e cavaleiro a cavalo acima do nome 'MALAKAI Bistrô & Gastronomia'
+- Frases e palavras da loja: "Malakai Bar - Campo Limpo", "Tem lugar que alimenta o..." (títulos de posts do Instagram)
+- Estilo da loja: Rústico-moderno: teto de madeira, luminárias de palha trançada, palco com luz neon, mesas altas
+- Links de fotos: Maps: https://www.google.com/maps/place/Malakai+Bar+Bistr%C3%B4+%26+Gastronomia/data=!4m7!3m6!1s0x94ce53b6c665fe5d:0x8117199500f10424!8m2!3d-23.6472999!4d-46.7633846!16s%2Fg%2F11y1w0ysrx!19sChIJXf5lxrZTzpQRJATxAJUZF4E | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Whc5QGE8mk1VE0H0NrXWwUjhI3oKwCjyCeZYsyKzZRA3V8vYnY10TljfxPNBO55o2rnLQBWE44PNNFwrV3P2BXmsjr_R9twmuqdGvss8oowlsJ6938KnSPtPqWHYiypMXbgBfDFBA=w1200-h1200-k-no | Post Instagram: https://www.instagram.com/reel/C6RPHPoLc0q/
+- Destaques: Textos das avaliações não aparecem no Maps sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Estr. do Campo Limpo, 1076 - Vila Prel, São Paulo - SP, 05763-440. Tem Instagram 'Malakai Bar - Campo Limpo' (vi só posts pela busca, perfil não abriu). Sem cardápio digital encontrado.
+
+## id: mercadinho-e-restaurante-antomirian-jardim-mitsutani
+- Nome: Mercadinho e Restaurante Antomirian
+- Ramo: Mercadinho e restaurante
+- Bairro/cidade: Jardim Mitsutani, São Paulo - SP
+- O que vende ou faz: Restaurante junto a mercadinho; foto mostra bolo de aniversário decorado (tema Peppa Pig, cobertura azul-turquesa); pratos e preços não encontrados
+- Horário: Parcial: quarta 07:00–20:00 (Google Maps)
+- Nota no Google: 4,3 (número de avaliações não aparece)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Comércio de bairro simples (mercadinho + restaurante)
+- Links de fotos: Maps: https://www.google.com/maps/place/Mercadinho+e+Restaurante+Antomirian/data=!4m7!3m6!1s0x94ce5384f13a368d:0x97ee5e4d84dd72f7!8m2!3d-23.644219!4d-46.7801687!16s%2Fg%2F11dftpkk20!19sChIJjTY68YRTzpQR93LdhE1e7pc | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wj1lGb-owa08oZ3xT0Hk_UeARCY3J4AlhWAhInEPPIjhm0z1oht10DJqe-fVOBfl5AeE4c4W0DyYDQzl-JR2XbLV1c-YWmneag7a1OYB4FSD6rSObf9i7FAE2ivNVr7vZdYDKsMlw=w1200-h1200-k-no
+- Destaques: Textos das avaliações não aparecem no Maps sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Vitoriano de Oliveira, 31 - Jardim Mitsutani, São Paulo - SP, 05791-280. Sem Instagram, site ou delivery encontrados. A foto do Maps é de bolo; confirmar se fazem bolos sob encomenda.
+
+## id: edy-cabeleireiro-colorista-parque-regina
+- Nome: Edy Cabeleireiro Colorista
+- Ramo: Salão de beleza unissex
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: Corte feminino R$ 80; Escova + hidratação R$ 120; Corte + escova R$ 120; Corte + hidratação + escova R$ 150; Progressiva cabelo médio R$ 250; Botox especial médio R$ 250; Progressiva cabelo comprido R$ 300; Mechas global R$ 600 (promoção); Mechas morena iluminada R$ 500 (promoção) (tabela publicada no Maps); também anuncia calendários 2027 R$ 180/100 un e camisetas personalizadas
+- Horário: Parcial: quarta 09:00–20:00 (Google Maps); atendimento com agendamento
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Preto (#111111), dourado (#D4A537) e rosa-pink (#E6007E) na arte de divulgação
+- Logo/personagem/mascote: Tesoura e pente dourados sobre o nome 'EDY Cabeleireiro Unissex'; perfil do Instagram com placa oval marrom
+- Frases e palavras da loja: "Beleza, autoestima e cuidado para você!", "Beleza que valoriza você!", "Faça já seu horário!", "Qualidade em cada detalhe", "Produtos de alta qualidade", "Atendimento com agendamento", "profissional desde 1996"
+- Estilo da loja: Salão de bairro, visual elegante preto e dourado com toques de pink
+- Links de fotos: Maps: https://www.google.com/maps/place/Edy+cabeleireiro+colorista/data=!4m7!3m6!1s0x94ce53aeecc545d1:0xbb98ca5acc0c43ec!8m2!3d-23.6329227!4d-46.752413!16s%2Fg%2F11q23nxddl!19sChIJ0UXF7K5TzpQR7EMMzFrKmLs | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WhIxnBYAe03SbOaGA4kHusXA79AqxLaU3A6DL1EFlOxeF4Y2fp_s-56raFGmbaDF3DUNypGfzyGi_B1FeSuPXM9kSrPO1lGzgX8KzVCR2pb6VM9-iB_RE3bB_OTg8MpdOO3E5qwGEgB71p_=w1200-h1200-k-no | Instagram: https://www.instagram.com/edypro2021/
+- Destaques: Textos das avaliações não aparecem no Maps sem login; nota 5,0
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: R. Eugênio Ribeiro, 307 - Parque Regina, São Paulo - SP, 05773-040. Já usa link de agendamento do Google Agenda (https://calendar.app.google/U1dyTcTVJYWrd16x7). Instagram @edypro2021 (597 seguidores, bio 'profissional desde 1996', WhatsApp bate com o Maps); posts também de estampa de camisetas.
+
+## id: esfiharia-vila-andrade-parque-reboucas
+- Nome: Esfiharia Vila Andrade
+- Ramo: Esfiharia e pizzaria (delivery)
+- Bairro/cidade: Parque Rebouças, São Paulo - SP
+- O que vende ou faz: Esfihas abertas de carne e de queijo (foto), pizzas (nome no Rappi 'Esfiharia e Pizzaria Vila Andrade'); preços não lidos (Rappi bloqueado)
+- Horário: Parcial: quarta 14:30–23:00 (Google Maps)
+- Nota no Google: 4,1 (número de avaliações não aparece)
+- Cores dominantes: Dourado das esfihas e branco da caixa (só foto de produto)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Esfiharia de delivery
+- Links de fotos: Maps: https://www.google.com/maps/place/Esfiharia+vila+andrade/data=!4m7!3m6!1s0x94ce5355cf66233f:0x52bcdea01de92219!8m2!3d-23.6269697!4d-46.7516388!16s%2Fg%2F11smqzgklb!19sChIJPyNmz1VTzpQRGSLpHaDevFI | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WiMTwK6gAQefdKiuYjFPUgdHgD8K5BkKvW289ByJEk-1l_pIDrU4PClh6OTPRXIKE41SjYze4z0UtFoTA2o-9ScrzkDo6vbddlao-BlY-CMQIruL4sIG6h3i5IeIOsO99Zh4DVz=w1200-h1200-k-no
+- Destaques: Textos das avaliações não aparecem no Maps sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua Cinco Irmãos, 17b - Parque Reboucas, São Paulo - SP, 05735-070. Google 'Pedir on-line' leva a Rappi e Keeta. Sem Instagram encontrado.
+
+## id: studios-dw-jardim-macedonia
+- Nome: Studios DW
+- Ramo: Salão de beleza (cabelo, sobrancelhas, unhas, cílios)
+- Bairro/cidade: Jardim Macedônia, São Paulo - SP
+- O que vende ou faz: Cabelo, sobrancelhas, unhas e cílios (placa da fachada); posts de cachos/cabelo, unhas e cílios; preços não publicados
+- Horário: Segunda a sábado 09:00–20:00 (bio do Instagram); Google mostra quarta 08:00–20:00
+- Nota no Google: 4,9 (número de avaliações não aparece)
+- Cores dominantes: Preto (#0D0D0D) da fachada com dourado (#C9A54C); logo em branco e dourado
+- Logo/personagem/mascote: Monograma 'DW' dourado com coroa e borboletas douradas; no Instagram, rosto feminino em traço com borboletas e 'Studios DW'
+- Frases e palavras da loja: "Studios DW", "Cabelo - sobrancelhas - unhas - cílios", "Salão de beleza"
+- Estilo da loja: Fachada preta elegante com spots de luz, porta de vidro e vasos de palmeira; interior claro
+- Links de fotos: Maps: https://www.google.com/maps/place/Studio+Dw+Cabeleireiros/data=!4m7!3m6!1s0x94ce53612a4139e7:0x7373fd42a88eff72!8m2!3d-23.6545042!4d-46.7923936!16s%2Fg%2F11jbn5x259!19sChIJ5zlBKmFTzpQRcv-OqEL9c3M | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WhICp4lc9dqGNSd4cx4_UsovgK4-cckPUelZ2n_yhMilfa9cTPtq9zasQ_PO5K1Q5H_sPBb26u5g_z6pOtRRjDouTBKyZCV-FtGFmgveRk_8c21AiyGHgtfloCQpYYym-LC4f0GfxuByVg=w1200-h1200-k-no | Instagram: https://www.instagram.com/studios_dw/
+- Destaques: Textos das avaliações não aparecem no Maps sem login; nota 4,9
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: R. Agostinho de Paiva, 800 - Jardim Macedonia, São Paulo - SP, 05894-230. Já usa agendamento online no Gendo (https://guva057.gendo.app/ e botão 'Agendar on-line' do Google). Instagram @studios_dw (672 seguidores).
+
+## id: barbearia-elitte-jardim-umarizal
+- Nome: Barbearia Elitte
+- Ramo: Barbearia
+- Bairro/cidade: Jardim Umarizal, São Paulo - SP
+- O que vende ou faz: Corte R$ 50; Corte e barba R$ 70; Corte e sobrancelha R$ 55; Barba R$ 40; Pezinho R$ 15; Sobrancelha navalha R$ 15; Limpeza de pele (máscara negra) R$ 35; Hidratação a partir de R$ 35; Alisamento a partir de R$ 55; Progressiva a partir de R$ 100; Platinado + corte R$ 240; Corte + alisamento a partir de R$ 90; Corte + progressiva a partir de R$ 130; Combo ELITTE (corte+barba+limpeza de pele+hidratação+sobrancelha+1 bebida) R$ 130 (preços do Booksy); corte infantil
+- Horário: Parcial: quarta 09:00–20:00 (Google Maps)
+- Nota no Google: 4,6 (número de avaliações não aparece)
+- Cores dominantes: Preto (#111111), vermelho-vinho (#8B1A1A) e branco; piso de madeira clara no salão
+- Logo/personagem/mascote: Círculo vinho com 'BARBEARIA ELITTE' em letras brancas estilizadas (no Natal com gorro de Papai Noel)
+- Frases e palavras da loja: "Corte, barba e infantil.", "Profissionais especializados.", "Ambiente climatizado e agilidade no atendimento.", "Agende pelo WhatsApp", "Segunda, comece bem a semana"
+- Estilo da loja: Barbearia moderna: cadeiras pretas, espelhos, luminárias pendentes, piso amadeirado, paredes brancas
+- Links de fotos: Maps: https://www.google.com/maps/place/Barbearia+Elitte/data=!4m7!3m6!1s0x94ce540ff9d3702f:0x9cfe51a10ef5b0e5!8m2!3d-23.6182406!4d-46.7571253!16s%2Fg%2F11f1km6s7m!19sChIJL3DT-Q9UzpQR5bD1DqFR_pw | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_rsAU414x7AmLSKIRyZs1qdXgwWhMYtKxhPp0F_lGKuOD9lTR8igVqN9t2sqU-KtwSBg8x-5KDSp_V80q0xYfR8Z-qYPITsxE-RcFVpsRDoNHrGBXnje1-rtqb4CUopwfNsSdTA=w1200-h1200-k-no | Instagram: https://www.instagram.com/barbearia_elitte/ | Booksy (+24 fotos): https://booksy.com/pt-br/52176_barbearia-elitte_barbearias_1047773_sao-paulo
+- Destaques: No Booksy: nota 4,9 com 452 avaliações (437 de 5 estrelas), 'Recomendado pelo Booksy'; comodidades: estacionamento, cartão e Wi-Fi
+- Seções: início, serviços, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de site com os serviços, os preços e o link de agendamento que eles já usam. Endereço: Av. Anacé, 146 - Jardim Umarizal, São Paulo - SP, 05755-090. Já usa Booksy (https://booksy.com/pt-br/52176_barbearia-elitte_barbearias_1047773_sao-paulo) e link contate.me no Instagram. Instagram @barbearia_elitte (2,2 mil seguidores, 'Campo Limpo').
+
+## id: churrascaria-jj-grill-jardim-iracema
+- Nome: Churrascaria JJ Grill
+- Ramo: Churrascaria
+- Bairro/cidade: Jardim Iracema, São Paulo - SP
+- O que vende ou faz: Churrasco e pratos (destaques 'Nosso pratos'), drinks e cervejas, delivery; noites de forró/shows; preços não publicados
+- Horário: Todos os dias 12h às 22h (Instagram); fim de ano: 24/12, 25/12, 31/12 e 01/01 das 12h às 17h
+- Nota no Google: 4,0 (número de avaliações não aparece)
+- Cores dominantes: Preto (#111111) da fachada com letras brancas; logo bege (#EFE6D8) com vermelho (#C62828) e chama
+- Logo/personagem/mascote: Círculo bege com chama vermelha e faixa 'CHURRASCARIA JJ GRILL'
+- Frases e palavras da loja: "O melhor churrasco da região", "Aberto todos os dias!", "Fazemos entrega", "Forró JJ"
+- Estilo da loja: Fachada preta iluminada com floreiras de madeira e mesas na calçada; ambiente animado com música
+- Links de fotos: Maps: https://www.google.com/maps/place/Churrascaria+jj+grill/data=!4m7!3m6!1s0x94ce5333dd4530a9:0x60de81a9971795bc!8m2!3d-23.6417823!4d-46.7854449!16s%2Fg%2F11h_2350s1!19sChIJqTBF3TNTzpQRvJUXl6mB3mA | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WgbU3KVVXiHVtgvJWx9WMRliTEzrqYVuSmIxlZrrdWc477jXSnCZ1d1TtONVZ_lVB2167KiKV_D7UwXwE8s-Q1VI6hBahPW9P0rj1uQ8Tfc69thNNWK-m5CYx9zlcmNbrPlgC7V=w1200-h1200-k-no | Instagram: https://www.instagram.com/churrascaria.jj.grill.oficial/
+- Destaques: Textos das avaliações não aparecem no Maps sem login; Instagram 21,7 mil seguidores
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Av. Augusto Barbosa Tavares, 492 - Jardim Iracema, São Paulo - SP, 05790-140. Já tem iFood, WhatsApp delivery e Keeta; link 'Cardápio' na bio aponta para um Google Sites quase vazio (https://sites.google.com/view/cardapio-churrascaria-jj-grill). Instagram @churrascaria.jj.grill.oficial; linkme.bio/churrascariajjgrilloficial.
+
+## id: bistro-53-restaurante-e-pizzaria-jardim-mitsutani
+- Nome: Bistrô 53 Restaurante e Pizzaria
+- Ramo: Restaurante, pizzaria e bar
+- Bairro/cidade: Jardim Mitsutani, São Paulo - SP
+- O que vende ou faz: Restaurante e pizzaria; churrasco na brasa (picanha na chapa com fritas, mix de carnes), saladas, sobremesas, happy hour com chopp; preços não publicados
+- Horário: Parcial: quarta 11:00–23:30 (Google Maps)
+- Nota no Google: 3,4 (número de avaliações não aparece)
+- Cores dominantes: Preto (#111111), vermelho (#B22222) e creme (#F3EBDD) nos destaques; madeira e luzes amarelas na fachada
+- Logo/personagem/mascote: Fusca branco nº 53 (estilo Herbie) dentro de círculo preto com 'BISTRÔ 53 Restaurante e Pizzaria'; o Fusca também está pendurado na fachada
+- Frases e palavras da loja: "Música boa", "Deu fome?", "Na brasa", "Festas", "Delicie-se", "Happy hour"
+- Estilo da loja: Bar-restaurante descolado com terraço, varal de lâmpadas, guarda-sóis, madeira e Fusca na fachada
+- Links de fotos: Maps: https://www.google.com/maps/place/Bistr%C3%B453+Restaurante+e+Pizzaria/data=!4m7!3m6!1s0x94ce53aef8307c65:0x3cad4a8282738906!8m2!3d-23.6493964!4d-46.7832368!16s%2Fg%2F11pxll5pw0!19sChIJZXww-K5TzpQRBolzgoJKrTw | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WiBFDn3EZUggLSImbe90sampRsLbbJQ1NCpG8_omSN0ZxubdMySukyUr-o2s5lwhdMhznot6V4lDRn9hijx9P4whVFXV3v12U99bdvDaVxD5azKzoAcfZrEazcsR_HHkux0NyUN=w1200-h1200-k-no | Instagram: https://www.instagram.com/bistro53restaurante/
+- Destaques: Textos das avaliações não aparecem no Maps sem login; Instagram 13 mil seguidores
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Joseph Bernard, 174 - Jardim Mitsutani, São Paulo - SP, 05791-140. A foto do Maps mostra a placa 'Bistrô D Bronks Bar e Restaurante' com o mesmo Fusca 53 — possível troca de nome, conferir. Google 'Pedir on-line' leva ao Keeta. Instagram @bistro53restaurante (link wa.link).
+
+## id: della-massa-pizzaria-jardim-rosana
+- Nome: Della Massa Pizzaria
+- Ramo: Pizzaria, esfiharia, hamburgueria e restaurante
+- Bairro/cidade: Jardim Rosana, São Paulo - SP
+- O que vende ou faz: Pizzas (promoção 'pizzas R$ 36,99'; 'na compra de 2 pizzas grátis 1 Dolly'), esfihas, lanches artesanais, porções, beirutes, pastéis, açaí, picanha na pedra c/ baião de 2, tilápia inteira c/ baião de 2; almoço self-service e pratos à la carte (placas da fachada)
+- Horário: Almoço das 11:30 às 16:00 (placa); horário completo não aparece no Google
+- Nota no Google: 3,9 (número de avaliações não aparece)
+- Cores dominantes: Vermelho (#C8102E) com listras, letras amarelo-creme (#F2D16B) com contorno azul-marinho (#1F2A44)
+- Logo/personagem/mascote: Mascote pizzaiolo de bigode e braços cruzados com chapéu de chef, em círculo azul-marinho, e a palavra 'Bonfim'
+- Frases e palavras da loja: "Della Massa Bonfim", "Almoço Della Massa servimos self service e pratos à la carte", "Temos lanches artesanais, porções, beirutes, pastéis, açaí", "Promoções"
+- Estilo da loja: Fachada chamativa de comércio popular, várias faixas de promoção, porta de enrolar grafitada com o logo
+- Links de fotos: Maps: https://www.google.com/maps/place/Della+Massa+Pizzaria/data=!4m7!3m6!1s0x94ce5384d9620a95:0x7bc06e6d158443c8!8m2!3d-23.6452114!4d-46.7796387!16s%2Fg%2F11q2k20xtg!19sChIJlQpi2YRTzpQRyEOEFW1uwHs | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WhHbXTiY_JA7_g9WvW2SdHVuayJlQtcn9miAa3ofkzv2OiW2AQRQvgJEqVMk8B7j_qFkUgMfDo49tNewhEgz9ycx6masq-9-PUL7SEv_a-hAfFaDpzjrXjvnsj9pkwerp_fnj4y=w1200-h1200-k-no | Post Instagram: https://www.instagram.com/p/CspELthvd9y/
+- Destaques: Textos das avaliações não aparecem no Maps sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Av. Carlos Lacerda, 1560 - Lj - Jardim Rosana, São Paulo - SP, 05789-001. Fica no 'Connect Link Sp' (Google). Google 'Pedir on-line' leva ao Keeta. Instagram 'Pizzaria Della Massa Bonfim' achado só por posts na busca (perfil não abriu).
+
+## id: gamnk-lanches-jardim-catanduva
+- Nome: Gamnk Lanches
+- Ramo: Lanchonete
+- Bairro/cidade: Jardim Catanduva, São Paulo - SP
+- O que vende ou faz: não encontrado
+- Horário: Parcial: quarta 13:00–03:30 (Google Maps)
+- Nota no Google: 4,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: Maps: https://www.google.com/maps/place/Gamnk+Lanches/data=!4m7!3m6!1s0x94ce53f1a344d7f5:0xa66f1276c67ef0c6!8m2!3d-23.63717!4d-46.7612115!16s%2Fg%2F11gdrnwwn_!19sChIJ9ddEo_FTzpQRxvB-xnYSb6Y
+- Destaques: Textos das avaliações não aparecem no Maps sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Profa. Nina Stocco - Jardim Catanduva, São Paulo - SP, 05767-000. Sem fotos no Maps, sem Instagram e endereço sem número (só a rua). Funciona até de madrugada.
+
+## id: cantinho-da-bahia-restaurante-jardim-umuarama
+- Nome: Cantinho da Bahia Restaurante
+- Ramo: Restaurante brasileiro
+- Bairro/cidade: Jardim Umuarama, São Paulo - SP
+- O que vende ou faz: Comida caseira/marmitex (foto: macarrão com frango e legumes); pratos e preços não encontrados
+- Horário: Parcial: quarta 11:30–18:00 (Google Maps)
+- Nota no Google: 4,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Restaurante simples de bairro
+- Links de fotos: Maps: https://www.google.com/maps/place/Cantinho+da+bahia+restaurante/data=!4m7!3m6!1s0x94ce53bb541de595:0xfa26be7510a8d418!8m2!3d-23.6471851!4d-46.7721842!16s%2Fg%2F11xyct5ymw!19sChIJleUdVLtTzpQRGNSoEHW-Jvo | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WiBsg2UKJ-pwRNtr799cH2C1M6nS0nVlPtWbYboZu0R3fFgEZ-uDboXF5Qpe_2sLM938BwbtSo3Hky-d8VCR9pACbnbjBgQsASzkqQAp2KKzMIEyBRodM7hkTNHk55W66XfpG2B24ZjmaHO=w1200-h1200-k-no
+- Destaques: Textos das avaliações não aparecem no Maps sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Odemis, 43 - Jardim Umuarama, São Paulo - SP, 05783-180. Instagram não confirmado (os perfis 'Cantinho da Bahia' achados não batem com o local). Sem cardápio digital ou delivery vistos no Maps.
+
+## id: inooburguer-hamburgueria-jardim-umuarama
+- Nome: Inooburguer Hamburgueria
+- Ramo: Hamburgueria com rodízio
+- Bairro/cidade: Jardim Umuarama, São Paulo - SP
+- O que vende ou faz: Hambúrgueres artesanais e rodízio com empanados ('1º rodízio com empanados de SP'), lanches, porções e batata com cheddar; delivery próprio; preços não publicados
+- Horário: Rodízio 16h às 00h; delivery 16h às 01h30 (bio do Instagram); Google mostra quarta 11:00–01:30
+- Nota no Google: 3,3 (número de avaliações não aparece)
+- Cores dominantes: Preto (#111111) nas paredes e logo, branco, madeira; detalhes vermelhos no Natal
+- Logo/personagem/mascote: Ícone de hambúrguer branco sobre 'INOOBURGUER Hamburgueria' em fundo preto (estilo giz)
+- Frases e palavras da loja: "Desde 2020", "1º rodízio com empanados de SP", "Nosso carinho em forma de sabor"
+- Estilo da loja: Salão escuro estilo lanchonete urbana: paredes pretas com desenho a giz, mesas de madeira, pendentes, videogame/TV nos posts
+- Links de fotos: Maps: https://www.google.com/maps/place/Inooburguer+Hamburgueria/data=!4m7!3m6!1s0x94ce533a53656e2f:0xffa948a41959e325!8m2!3d-23.6474513!4d-46.7718928!16s%2Fg%2F11qm3fs8jn!19sChIJL25lUzpTzpQRJeNZGaRIqf8 | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WjKS7QUQT7Kw6vBAfVWdM_9z-D_q-OILgX1PeWfVE-7UGAsxNMG_b5Ub7nSpMDtYPuN0ALEamf9XUCU9OG8d_iZQHRijtdirZp1bAs3DyacpztkE9zpA6NxbNeHZRL1Ef5PjcY2=w1200-h1200-k-no | Instagram: https://www.instagram.com/inooburguer/
+- Destaques: Textos das avaliações não aparecem no Maps sem login; Instagram 41 mil seguidores
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Odemis, 34B - Jardim Umuarama, São Paulo - SP, 05783-180. ATENÇÃO: já tem cardápio digital próprio (https://inooburguer-campo-limpo.menuintegrado.com.br/ no Linktree, 'Delivery próprio'), além de Rappi e Keeta, e tem 2 unidades (Campo Limpo e Jabaquara) — provável mau encaixe. Instagram @inooburguer.
+
+## id: pizzaria-toque-de-mestre-jardim-inga
+- Nome: Pizzaria Toque de Mestre
+- Ramo: Pizzaria
+- Bairro/cidade: Jardim Ingá, São Paulo - SP
+- O que vende ou faz: Pizzas (foto: pizza com muçarela, frango, cheddar em fios e azeitonas verdes); preços não publicados
+- Horário: Parcial: quarta 18:00–23:30 (Google Maps)
+- Nota no Google: 3,9 (número de avaliações não aparece)
+- Cores dominantes: Vermelho e branco do papel da caixa; toalha xadrez azul (#3A6FB5) na foto
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Pizzaria de bairro de delivery
+- Links de fotos: Maps: https://www.google.com/maps/place/Pizzaria+toque+de+mestre/data=!4m7!3m6!1s0x94ce5343038acdd3:0x727dff91a303e3c6!8m2!3d-23.6335379!4d-46.7455312!16s%2Fg%2F11pkjx8rdr!19sChIJ082KA0NTzpQRxuMDo5H_fXI | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WidQyHA3f_M7V-XH7ANN0UzimIjhzVeWbOTEvWWoY496f4JcHBE-RAR0IhUFfzPb8JmmVY2kXF5nVRw9LXtus6vfaeMhP5cg12jkXo9_-VsGkNiLL9h5V0mj6aTtMXROhAcXE6ApQ=w1200-h1200-k-no
+- Destaques: Textos das avaliações não aparecem no Maps sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Castelar de Carvalho - Jardim Inga, São Paulo - SP, 05736-090. Endereço sem número (só a rua). Sem Instagram, site ou app de delivery encontrados.
+
+## id: opalinha-bar-e-restaurante-jardim-maria-sampaio
+- Nome: Opalinha Bar e Restaurante
+- Ramo: Bar e restaurante
+- Bairro/cidade: Jardim Maria Sampaio, São Paulo - SP
+- O que vende ou faz: Comida de bar e restaurante, drinks, churrasco, delivery e shows/karaokê (destaques e posts do Instagram); preços não publicados
+- Horário: Todos os dias 11h00 às 00h00 (Instagram)
+- Nota no Google: 3,8 (número de avaliações não aparece)
+- Cores dominantes: Azul royal (#1E4DB7), branco e preto; pilares azuis no salão
+- Logo/personagem/mascote: Círculo azul com 'Opalinha' em branco cursivo (o 'O' grande) e 'Bar e Restaurante'
+- Frases e palavras da loja: "Para comer, beber e ser feliz", "Espaço reservado", "Resenha dos Conterrâneos e Amigos", "Estamos no iFood"
+- Estilo da loja: Bar-restaurante coberto e informal, mesas pretas, parede escura com logo, eventos e jogos
+- Links de fotos: Maps: https://www.google.com/maps/place/Opalinha+Bar/data=!4m7!3m6!1s0x94ce533a0038abd3:0xd82f30796bb43da8!8m2!3d-23.6430228!4d-46.7858201!16s%2Fg%2F11p02c4mrd!19sChIJ06s4ADpTzpQRqD20a3kwL9g | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wh24fzorMr9e7D8dF0Q6q9Z54bGfx_sotjTPESBh5YkX94IAS0XMEJ-ZiHPPf-WTB3fs0fAe9mvYcxxB_4-JopUkhB4wJrB7hLsuFr0IDJaFGW1dRUImt719gX3hteRORBkHnGJ=w1200-h1200-k-no | Instagram: https://www.instagram.com/opalinhabar/
+- Destaques: Textos das avaliações não aparecem no Maps sem login; Instagram 18 mil seguidores
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Frei Pedro Crisólogo, 53 - Jardim Maria Sampaio, São Paulo - SP, 05790-260. Já está no iFood e Keeta; link heylink.me/Opalinhabarerestaurante na bio (bloqueado na verificação). Instagram @opalinhabar.
+
+## id: pizzaria-bella-campo-vila-prel
+- Nome: Pizzaria Bella Campo
+- Ramo: Pizzaria (delivery)
+- Bairro/cidade: Vila Prel, São Paulo - SP
+- O que vende ou faz: Pizzas; preços não publicados
+- Horário: Parcial: quarta 18:00–00:00 (Google Maps)
+- Nota no Google: 3,7 (número de avaliações não aparece)
+- Cores dominantes: Preto (#111111) com dourado (#D4A64A); luzes brancas no forro da fachada
+- Logo/personagem/mascote: 'Bella Campo' em letras douradas cursivas com fatia de pizza dourada
+- Frases e palavras da loja: "Bella Campo", "Pizzaria"
+- Estilo da loja: Loja nova com fachada preta e dourada iluminada
+- Links de fotos: Maps: https://www.google.com/maps/place/Pizzaria+Bella+Campo/data=!4m7!3m6!1s0x94ce53c4319432c3:0x6cc0f0c93991b93a!8m2!3d-23.6349656!4d-46.7701229!16s%2Fg%2F11z8tldqcf!19sChIJwzKUMcRTzpQROrmROcnwwGw | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wi5KMVkezekGA5B-xI1qHdsmu6bmXZ7EtB6KqvrL1eSM4YIiCPF5KbQCPECmScJo-vfugm1p5sxA89LGftqlMqqFVyHrKhCJhcy5ZjIZ-frvoAOrhsUO-KV5luFs6hPe1mSL8MLrKpcRwU=w1200-h1200-k-no | Instagram: https://www.instagram.com/bellacampopizzaria/
+- Destaques: Textos das avaliações não aparecem no Maps sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Estr. do Campo Limpo, 2653 - Vila Prel, São Paulo - SP, 05786-110. A foto do Maps mostra a loja ainda em obra; o Instagram @bellacampopizzaria (553 seguidores, endereço confere) mostra a fachada pronta. Google 'Pedir on-line' leva ao Keeta.
+
+## id: pastelaria-sete-sabores-jardim-umuarama
+- Nome: Pastelaria Sete Sabores
+- Ramo: Pastelaria / fast-food
+- Bairro/cidade: Jardim Umuarama, São Paulo - SP
+- O que vende ou faz: Pastéis (nome da loja); itens e preços não encontrados
+- Horário: Parcial: quarta 10:00–01:00 (Google Maps)
+- Nota no Google: 3,8 (número de avaliações não aparece)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: Maps: https://www.google.com/maps/place/Pastelaria+Sete+Sabores/data=!4m7!3m6!1s0x94ce5392b121e265:0x1cb5b26d50499c60!8m2!3d-23.6462843!4d-46.7722342!16s%2Fg%2F11h9qfg_qg!19sChIJZeIhsZJTzpQRYJxJUG2ytRw
+- Destaques: Textos das avaliações não aparecem no Maps sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Odemis, 61 - Jardim Umuarama, São Paulo - SP, 05783-180. Sem fotos no Maps e sem Instagram encontrado. Fica na mesma rua do Cantinho da Bahia e da Inooburguer.
+
+## id: domi-s-hamburgueria-jardim-maria-virginia
+- Nome: Domi's Hamburgueria
+- Ramo: Hamburgueria artesanal
+- Bairro/cidade: Jardim Maria Virgínia, São Paulo - SP
+- O que vende ou faz: Hambúrgueres artesanais smash empilhados com cheddar e bacon, shakes e porções ('Porções na caixa - novidades em breve'); preços não publicados
+- Horário: Todo dia a partir das 18h (Instagram); Google mostra quarta fechado e 'abre qui. às 11:00'
+- Nota no Google: 3,6 (número de avaliações não aparece)
+- Cores dominantes: Laranja (#F28C28), vermelho (#D7262B) e amarelo do mascote; fundos escuros e azul nas fotos
+- Logo/personagem/mascote: Mascote hambúrguer sorridente com faixa vermelha 'DOMI'S'; nome gravado na tábua de madeira
+- Frases e palavras da loja: "Artesanal, intenso, inesquecível.", "Mudamos a forma de atendimento!", "99Food - melhor preço!"
+- Estilo da loja: Hamburgueria artesanal com fotos de lanche em close e fundo colorido
+- Links de fotos: Maps: https://www.google.com/maps/place/Domi%27s+Hamb%C3%BArgueria/data=!4m7!3m6!1s0x870d75cd70746205:0x56e7b2fb66d8adfa!8m2!3d-23.6370291!4d-46.7652919!16s%2Fg%2F11np6tlchh!19sChIJBWJ0cM11DYcR-q3YZvuy51Y | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WjMjcuuvASCm-yF_aKzZf0kN02dGlGMIajdNYXkqJPj6U9ooKJ7dpSw7UHz4SjsC7Did3SIfVyCjE6Y8aY4yFaeK5PPbc413OcnOb4aKgPaDFJxsIM-faL9uF-9st3IeI9dGEoPYenM-Imf=w1200-h1200-k-no | Instagram: https://www.instagram.com/domis.hamburgueria/
+- Destaques: Textos das avaliações não aparecem no Maps sem login; Instagram 4,9 mil seguidores
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Antônio Lerário, 361 - Jardim Maria Virginia, São Paulo - SP, 05761-170. ATENÇÃO: o Linktree diz que os pedidos agora são só pelos apps (99Food, Keeta, iFood) e o Google lista menuintegrado.com.br como pedido 'preferido da empresa' — pode já ter cardápio digital. Instagram @domis.hamburgueria; linktr.ee/domishamburgueria.
+
+## id: bar-e-lanchonete-e-x-e-jardim-macedonia
+- Nome: Bar e Lanchonete E X E
+- Ramo: Bar e lanchonete
+- Bairro/cidade: Jardim Macedônia, São Paulo - SP
+- O que vende ou faz: Bar e lanchonete com bebidas e petiscos de balcão (foto do interior); itens e preços não encontrados
+- Horário: não encontrado
+- Nota no Google: 3,6 (número de avaliações não aparece)
+- Cores dominantes: Verde (#3BAA35) nas paredes, azulejo branco, bandeirinhas coloridas
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Boteco de bairro com balcão refrigerado, mesa de sinuca e decoração de festa junina
+- Links de fotos: Maps: https://www.google.com/maps/place/Bar+e+Lanchonete+E+X+E/data=!4m7!3m6!1s0x94ce53745ba5389b:0xeffb8c702a5c93b6!8m2!3d-23.6562994!4d-46.7897704!16s%2Fg%2F11fz2_5b1v!19sChIJmzilW3RTzpQRtpNcKnCM--8 | Foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WjM826UTQ3YjLZp0oTFNMY2-FtfSr8_-b61FTDb7O7zcsEaExMlP6oZvl8hDfKxzmCHOOMaYk_tjaKc6lVQkxfY07ZPYP9Lol7sxRywnJJwbzai1-T7FWQmHFo9Z-kNagtwNLb2=w1200-h1200-k-no
+- Destaques: Textos das avaliações não aparecem no Maps sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Francisco Antônio da Luz, 307 - Jardim Macedonia, São Paulo - SP, 05894-310. Sem horário no Google, sem Instagram e sem delivery encontrados.
