@@ -1380,3 +1380,419 @@ Quando o site estiver no ar, o Duet escreve o id e o link no prontos.md (ou ERRO
 - Destaques: não encontrado (Maps sem login não mostra avaliações; destaques do Instagram: Cachos, Unhas, Hair, Loiros, Noivas, Depilação)
 - Seções: início, serviços/produtos, sobre, avaliações, localização, contato
 - Observações: A primeira mensagem pro cliente promete: site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: Estr. de Itapecerica, 1852 - Vila Prel, São Paulo - SP, 05835-004. Agendamento pelo WhatsApp (link na bio); tinha um site Google negocio.site (provavelmente desativado). Empresa de empreendedoras e que acolhe a comunidade LGBTQ+. 1,7 mil seguidores.
+
+## id: pizzaria-dom-natellus-jardim-maria-sampaio
+- Nome: Pizzaria Dom Natellus
+- Ramo: Pizzaria
+- Bairro/cidade: Jardim Maria Sampaio, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Pizzas (foto do Maps: pizza com presunto, milho, cebola, azeitona e orégano); preços não publicados
+- Horário: Parcial: quarta fechado; Maps diz 'Abre sex. às 18:00'
+- Nota no Google: 4,9 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (única foto é de uma pizza na caixa)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Pizzaria de bairro, delivery; Google marca 'empresa de empreendedoras'
+- Links de fotos: Maps: https://www.google.com/maps/place/Pizzaria+Dom+Natellus/data=!4m7!3m6!1s0x94ce53c912c5bd0f:0xf07b81ce515ec40e!8m2!3d-23.6404613!4d-46.7854731!16s%2Fg%2F11ry8wwcrh!19sChIJD73FEslTzpQRDsReUc6Be_A | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wj-6mK4sbZFWKUPFFETiYjBLhqeqF0PZT-sCARr-nis2Y01UyxJYBmDOfzqNtZ8Ac2Dew0BrWuB9aeX9p3Drmk60zzwGaNrifyKgXDkdgnB-7lF9WW9WGWhgSBtUcsl76wfOg0=w1200-h1200-k-no
+- Destaques: Nota 4,9 no Google; texto das avaliações não aparece sem login
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Dr. Antônio Barbosa da Cunha, 98 - Jardim Maria Sampaio, São Paulo - SP, 05790-210. Sem Instagram, site ou app de pedido no Maps; iFood não conferido. Google marca 'Se identifica como uma empresa de empreendedoras'.
+
+## id: ph-burgers-jardim-olinda
+- Nome: PH BURGERS
+- Ramo: Hamburgueria/lanchonete
+- Bairro/cidade: Jardim Olinda, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Hambúrgueres/lanches; preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 12:30–23:00
+- Nota no Google: 4,9 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (Maps sem foto)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: possível Instagram @phburgers (não confirmado): "PH LANCHES | O Verdadeiro Raiz", "Sem frescura, com muito sabor e do tamanho da sua fome!", "aquele molho especial da casa"
+- Estilo da loja: Lanchonete de bairro, perfil simples
+- Links de fotos: Maps: https://www.google.com/maps/place/PH+BURGERS/data=!4m7!3m6!1s0x94ce530000a84fc5:0xa0f864cd35708468!8m2!3d-23.6300364!4d-46.7567829!16s%2Fg%2F11h2bdj2lv!19sChIJxU-oAABTzpQRaIRwNc1k-KA | Instagram possível (não confirmado): https://www.instagram.com/phburgers/
+- Destaques: Nota 4,9 no Google; avaliações sem texto visível
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Carualina, 29 - Jardim Olinda, São Paulo - SP, 05765-200. Ficha do Maps não reivindicada e sem foto. O Instagram @phburgers (21 seguidores, 3 posts) tem nome parecido mas não mostra endereço: usar as frases só se confirmado.
+
+## id: emporio-do-lanche-parque-reboucas
+- Nome: Emporio do Lanche
+- Ramo: Lanchonete
+- Bairro/cidade: Parque Rebouças, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Lanches; preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 18:00–23:00
+- Nota no Google: 4,9 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (Maps sem foto)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: Maps: https://www.google.com/maps/place/Emporio+do+Lanche/data=!4m7!3m6!1s0x94ce53ffe4e57c55:0x62399734f13646cd!8m2!3d-23.6264071!4d-46.7483691!16s%2Fg%2F11g2qg_xp3!19sChIJVXzl5P9TzpQRzUY28TSXOWI
+- Destaques: Nota 4,9 no Google; avaliações sem texto visível
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Castanho Mirim, 821 - Parque Reboucas, São Paulo - SP, 05735-050. Maps sem foto, site ou rede social. Perfis 'Empório do Lanche' no Instagram são de outras cidades (PA, MG): não usar.
+
+## id: beto-s-burgers-hamburgueria-artesanal-pasteis-e-hot-dog-jardim-germania
+- Nome: Beto´s Burgers - Hamburgueria Artesanal, pasteis e hot dog
+- Ramo: Hamburgueria artesanal, pastéis e hot dog
+- Bairro/cidade: Jardim Germânia, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Hambúrguer artesanal, pastéis e hot dog (nome da ficha); foto do Maps: burger com anéis de cebola, bacon, queijo, tomate e cebola roxa; preços não lidos (Anota AI bloqueou)
+- Horário: Parcial (Maps mostra só hoje): quarta 18:00–00:00
+- Nota no Google: 4,6 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (foto do Maps é de lanche; fundo azulejo claro)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "Hamburgueria Artesanal, pasteis e hot dog" (nome no Google)
+- Estilo da loja: Hamburgueria artesanal de delivery
+- Links de fotos: Maps: https://www.google.com/maps/place/Beto%C2%B4s+Burgers+-+Hamburgueria+Artesanal,+pasteis+e+hot+dog/data=!4m7!3m6!1s0x94ce53ea63748f1f:0xcc4238ec4a9b89d2!8m2!3d-23.6575161!4d-46.757202!16s%2Fg%2F11rf67ld97!19sChIJH490Y-pTzpQR0ombSuw4Qsw | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wh6W9z0LOQA_OW6lIFHn5Q4eVTaN5e2QKiY4cznbwgUtQ2xMUV20JmbkhibOGhzmSfMM5cU9mfXLi3upFOHM1q-eyJMSN7CiYgpxfbXcFPywX69aaNG1n7B3mvj4snyWP5rJnXyHA=w1200-h1200-k-no
+- Destaques: Nota 4,6 no Google; avaliações sem texto visível
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Calil Jorge Calixto, 175 - Jardim Germania, São Paulo - SP, 05848-010. JÁ TEM cardápio digital Anota AI (pedido.anota.ai/loja/betos-burgers-artesanal) pelo botão 'Pedir on-line' do Maps, com retirada e entrega. O site da ficha aponta pro Instagram @cyberlanches_, que é outro negócio (Cyber Lanches, telefone de DDD 51): não usar. Possível mau encaixe pro cardápio prometido.
+
+## id: d9-bar-restaurante-vila-pirajussara
+- Nome: D9 Bar & Restaurante
+- Ramo: Bar e restaurante
+- Bairro/cidade: Vila Pirajussara, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Bar e restaurante; cardápio e preços não encontrados
+- Horário: Parcial: quarta fechado; Maps diz 'Abre sex. à 00:00'
+- Nota no Google: 4,7 (número de avaliações não aparece)
+- Cores dominantes: amarelo da faixa da fachada (#F2C200), creme/bege na parede (#EDE3C0), preto; logo D9 preto com dourado (#C9A227)
+- Logo/personagem/mascote: Logo redondo preto com borda dourada, 'D9' branco em letra cursiva com coroa dourada em cima e 'Bar & Restaurante' embaixo; na fachada, ícone circular branco sobre a faixa amarela
+- Frases e palavras da loja: "D9 Bar & Restaurante"
+- Estilo da loja: Sobrado com térreo aberto e andar de cima envidraçado (mezanino), faixa amarela forte; bar de rua animado
+- Links de fotos: Maps: https://www.google.com/maps/place/D9+Bar+%26+Restaurante/data=!4m7!3m6!1s0x94ce5371420d69a7:0x881647186383f88e!8m2!3d-23.6495622!4d-46.7863153!16s%2Fg%2F11s4ppg1p1!19sChIJp2kNQnFTzpQRjviDYxhHFog | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WiCevfUv0oQy4rEh2Zn2n4030DW89oUJx7ePhstYuf-ZxOyBHm5kIs3WNAhK-hPWRGt5IQZXjnS89Tqg4RSv48WmhygJCLLBvJw2iFecqHrlWGYezWT_2uik1clPmO1t979X7-T=w1200-h1200-k-no
+- Destaques: Nota 4,7 no Google; avaliações sem texto visível
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Av. Cantos do Amanhecer, 104 - Vila Pirajussara, São Paulo - SP, 05856-020. Instagram da ficha (@d9_bar) está indisponível/removido. Google marca 'acolhe a comunidade LGBTQ+'. A foto do Maps tem marca d'água de fotógrafo ('Q! Fotografia').
+
+## id: quirinos-restaurante-parque-arariba
+- Nome: Quirinos Restaurante
+- Ramo: Restaurante / churrascaria de espetos
+- Bairro/cidade: Parque Arariba, São Paulo (zona sul; bio diz Pq. Regina)
+- O que vende ou faz: Picanha premium, barcas e baguetes de churrasco, espetos, marmitex no almoço, salão e delivery; preços não publicados no que vi
+- Horário: Instagram: restaurante seg a sáb 12h às 16h30, dom 12h às 16h; refeições todos os dias 18h às 23h (post de horário de dez/jan: fechado 25/12 e 01/01, 24 e 31/12 até 16h)
+- Nota no Google: 4,2 (número de avaliações não aparece)
+- Cores dominantes: vermelho-tijolo/marrom da fachada (#7A3B2E), laranja e amarelo do fogo (#F47A1F, #FFC21A), preto; feed escuro com vermelho (#B3121B)
+- Logo/personagem/mascote: Chama de fogo laranja/amarela com 'QUIRINOS' e 'Restaurante' em letra cursiva, em círculo escuro com borda vermelha
+- Frases e palavras da loja: "Eleito o melhor lugar para comer picanha na Zona Sul🥇", "Picanha Premium", "Barcas & Baguetes de Churrasco", "Salão | Delivery", "Espetos E Restaurante", "PEÇA JÁ!!!"
+- Estilo da loja: Fachada de tijolinho com letreiro em neon laranja 'Espetos E Restaurante'; churrasco caprichado, fotos de picanha fatiada e marmitas
+- Links de fotos: Maps: https://www.google.com/maps/place/Quirinos+Restaurante/data=!4m7!3m6!1s0x94ce530d87a4de63:0x713193b5bb83c115!8m2!3d-23.6421811!4d-46.7508114!16s%2Fg%2F11jb4hmhld!19sChIJY96khw1TzpQRFcGDu7WTMXE | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WiFqt6f0GyHr2LoKwM_CThiUwpZ4RYZAt-lEa9zgatLRwLZD8o43dCqXgkq_dYXGH0n0LxuYoTstYS6P7-AUxmy4Aq1z6fPgnWqYflMAc65UxIzqWpBA8vALA7fG0IsBrKvA6CSag=w1200-h1200-k-no | Instagram: https://www.instagram.com/quirinosespetos/ | Linktree: https://linktr.ee/quirinosespetos
+- Destaques: Nota 4,2 no Google; Instagram com 62 mil seguidores; destaques do Instagram: PEÇA JÁ, HORÁRIOS, LOCALIZAÇÃO, PAGAMENTOS
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua Professor Leitão da Cunha, 2268 - Parque Arariba, São Paulo - SP, 05775-200. Já vende no iFood, 99Food e Keeta (Linktree e 'Pedir on-line' do Maps) e tem adesivo do iFood na fachada; não achei cardápio digital próprio.
+
+## id: studio-renata-toledo-jardim-germania
+- Nome: Studio Renata Toledo
+- Ramo: Salão de beleza
+- Bairro/cidade: Jardim Germânia, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Cabelo, unhas e depilação (bio); foto do Maps: unhas em esmalte vinho com uma unha prateada; preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 10:00–20:00
+- Nota no Google: 4,8 (número de avaliações não aparece)
+- Cores dominantes: roxo-ameixa das paredes (#5E2A5C), dourado do logo (#C9A24A), branco e cinza; feed com tons de roxo
+- Logo/personagem/mascote: Nome 'Renata Toledo' em letras douradas finas na parede roxa (logo tipográfico, 'Stúdio')
+- Frases e palavras da loja: "+10 anos transformando mulheres ✨", "Cabelo . Unhas . Depilação .", "Agende pelo WhatsApp", "Clique e agende agora 👇", "Seu cabelo merece esse cuidado!"
+- Estilo da loja: Salão moderno e feminino, paredes roxas, poltronas pretas, quadros decorativos; feed com antes/depois de loiros e vídeos
+- Links de fotos: Maps: https://www.google.com/maps/place/Studio+Renata+Toledo/data=!4m7!3m6!1s0x94ce53c45164df27:0xa91fd161b996deda!8m2!3d-23.6557709!4d-46.7603525!16s%2Fg%2F11fzfdv6hq!19sChIJJ99kUcRTzpQR2t6WuWHRH6k | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WipVfsHiIWtQU21GiXH6UociML0bdm6OZGUfx-rCpkM-hN-DfW8Z1chlRGv4436xQcFf36uqmRbP3D_vJa1Rlr7rCo1RAJIrRzai-5humj1dm9OdPUKwzJXwcEmBrvBlRPnONqAKw=w1200-h1200-k-no | Instagram: https://www.instagram.com/studiorenatatoledo/
+- Destaques: Nota 4,8 no Google; Instagram com 13,5 mil seguidores e +1.600 posts; destaques 'Festa' e 'Feedback'
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Dr. Nério Nunes, 98 - Jardim Germania, São Paulo - SP, 05848-030. Agenda só pelo WhatsApp (link na bio), sem app de agendamento. Google marca 'acolhe a comunidade LGBTQ+' e 'empresa de empreendedoras'.
+
+## id: almeida-hair-jardim-macedonia
+- Nome: Almeida Hair
+- Ramo: Salão de beleza / cabeleireira
+- Bairro/cidade: Jardim Macedônia, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Cabeleireira (bio); foto do Maps: unhas longas em azul-petróleo com detalhe prateado; preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 13:00–19:30
+- Nota no Google: 4,8 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (foto do Maps é de unhas azul-petróleo #2F5D73 sobre toalha branca)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "CABELEIREIRA" (bio do Instagram)
+- Estilo da loja: Salão de bairro; Instagram com 8,4 mil seguidores e 211 posts
+- Links de fotos: Maps: https://www.google.com/maps/place/Almeida+Hair/data=!4m7!3m6!1s0x94ce53767f2357ad:0x99b52bcda68ed4f2!8m2!3d-23.6538517!4d-46.7887262!16s%2Fg%2F11f1wfzt65!19sChIJrVcjf3ZTzpQR8tSOps0rtZk | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wif196vJyHvTCerofRDMNaJxx0cA6--Qs2VYlD0E123XLaEEBb1rkaryPHMdcHWTnqtEAJUP2Imid3roIyHvucqxCoAMQ9DVlJ1nOW1dR9KuPvlhOnlS6dlaifabhm8m4S92Mb1K2SWwGce=w1200-h1200-k-no | Instagram: https://www.instagram.com/almeida_hair/
+- Destaques: Nota 4,8 no Google; Instagram com 8,4 mil seguidores
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Severiano Cardoso, 150 - Jardim Macedonia, São Paulo - SP, 05894-430. Ficha do Maps não reivindicada. Bio do Instagram traz o endereço (Severiano Cardoso 150, Macedônia) e link de WhatsApp; sem app de agendamento.
+
+## id: recanto-da-pizza-jardim-catanduva
+- Nome: Recanto da Pizza
+- Ramo: Pizzaria (delivery)
+- Bairro/cidade: Jardim Catanduva, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Pizzas (foto: pizza de calabresa/bacon com azeitona e orégano); preços não publicados no que vi
+- Horário: Parcial (Maps mostra só hoje): quarta 18:00–00:00
+- Nota no Google: 4,8 (número de avaliações não aparece)
+- Cores dominantes: vermelho (#D7262E), verde (#1E8C45) e branco, cores da Itália na caixa
+- Logo/personagem/mascote: Mascote pizzaiolo sorridente de bigode, chapéu de chef, segurando pizza e fazendo joinha, com 'RECANTO' em arco e 'da Pizza' em cursiva
+- Frases e palavras da loja: "Quer uma Pizza Deliciosa? Peça na Recanto", "Entrega Rápida aqui é garantida!", "Melhor pizzaria🍕 Campo limpo e região", "Junte 8 cupons e ganhe 5% de desconto no próximo pedido" (caixa)
+- Estilo da loja: Pizzaria de delivery com identidade italiana alegre; caixa personalizada com mascote
+- Links de fotos: Maps: https://www.google.com/maps/place/Recanto+da+Pizza/data=!4m7!3m6!1s0x94ce53ea82ba175f:0xdc65ac78695005d8!8m2!3d-23.6371877!4d-46.7630592!16s%2Fg%2F11px5br1q8!19sChIJXxe6gupTzpQR2AVQaXisZdw | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WiRIZisECRK2skFA9KiIEANQL4-4-4cyvB1OVVGP3SwRH0n0gsEaGnPdGlYMBGPRAXVqeiAvtiCE7wp2bx_pvMIYXzQ3XIAlmOiVYRGBGTiUGBR_vNB_-BAmm3j98ZrNzVkglRgxg=w1200-h1200-k-no | Instagram: https://www.instagram.com/recantodapizza.zs/
+- Destaques: Nota 4,8 no Google; Instagram com 1,1 mil seguidores; cartão fidelidade de cupons na caixa
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Jorge Ozi, 105 - Jardim Catanduva, São Paulo - SP, 05767-450. Caixa traz o logo do iFood (já vende no iFood) e pedidos pelo WhatsApp (link na bio); não vi cardápio digital próprio.
+
+## id: pizzaria-la-roma-jardim-macedonia
+- Nome: Pizzaria La Roma
+- Ramo: Pizzaria
+- Bairro/cidade: Jardim Macedônia, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Pizzas (foto: pizza meio brócolis com calabresa e azeitona preta, meio presunto/muçarela, borda de forno); preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 18:00–00:00
+- Nota no Google: 4,7 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (foto do Maps é de pizza)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Pizzaria de bairro, delivery
+- Links de fotos: Maps: https://www.google.com/maps/place/Pizzaria+La+Roma/data=!4m7!3m6!1s0x94ce534fecf4d29b:0x6b836fe8624d8492!8m2!3d-23.6533493!4d-46.792026!16s%2Fg%2F11vy_2yqjg!19sChIJm9L07E9TzpQRkoRNYuhvg2s | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WhNE9Mpbi-fMKXvm8oSHJkMMzs5y0Zxl8X-LjFhyaEKMq0D9SnhOZPu9RWjl65aRCqUBdZ3jaerDX5YRiDTMOtbG1TuoMT-0bXAP9PhITOr0_IbXV6yHa3WAKHjH0M6WUxw7Hk8=w1200-h1200-k-no | Instagram possível (não confirmado): https://www.instagram.com/pizzarialaroma/
+- Destaques: Nota 4,7 no Google; avaliações sem texto visível
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Louis Boulogne, 141 - Jardim Macedonia, São Paulo - SP, 05794-350. 'Pedir on-line' do Maps leva à Keeta (retirada e entrega). O perfil @pizzarialaroma (0 posts) diz 'Terça a sexta-feira: 18h às 00h; Sábado: 18h às 01h; Domingos e feriados: 18h às 00h', mas não mostra endereço: não confirmado.
+
+## id: dog-burguer-jardim-pirajussara
+- Nome: Dog Burguer
+- Ramo: Hamburgueria/lanchonete
+- Bairro/cidade: Jardim Pirajussara, São Paulo (zona sul, Campo Limpo), dentro do Posto Ipiranga
+- O que vende ou faz: Hambúrguer, dog, pastel, fritas, salgados, doces, refrigerantes, sucos, açaí, graviola e espetinhos (Facebook); preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 11:00–22:00
+- Nota no Google: 4,8 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (foto do Maps parece imagem de banco: burger com fritas e cerveja)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "Hamburguer Dog Pastel Fritas Salgados Doces Refrigerantes Sucos Assí graviola espetinhos e cia." (Facebook)
+- Estilo da loja: Lanchonete de posto de gasolina, simples
+- Links de fotos: Maps: https://www.google.com/maps/place/Dog+Burguer/data=!4m7!3m6!1s0x94ce5569ce2ff303:0xe85795d9d04eec30!8m2!3d-23.6178882!4d-46.7582199!16s%2Fg%2F11fhw_5tbz!19sChIJA_MvzmlVzpQRMOxO0NmVV-g | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WhP_IMtsXz6nPEByvW97_G6mstbGXTzzU8PTb2tAApqT8szzSTqPpcVZVUcjtsoh07p3EJ22DYBXSKCHarZJUsNU4W0pQ9v0caoZaENCZqD0yt_0GInKC1stpbcjXMT4QJFixKpaQ=w1200-h1200-k-no | Facebook: https://www.facebook.com/DogBurguer.M.A/
+- Destaques: Nota 4,8 no Google; Facebook com 127 seguidores
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Estr. do Campo Limpo, 5746 - Jardim Pirajussara, São Paulo - SP, 05664-787. Fica no Posto Ipiranga da Estrada do Campo Limpo (Facebook cita nº 6870 e vídeos antigos nº 5746). Um cadastro antigo o lista como 'Dog Burguer / Oriental Sushi'. Sem Instagram encontrado.
+
+## id: restaurante-dois-irmaos-jardim-catanduva
+- Nome: Restaurante dois irmãos
+- Ramo: Restaurante familiar (almoço)
+- Bairro/cidade: Jardim Catanduva, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Restaurante de almoço; foto do Maps: pudim de leite com calda e amendoim; pratos e preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 11:00–16:30
+- Nota no Google: 4,8 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (foto mostra pratos brancos sobre mesa preta com respingos amarelos)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Restaurante familiar simples de bairro
+- Links de fotos: Maps: https://www.google.com/maps/place/Restaurante+dois+irm%C3%A3os/data=!4m7!3m6!1s0x94ce55f7b031cdd5:0x140a0c1e5600b492!8m2!3d-23.6265052!4d-46.7632189!16s%2Fg%2F11q2sxkbpk!19sChIJ1c0xsPdVzpQRkrQAVh4MChQ | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WgDDz8FVyhkLID98XDx_Y4SVXHTvboXo4UnyiA6pz6socA-c7Lqr9Arin-_zxsXJ5X9nGgWEDbVVc78rZp6VrTZX1U0I9rucmJcgZ4fD2PKjoXRePg3Dybf5HzqBLMt32pKwp08Nw=w1200-h1200-k-no
+- Destaques: Nota 4,8 no Google; avaliações sem texto visível
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Profa. Nina Stocco, 210 - Jardim Catanduva, São Paulo - SP, 05767-000. Ficha do Maps não reivindicada; sem Instagram ou site encontrado. Hoje aberto só no almoço (11:00–16:30).
+
+## id: legacy-prime-bar-jardim-umuarama
+- Nome: Legacy Prime Bar
+- Ramo: Bar e grill / bistrô com música ao vivo
+- Bairro/cidade: Jardim Umuarama, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Drinks e porções, música ao vivo, eventos; preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 14:00–02:00
+- Nota no Google: 4,8 (número de avaliações não aparece)
+- Cores dominantes: preto (#111111), dourado/amarelo do letreiro (#D4A62A), luz âmbar quente (#E89B3C), madeira
+- Logo/personagem/mascote: Letreiro 'LEGACY PRIME' em letras douradas com 'BAR BISTRÔ' embaixo, em fundo preto; foto de perfil redonda preta com dourado
+- Frases e palavras da loja: "Drinks e Porções 🍻", "Música ao vivo 🎶", "Para reservas e mais informações no direct", "Arraiá do Legacy Prime" (evento no Sympla)
+- Estilo da loja: Bar rústico e aconchegante, luz amarela, lustres de vime, madeira, balcão cheio; noite com voz e violão
+- Links de fotos: Maps: https://www.google.com/maps/place/Legacy+Prime+Bar/data=!4m7!3m6!1s0x94ce55a569456e7f:0x76c11a5e5d095c10!8m2!3d-23.647354!4d-46.763544!16s%2Fg%2F11n4wrs6n8!19sChIJf25FaaVVzpQREFwJXV4awXY | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WiKRAlN5P8kYZ212VW6W4tsu71UU4GLaCHcS0-NkD5S5sY4Ges8vIf7aM4a_szcNYN6D9fZV2442UvLGZKtwl1hlHQKI-SC2RV2nxREUNl9c7GdSO-04s91kTbHjQMri_mLvpZQ2IDPTkdJ=w1200-h1200-k-no | Instagram: https://www.instagram.com/legacyprimebar/
+- Destaques: Nota 4,8 no Google; Instagram com 5,3 mil seguidores; caldos e torradas na foto do Maps
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Estr. do Campo Limpo, 1066 - Jardim Umuarama, São Paulo - SP, 05787-000. Reservas pelo direct do Instagram; vende ingressos de eventos no Sympla; sem cardápio digital encontrado.
+
+## id: barbearia-davilla-jardim-maria-sampaio
+- Nome: BARBEARIA DAVILLA!
+- Ramo: Barbearia
+- Bairro/cidade: Jardim Maria Sampaio, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Cortes e barba; preços não publicados
+- Horário: não encontrado
+- Nota no Google: 4,5 (número de avaliações não aparece)
+- Cores dominantes: preto (#111111) e branco; parede de chapisco preta
+- Logo/personagem/mascote: Desenho branco de homem barbudo de perfil com topete e navalha atrás, 'Da Villa' em letra cursiva; letreiro 'BARBEARIA' branco com estrelas
+- Frases e palavras da loja: "Atendemos com e sem agendamento", "Venha conhecer nosso espaço", "Atendimento especializado, com profissionais capacitados."
+- Estilo da loja: Barbearia urbana, fachada preta com arte em branco (estilo grafite)
+- Links de fotos: Maps: https://www.google.com/maps/place/BARBEARIA+DAVILLA!/data=!4m7!3m6!1s0x94ce531498f70961:0x5f15286db2404fd8!8m2!3d-23.6403729!4d-46.7854813!16s%2Fg%2F11f3160b5m!19sChIJYQn3mBRTzpQR2E9Asm0oFV8 | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WhC9GNCBjeFQ3bMMmS5eYR_DOuZxpNINrF_JblVk-ia4rCbCsmssDHYcjn3InTR6oJlsuiEwPcG_TyGrXsnFpt4wk6brHREpkIvRyYzCp3VoYA15OHyFZMqbdx7XPpwKaDMgLFZ=w1200-h1200-k-no | Instagram: https://www.instagram.com/barbeariadavilla/
+- Destaques: Nota 4,5 no Google; Instagram com 285 seguidores
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Dr. Antônio Barbosa da Cunha, 151 - Jardim Maria Sampaio, São Paulo - SP, 05790-210. Atende com e sem agendamento (bio); não vi app de agendamento. Maps não mostrou horário. Instagram encontrado pelo nome (sem endereço na bio).
+
+## id: jlv-doces-e-salgados-jardim-bom-refugio
+- Nome: JLV Doces e Salgados
+- Ramo: Doceria e salgados / lanchonete
+- Bairro/cidade: Jardim Bom Refúgio, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Bolos, doces e salgados (destaques do Instagram); foto do Maps: bolo de chocolate com crocante de amendoim; preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 09:00–20:00
+- Nota no Google: 4,6 (número de avaliações não aparece)
+- Cores dominantes: vermelho do logo (#E0262E) com branco; chocolate e laranja do bolo
+- Logo/personagem/mascote: Foto de perfil redonda vermelha com 'JLV doces, salgados, bolos e sobremesas' escrito em branco fino
+- Frases e palavras da loja: "JLV Doces e salgados"; destaques "BOLOS", "DOCES", "salgados", "comunicados"
+- Estilo da loja: Doceria de bairro caseira
+- Links de fotos: Maps: https://www.google.com/maps/place/JLV+Doces+e+Salgados/data=!4m7!3m6!1s0x94ce54778c810b61:0xd6a2a2bda51fc0cb!8m2!3d-23.6340855!4d-46.776556!16s%2Fg%2F11btxgmf5p!19sChIJYQuBjHdUzpQRy8Afpb2iotY | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wi_TC5FUVGR994_6YpOkrRCwQCBB90O8ZZoJ-Xq2HZZvHNkNbf_J0kZN8_wP00l7wgKUnUI3jgMDaCBVjY6kGCmGFPqkwr9RONC_tqUQrXF__BxpTXIWN7nD81BL5psCeMRcYATdA=w1200-h1200-k-no | Instagram: https://www.instagram.com/jlvdocesesalgados/
+- Destaques: Nota 4,6 no Google; Instagram com 866 seguidores
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Dr. Joviano Pacheco de Aguirre, 235 - Jardim Bom Refugio, São Paulo - SP, 05788-290. Endereço confere com a bio do Instagram. Sem cardápio digital encontrado.
+
+## id: mab-mega-hair-mega-hair-em-campo-limpo-vila-pirajussara
+- Nome: MAB MEGA HAIR - MEGA HAIR EM CAMPO LIMPO
+- Ramo: Salão de beleza especializado em mega hair
+- Bairro/cidade: Vila Pirajussara, São Paulo (zona sul, Campo Limpo), no Centro Comercial Campo Limpo
+- O que vende ou faz: Mega hair, mechas/loiro (foto do Maps: antes e depois de cabelo cacheado para loiro longo ondulado); preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 08:30–18:30
+- Nota no Google: 4,7 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (foto mostra loiro dourado, cadeira verde-escura e espelho com luz)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "MEGA HAIR EM CAMPO LIMPO" (nome no Google)
+- Estilo da loja: Salão especializado em alongamento e loiros
+- Links de fotos: Maps: https://www.google.com/maps/place/MAB+MEGA+HAIR+-+MEGA+HAIR+EM+CAMPO+LIMPO/data=!4m7!3m6!1s0x94ce557293cbd449:0x908520f7d20426e0!8m2!3d-23.6229425!4d-46.7634373!16s%2Fg%2F11fjy3w94w!19sChIJSdTLk3JVzpQR4CYE0vcghZA | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wjid_F8ySsaDITvdpeMoY2ZrGzUpCOrPm5rx6mrnyUjHShqcU3oNakSwiIgFonzqh0PEnXf8HCBy0O6lJtinxXVBHyngM23dbk34mR62gMZT-GMWrFd9u1WDNWq3BZpLy9kdI1C=w1200-h1200-k-no
+- Destaques: Nota 4,7 no Google; avaliações sem texto visível
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: Estr. do Campo Limpo, 4805 - Vila Pirajussara, São Paulo - SP, 05787-000. Fica no Centro Comercial Campo Limpo. Google marca 'acolhe a comunidade LGBTQ+' e 'empresa de empreendedoras'. Instagram não confirmado (@_megahairstudio cita Estrada Campo Limpo, 4903, outro número).
+
+## id: salao-ge-costa-bom-refugio
+- Nome: Salão Gê Costa
+- Ramo: Salão de beleza (com podologia)
+- Bairro/cidade: Bom Refúgio, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Salão de beleza; foto do Maps mostra profissional de jaleco branco bordado 'Podologista' (podologia); preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 09:00–17:00
+- Nota no Google: 4,7 (número de avaliações não aparece)
+- Cores dominantes: branco do jaleco com bordado verde (#1E7A3C); brasão da podologia
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Atendimento de bairro, visual clínico/limpo (jaleco e touca)
+- Links de fotos: Maps: https://www.google.com/maps/place/Sal%C3%A3o+G%C3%AA+Costa/data=!4m7!3m6!1s0x94ce54782e6405f5:0xd86162db242fc55a!8m2!3d-23.6336727!4d-46.7773761!16s%2Fg%2F11qgg8m3tx!19sChIJ9QVkLnhUzpQRWsUvJNtiYdg | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wh28rvrbEUy_HWCEKdb8mbDc5c5rDUsgQB_Dm-abCCEe_mf5JiIf-B4PXLN_QbjsltLMmV0vKV-v8Yjw511kewHT4fZ6cARRei1_f1oxqQvF_nRmLP-iFW5EglpeMKOtBTCJIZ0YQ4mzG7T=w1200-h1200-k-no
+- Destaques: Nota 4,7 no Google; avaliações sem texto visível
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: Rua:Serra da Esperança, 04 - Bom Refúgio, São Paulo - SP, 05788-370. Sem Instagram confirmado: o @estetica_gecosta é de outro estado (WhatsApp DDD 88), não usar. Hoje aberto 09:00–17:00.
+
+## id: joyce-oliveira-estetica-beleza-express-jardim-campo-limpo
+- Nome: Joyce Oliveira Estetica & Beleza Express
+- Ramo: Estética, sobrancelhas e manicure
+- Bairro/cidade: Jardim Campo Limpo, São Paulo (zona sul)
+- O que vende ou faz: Design de sobrancelhas, henna, epilação egípcia, revitalização facial, estética e cosmética, manicure (categoria do Google e foto); preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 09:00–19:00
+- Nota no Google: 4,7 (número de avaliações não aparece)
+- Cores dominantes: rosa antigo das paredes (#C98E8E), branco, rosa do feed (#F2A7C3)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "Estética e cosmética", "Design de sobrancelhas", "Revitalização facial", "Atendimento com horário agendado", "Benefícios da Epilação egípcia", "5 mitos sobre uso da henna!"
+- Estilo da loja: Espaço feminino e delicado, parede rosa com estante branca em arco cheia de esmaltes
+- Links de fotos: Maps: https://www.google.com/maps/place/Joyce+Oliveira+Estetica+%26+Beleza+Express/data=!4m7!3m6!1s0x94ce550f7eca781f:0x473a2aea977dadd4!8m2!3d-23.6272004!4d-46.7676802!16s%2Fg%2F11y464pnw3!19sChIJH3jKfg9VzpQR1K19l-oqOkc | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WgfpI0EwCvyj2p7fsIumISyuRqhaWxJkGj0dh-aP6qvvNRHUv70IqtPT1sRiIIJxEGyvemgdw_lnAk7z4QTif8FVL_1AtK_GGiFxIcGMnwE-ZWZTjAvomKX5vsboy5jSnVyEsJGe2zsb6mC=w1200-h1200-k-no | Instagram: https://www.instagram.com/joyceoliveiraestetica/
+- Destaques: Nota 4,7 no Google; Instagram com 149 seguidores
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Martinho Lutero, 85 - Jardim Campo Limpo, São Paulo - SP, 05785-180. Atende com horário agendado (bio), sem app de agendamento visto. Instagram encontrado pelo nome (sem endereço na bio).
+
+## id: pizzaria-nene-parque-regina
+- Nome: Pizzaria Nenê
+- Ramo: Pizzaria
+- Bairro/cidade: Parque Regina, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Pizzas (foto do Maps: meia pizza com barbecue e meia de presunto, muçarela e azeitona); preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 18:00–00:00
+- Nota no Google: 4,7 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (foto mostra caixa branca com detalhes vermelhos #D32F2F)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Pizzaria de bairro, delivery
+- Links de fotos: Maps: https://www.google.com/maps/place/Pizzaria+Nen%C3%AA/data=!4m7!3m6!1s0x94ce53f01cc6cf27:0x40b671b6fb647de8!8m2!3d-23.6384493!4d-46.7581273!16s%2Fg%2F11gr61hm_j!19sChIJJ8_GHPBTzpQR6H1k-7ZxtkA | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wg_P1x9dloSkRtNEMU44Yc-yKNYKQb-tMuYdumukYIat5o_m4pe9x2sR-WSSLPhvrf02P1CUtUURtNgCtKiBH4-v7OytKpOCgkfeG08yLMYhVCIlpz4uj-wsz1ZWjs-CYCPRWlmdO3vhEot=w1200-h1200-k-no
+- Destaques: Nota 4,7 no Google; resumo do Restaurant Guru: 'pizzas de excelente qualidade, massa bem preparada, recheios generosos e sabores equilibrados'
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. James Ensor, 180 - Parque Regina, São Paulo - SP, 05772-040. Ficha do Maps não reivindicada. O Instagram @pizzaria_nene é de uma pizzaria em Embu (Jd. Vista Alegre), não usar.
+
+## id: belo-coringa-bar-snooker-no-campo-limpo-pirajussara
+- Nome: Belo Coringa - Bar Snooker no Campo Limpo
+- Ramo: Bar com snooker
+- Bairro/cidade: Pirajussara, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Bar, snooker, porções, drinks e promoções, música ao vivo sex/sáb/dom; preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 17:00–00:30
+- Nota no Google: 4,6 (número de avaliações não aparece)
+- Cores dominantes: preto (#111111), vermelho (#D0202A), branco e amarelo-cerveja (#F2B233)
+- Logo/personagem/mascote: Logo redondo com caneco de chope e cartas de baralho (coringa), 'BELO CORINGA' em vermelho; em neon na fachada
+- Frases e palavras da loja: "Bar, Snooker e muita diversão!", "Música ao vivo: sex, sáb e dom", "Porções, drinks e promoções", "Delivery pelo Keeta"
+- Estilo da loja: Bar de noite animado, área externa com mesas, TVs, luz vermelha, máquina de bichinho
+- Links de fotos: Maps: https://www.google.com/maps/place/Belo+Coringa+-+Bar+Snooker+no+Campo+Limpo/data=!4m7!3m6!1s0x94ce554d103346db:0x36a444f9990258e6!8m2!3d-23.6220939!4d-46.7609034!16s%2Fg%2F11lk8vns38!19sChIJ20YzEE1VzpQR5lgCmflEpDY | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wgz-ii7FYkU7Ppz1TlOqmGzFPtpBt06peI4ws9UHDvjjxdxW_25secCcIPn1VQl9Bu5tozQ3BBxQ-4ad0AuMBEr4g-iMBcrZCUiVPAGE3kYbpwkRbDfeYAcWtwojPM-_aVlGBiQ=w1200-h1200-k-no | Instagram: https://www.instagram.com/belocoringabar/
+- Destaques: Nota 4,6 no Google; Instagram com 4,4 mil seguidores; destaques 'Nosso horário', 'Delivery', 'Ambiente', 'Drinks'
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Estr. do Campo Limpo, 5065 - Pirajussara, São Paulo - SP, 05792-070. Delivery pela Keeta ('Pedir on-line' do Maps e bio). Site da ficha é link de WhatsApp. Google marca 'acolhe a comunidade LGBTQ+' e 'empresa de empreendedoras'.
+
+## id: lopes-burger-jardim-mitsutani
+- Nome: Lopes Burger
+- Ramo: Hamburgueria
+- Bairro/cidade: Jardim Mitsutani, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Hambúrgueres com batata chips (foto do Maps); preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 18:00–23:00
+- Nota no Google: 4,7 (número de avaliações não aparece)
+- Cores dominantes: preto e branco (toalha xadrez preto e branco e papel de embrulho com desenhos)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Hamburgueria de bairro descontraída, toalha xadrez
+- Links de fotos: Maps: https://www.google.com/maps/place/Lopes+Burger/data=!4m7!3m6!1s0x94ce534b44ab1a1b:0x890a759f60c777ab!8m2!3d-23.6452006!4d-46.7824765!16s%2Fg%2F11gty53v_r!19sChIJGxqrREtTzpQRq3fHYJ91Cok | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wjzxh3WlCef9ob-oO87AeWCUQKnFnjrhp122Y5YY9vU6r5rfwxe4lSEzAN9flF7yXHbzsw4ahiKXftWAkOcr5WPjyym1VdX9kwNENNQqAFYvihd682By9iPgo3eZ1U6nKAUtwp5=w1200-h1200-k-no
+- Destaques: Nota 4,7 no Google; resumo externo (exa.ai) de avaliações: 'atendimento excelente e muito atencioso'
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Frei Xisto Teuber, 521 - Jardim Mitsutani, São Paulo - SP, 05791-080. Ficha do Maps não reivindicada; sem Instagram encontrado.
+
+## id: look-dog-jardim-bom-refugio
+- Nome: Look Dog
+- Ramo: Hamburgueria e hot dog (food truck/trailer)
+- Bairro/cidade: Jardim Bom Refúgio, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Burger artesanal: Meg R$ 18, Duque R$ 20, Nina R$ 26, Hulk R$ 25, Laika R$ 25, Spaike R$ 30, Beethoven R$ 33, Thor R$ 35, Luk R$ 35, Burdog R$ 38; hot dog prensado: Totó R$ 15, Scott/Félix/Nick R$ 24; batata frita P R$ 8, M R$ 13, G R$ 18; combos de R$ 31 a R$ 47; refrigerante, suco, cerveja
+- Horário: Parcial: quarta 16:00–00:00; Instagram: terça a domingo
+- Nota no Google: 4,6 (número de avaliações não aparece)
+- Cores dominantes: preto (#111111), verde-água neon (#5FE3B5), branco, vermelho/laranja nas letras (#E2452B)
+- Logo/personagem/mascote: Cara de cachorro desenhada (mascote) com 'LOOK DOG BURGER'; no Natal o cachorro usa gorro de Papai Noel
+- Frases e palavras da loja: "Hambúrguer artesanal", "Hot dog presado", "Desde 2014 trazendo sabor e qualidade", "Campo Limpo – Bom Refúgio"; lanches com nomes de cachorro (Totó, Laika, Beethoven, Scott)
+- Estilo da loja: Trailer de rua preto com luz verde neon, adesivos e fotos de lanche; noite, clima street food
+- Links de fotos: Maps: https://www.google.com/maps/place/Look+Dog/data=!4m7!3m6!1s0x94ce54766c227edf:0x325d06ecd52f28ee!8m2!3d-23.6326761!4d-46.7729356!16s%2Fg%2F11f10ffvgp!19sChIJ334ibHZUzpQR7igv1ewGXTI | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WjENPbXDuYFGOIpFnMY43FR3Aoz6Fpyo0k3EwL1vF42qEZw0dgFl6fN0rnC_XEwfRnpFfP4kyVy9E8Z5Wk2pQFIRTmTcDg9sOUosnjy3xmJV6TfkAIoP6DihkjszFUSWhQ0U5S5Ow=w1200-h1200-k-no | Instagram: https://www.instagram.com/lookdogburger/ | MenuDino: https://lookdog.menudino.com/
+- Destaques: Nota 4,6 no Google; Instagram com 2,2 mil seguidores; desde 2014
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Padronelo, 132 - Jardim Bom Refugio, São Paulo - SP, 05788-390. JÁ TEM cardápio digital MenuDino (lookdog.menudino.com, pedido mínimo R$ 14, entrega 60-70 min), é o link do 'Pedir on-line' do Maps e o pedido também vai pelo WhatsApp da bio. Possível mau encaixe pro cardápio prometido.
+
+## id: frat-s-burger-jardim-paris
+- Nome: Frat's Burger
+- Ramo: Hamburgueria
+- Bairro/cidade: Jardim Paris, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Hambúrgueres (desenho de burger, fritas e refrigerante na porta); preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 18:00–23:30
+- Nota no Google: 4,7 (número de avaliações não aparece)
+- Cores dominantes: preto (#111111) e branco; parede amarela-clara ao lado
+- Logo/personagem/mascote: Selo oval com hambúrguer desenhado e 'FRAT'S BURGER' em faixa; dois meninos de desenho animado (cabelo espetado e boné) segurando bandeja de lanche e um burger com refrigerante
+- Frases e palavras da loja: "FRAT'S BURGER"
+- Estilo da loja: Portas de aço pretas com desenho em giz branco, estilo cartoon/lousa, divertido
+- Links de fotos: Maps: https://www.google.com/maps/place/Frat%27s+Burger/data=!4m7!3m6!1s0x94ce53907fcf8b0f:0x5c61314fd37d607!8m2!3d-23.637501!4d-46.7698236!16s%2Fg%2F11ll75t803!19sChIJD4vPf5BTzpQRB9Y3_RQTxgU | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wi8VTPJOjw0Bs46vQHsTODe0z8ophQEGGFgRmENHe2PDP2r_pNZTlyGu2xt4ZWKwEOkbP9BRcMmrZFIk1NmJmWjG97u-dpTsSmqrSLP1RLQo3174tDE9gjhoZD6ZsTzjkfdqQRt=w1200-h1200-k-no
+- Destaques: Nota 4,7 no Google; avaliações sem texto visível
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua: Manoel Pedro de Almeida, 155 - Jardim Paris, São Paulo - SP, 05794-340. Sem Instagram encontrado; nº 155 pintado na fachada.
+
+## id: jj-bar-e-restaurante-jardim-iracema
+- Nome: JJ - Bar e Restaurante
+- Ramo: Bar e restaurante (comida nordestina e churrasco)
+- Bairro/cidade: Jardim Iracema, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Picanha especial 2 pessoas R$ 169,99; prato feito picanha R$ 55; peixe tilápia R$ 110; panelada 2 pessoas R$ 95; parmegiana filé mignon R$ 67,99; filé de frango à parmegiana R$ 49,99; baião R$ 35; porções (batata grande R$ 35, frango a passarinho R$ 48, mandioca com carne seca R$ 80); drinks Moscow gin R$ 37; caipirinhas a partir de R$ 25
+- Horário: Parcial (Maps mostra só hoje): quarta 11:00–23:00
+- Nota no Google: 4,6 (número de avaliações não aparece)
+- Cores dominantes: preto das mesas (#1A1A1A), vermelho dos assentos e parede (#C62828), madeira
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "JJ BAR E RESTAURANTE"; "comida tipica nordestina feita com temperos irresistíveis" (cardápio)
+- Estilo da loja: Bar de calçada com muitas mesas pretas na rua, toldo, cadeiras de madeira com assento vermelho, TV
+- Links de fotos: Maps: https://www.google.com/maps/place/JJ+-+Bar+e+Restaurante/data=!4m7!3m6!1s0x94ce534c17c7d98d:0x16b6f7e3e6ba2288!8m2!3d-23.6386438!4d-46.7826973!16s%2Fg%2F11h7sbdp7w!19sChIJjdnHF0xTzpQRiCK65uP3thY | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wjf7Cp8XRHMJpOrs51M6NMdm7vKzg-yx4vTXCl_pN56nwvOWrYNmk3aGAK-M7JQXI77QFqSMe2U_mqKJnh6w97Z3CwI2oJkLW5pG6RffMRAZ8CgEerQs5LIQj3dgywhj0dXc1dhGw=w1200-h1200-k-no | Linkme: https://linkme.bio/jjbarerestauranteoficial | Cardápio DGuests: https://www.dguests.com/cardapio/jjbarerestaurante
+- Destaques: Nota 4,6 no Google; picanha especial é o mais pedido no cardápio
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Henrique Moreira, 121 - Jardim Iracema, São Paulo - SP, 05790-300. JÁ TEM cardápio digital DGuests (dguests.com/cardapio/jjbarerestaurante) e vende no iFood e Keeta; o linkme lista outras unidades (JJ Grill churrascaria e JJ Bar Embu). Possível mau encaixe pro cardápio prometido. Google marca 'acolhe a comunidade LGBTQ+'.
+
+## id: florentinna-salao-de-beleza-jardim-umarizal
+- Nome: Florentinna Salão de Beleza
+- Ramo: Salão de beleza e estética
+- Bairro/cidade: Jardim Umarizal, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Cabelo, sobrancelhas, depilação, estética, cílios (lash lifting), unhas, micropigmentação de sobrancelhas (Facebook); preços não publicados
+- Horário: Parcial (Maps mostra só hoje): quarta 09:00–18:00
+- Nota no Google: 4,6 (número de avaliações não aparece)
+- Cores dominantes: rosa-chiclete da parede e fachada (#E77FB3), rosa claro (#F5B8D3), branco, grade branca
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "Salão de Beleza & Estética" (placa), "Nosso espaço é um lugar onde cuidamos da sua beleza", "Cabelo l Sobrancelhas l Depilação l Estética l Cílios l Unhas", "A beleza está nos detalhes!"
+- Estilo da loja: Salão pequeno de bairro, fachada rosa com placa branca em letra cursiva, plantas na entrada
+- Links de fotos: Maps: https://www.google.com/maps/place/Florentinna+Sal%C3%A3o+de+Beleza/data=!4m7!3m6!1s0x94ce5410025901d9:0x35ccde3ee20de3a8!8m2!3d-23.6193523!4d-46.7579741!16s%2Fg%2F11gnnmxc0r!19sChIJ2QFZAhBUzpQRqOMN4j7ezDU | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WgQBhjagXp6c7A2NYL7k6AshQEuwzUV_Cv9TPSEAP1MqOGjY14E19Lj0WLsJZLNzPv0FQkaIZLZE53j9fp5wPuZeYIZzzFvl4F0x2cGc8lpK55wzo_SE8i-qURBFAM-vSi6lDVyaQ=w1200-h1200-k-no | Facebook: https://www.facebook.com/p/Florentinna-Salao-de-Beleza-100065461201699/
+- Destaques: Nota 4,6 no Google; Facebook com 132 seguidores
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: Estr. do Campo Limpo, 5610 - Jardim Umarizal, São Paulo - SP, 05755-160. Sem Instagram; sem app de agendamento encontrado. Google marca 'empresa de empreendedoras'.
+
+## id: lafiore-pizzaria-campo-limpo-jardim-umuarama
+- Nome: Lafiore Pizzaria Campo Limpo
+- Ramo: Pizzaria (forno a lenha)
+- Bairro/cidade: Jardim Umuarama, São Paulo (zona sul, Campo Limpo)
+- O que vende ou faz: Pizzas no forno a lenha, incluindo pizza de camarão (posts); foto do Maps: meia calabresa/presunto com cebola e meia muçarela com tomate; preços não publicados no que vi
+- Horário: Parcial (Maps mostra só hoje): quarta 18:00–23:00
+- Nota no Google: 4,6 (número de avaliações não aparece)
+- Cores dominantes: preto (#111111) e dourado (#C9A24A) no logo; caixa branca com vermelho (#C62828)
+- Logo/personagem/mascote: Logo redondo preto com aro dourado, 'Lafiore' em letra cursiva com fatia de pizza, 'Pizzaria' e 'forno a lenha'
+- Frases e palavras da loja: "Fazemos com todo carinho 🥰", "O forno a lenha garante sabor especial", "Entregas rápidas 🛵💨"
+- Estilo da loja: Pizzaria de delivery tradicional, forno a lenha
+- Links de fotos: Maps: https://www.google.com/maps/place/Lafiore+Pizzaria+Campo+Limpo/data=!4m7!3m6!1s0x94ce53941b6b9fb1:0x92ce959a46e38eed!8m2!3d-23.6487471!4d-46.771672!16s%2Fg%2F11g2n4v1rh!19sChIJsZ9rG5RTzpQR7Y7jRpqVzpI | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WiBPCSDCP5dvnVokhEosQkgPSNDA_ydFTAqu8_HnSjeWf4dLU6q2Kd0YUSrhk6xqAvPV9MdNxzwsRPj2jivQXz5wrlP0o8ace6oD1KAhWHZ0dStICjt7JCnEy8camO9n8JME0Q=w1200-h1200-k-no | Instagram: https://www.instagram.com/lafiorepizzaria/
+- Destaques: Nota 4,6 no Google; Instagram com 899 seguidores; destaques 'CLIENTES' e 'PREPARATIVOS'
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Monforte de Lemos, 660 - Jardim Umuarama, São Paulo - SP, 05783-170. JÁ TEM pedido online no Pedido Fácil (pedidofacil.online/1806, 'PIZZARIA LA FIORE, Rua Monforte de Lemos 12', entrega 30-40 min, retirada 25 min), link na bio. Possível mau encaixe pro cardápio prometido.
