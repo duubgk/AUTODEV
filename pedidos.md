@@ -964,3 +964,419 @@ Quando o site estiver no ar, o Duet escreve o id e o link no prontos.md (ou ERRO
 - Destaques: não encontrado (o Maps sem login não mostra o texto das avaliações; o Facebook ainda não tem avaliações)
 - Seções: início, serviços, sobre, avaliações, localização, contato
 - Observações: A primeira mensagem pro cliente promete: um exemplo de site pra vocês, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Dr. Antônio Barbosa da Cunha, 178 - Jardim Maria Sampaio, São Paulo - SP, 05790-210. Facebook "Kerolin Estética" com 71 seguidores (cita Instagram, mas os perfis não abriram). O nome da marca contém o nome da profissional: usar só como nome da marca, sem foto dela. Na categoria do Google é "Esteticista". Preços: exemplo/sob consulta.
+
+## id: espaco-mulher-jardim-maria-sampaio
+- Nome: Espaço Mulher
+- Ramo: Salão de beleza
+- Bairro/cidade: Jardim Maria Sampaio, São Paulo (zona sul)
+- O que vende ou faz: Salão de beleza; lista de serviços e preços não encontrada
+- Horário: Parcial: quarta 09:00–19:00 (Maps sem login mostra só o dia atual)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (sem foto no Maps)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: Maps: https://www.google.com/maps/place/Espa%C3%A7o+Mulher/data=!4m7!3m6!1s0x94ce53449aa68839:0x319afc6d731b6060!8m2!3d-23.6418537!4d-46.7865919!16s%2Fg%2F11j5sdvj9b!19sChIJOYimmkRTzpQRYGAbc238mjE
+- Destaques: não encontrado (Maps sem login não mostra o texto das avaliações)
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Mal. João Carlos Barreto, 87 - Jardim Maria Sampaio, São Paulo - SP, 05790-370. Sem foto, sem site e sem agendamento online no Maps. Instagram não confirmado: @espac.mulher (espaço de bronzeamento, sem endereço) pode não ser o mesmo, não usar.
+
+## id: mitsupizza-jardim-mitsutani
+- Nome: Mitsupizza
+- Ramo: Pizzaria
+- Bairro/cidade: Jardim Mitsutani, São Paulo (zona sul)
+- O que vende ou faz: Pizzas para entrega e retirada; foto mostra pizza com borda recheada de cheddar em formato de estrela; preços não publicados (gasto médio R$ 20–40 por pessoa, Restaurant Guru)
+- Horário: Parcial: fechada na quarta; abre às 19:00 (Restaurant Guru)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Foto: pizza dourada com cheddar laranja (#F2A33A) e azeitona verde sobre fundo escuro (#1E1E1E)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Pizzaria delivery de bairro
+- Links de fotos: Maps: https://www.google.com/maps/place/Mitsupizza/data=!4m7!3m6!1s0x94ce537c3e39935f:0xa59cf5597b3ecf8!8m2!3d-23.649816!4d-46.7834053!16s%2Fg%2F11pv5jyyfj!19sChIJX5M5PnxTzpQR-Oyzl1XPWQo | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wg7FAQ4FIJRm0lYXveNYMx_6wE-g1R-2Y33uTYG2qqm6a9FHAnHax0O2uu96rrexJY-QKI02p7rHoZMgChC80b9NClc1H9znB2Z4WPMH1-UmkO76ZszD2p7qKaaBqOfED8CgDWO=w1200-h1200-k-no | Restaurant Guru: https://restaurantguru.com.br/Mitsupizza-Sao-Paulo
+- Destaques: "Sensacional! A nota de 5.0 realmente é merecida"; ingredientes frescos e de qualidade; preço um pouco abaixo do comum na região; sabor espetacular; motoboy gentil (avaliações do Google via Restaurant Guru)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Koto Mitsutani, 725 - Jardim Mitsutani, São Paulo - SP, 05791-001. Instagram não encontrado. Aceita cartão, entrega e retirada (Restaurant Guru). iFood não conferido.
+
+## id: los-pizza-jardim-mitsutani
+- Nome: Los Pizza
+- Ramo: Pizzaria
+- Bairro/cidade: Jardim Mitsutani, São Paulo (zona sul)
+- O que vende ou faz: Pizzas para entrega e retirada (Restaurant Guru); sabores e preços não encontrados
+- Horário: Parcial: quarta 18:00–00:00
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (sem foto no Maps)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Pizzaria delivery de bairro
+- Links de fotos: Maps: https://www.google.com/maps/place/Los+Pizza/data=!4m7!3m6!1s0x94ce53a96b104d1f:0x4281b7a88398ea33!8m2!3d-23.648781!4d-46.7829192!16s%2Fg%2F11hfn33n0f!19sChIJH00Qa6lTzpQRM-qYg6i3gUI | Restaurant Guru: https://restaurantguru.com.br/Los-Pizza-Sao-Paulo
+- Destaques: não encontrado (só uma avaliação, sem texto)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Abilheira, 250 - Jardim Mitsutani, São Paulo - SP, 05791-020. Sem foto e sem Instagram encontrados. iFood não conferido.
+
+## id: alviti-s-burger-vila-prel
+- Nome: Alviti's Burger
+- Ramo: Hamburgueria
+- Bairro/cidade: Vila Prel, São Paulo (zona sul)
+- O que vende ou faz: Hambúrguer artesanal com blend de carne red angus (citado em avaliação); entrega e retirada; preços não publicados
+- Horário: Parcial: quarta 08:00–19:00
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Fachada creme/bege (#E8DCC8), telhado de telha cerâmica (#B5562E) e letreiro marrom-escuro (#4A2E22)
+- Logo/personagem/mascote: Letreiro com o nome "Alviti's Burger"; mascote não encontrado
+- Frases e palavras da loja: "Alviti's Burger"
+- Estilo da loja: Lanchonete de bairro pequena, balcão aberto pra rua, mesinha na calçada
+- Links de fotos: Maps: https://www.google.com/maps/place/Alviti%27s+Burger/data=!4m7!3m6!1s0x94ce5317326cd17b:0x18bce244783558a9!8m2!3d-23.648347!4d-46.7538473!16s%2Fg%2F11qg353b7g!19sChIJe9FsMhdTzpQRqVg1eETivBg | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wjwj54pbMwTzQl1YZxpM9qmVs1dsrcryAXwJggV9U-PDQOMHZk5Lw1iIIoZXBGTcgZv5DekdB5pGC-pqAfHCBL0cg8FRH1EbskCUxLDUtHCCh7KLWeY3XL2oA_UKZfBm0AjmfdpTA=w1200-h1200-k-no | Restaurant Guru: https://restaurantguru.com.br/Alvitis-Burger-Sao-Paulo
+- Destaques: "Recomendo muito. O hambúrguer é um blend de carne red angus"; "Muito bem atendido. Produtos de qualidade, preparo rápido e muito saboroso"
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua Thereza Maia Pinto, 42 - Vila Prel, São Paulo - SP, 05780-390. Instagram não encontrado. iFood não conferido.
+
+## id: hamburgueria-do-boy-jardim-mitsutani
+- Nome: Hamburgueria Do Boy
+- Ramo: Hamburgueria / fast-food
+- Bairro/cidade: Jardim Mitsutani, São Paulo (zona sul)
+- O que vende ou faz: Lanches e hambúrgueres; cardápio no anota.ai (preços não lidos: página bloqueou o acesso)
+- Horário: não encontrado (Maps sem horário)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (sem foto no Maps)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "Faça seu pedido pelo link" (Instagram @hamburgueriadoboy, não confirmado)
+- Estilo da loja: não encontrado
+- Links de fotos: Maps: https://www.google.com/maps/place/Hamburgueria+Do+Boy/data=!4m7!3m6!1s0x94ce5337c1a40737:0x69298078d7adea8!8m2!3d-23.6496506!4d-46.7844146!16s%2Fg%2F11y3w459mt!19sChIJNwekwTdTzpQRqN56jQeYkgY
+- Destaques: "O lanche é uma delícia"; "Sensacional, eles estão de parabéns" (avaliações do Google via Restaurant Guru)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Prudêncio do Amaral, 43 - Jardim Mitsutani, São Paulo - SP, 05791-230. JÁ TEM cardápio/pedido online no anota.ai (pedido.anota.ai/loja/hamburgeria-do-boy): conferir antes de enviar. Instagram @hamburgueriadoboy tem 6 seguidores e 0 posts, não confirmado.
+
+## id: oliver-house-burguer-parque-reboucas
+- Nome: Oliver House Burguer
+- Ramo: Hamburgueria
+- Bairro/cidade: Parque Rebouças, São Paulo (zona sul)
+- O que vende ou faz: Hambúrgueres; a foto do Maps mostra tapioca/crepe doce com morangos e leite condensado; cardápio no anota.ai (preços não lidos: página bloqueou o acesso)
+- Horário: não encontrado (Maps sem horário)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Foto: madeira marrom (#6B3A22), branco e vermelho morango (#C8202E), pano xadrez marrom
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "A Melhor da Região" (página do anota.ai)
+- Estilo da loja: não encontrado
+- Links de fotos: Maps: https://www.google.com/maps/place/Oliver+House+Burguer/data=!4m7!3m6!1s0x94ce53ee97db31a7:0xa672478b5fd916f7!8m2!3d-23.6285458!4d-46.7482932!16s%2Fg%2F11yx_q5hjk!19sChIJpzHbl-5TzpQR9xbZX4tHcqY | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WgcDh_DcDthOMECLv0oa7jOvYLShP6_MVSAgCpJeV6nkRFyY-Xlz4iML6IsQkPxyZcYJ8UR1tTyik-C3L7v-4dGGitf9Q9v6sgrQQPWay07JBaAAVL-G0p1KckDKL6_2BszUmQDqpFEiQk=w1200-h1200-k-no
+- Destaques: não encontrado (só uma avaliação, sem texto)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Clodoaldo Pedroso, 354 - Parque Reboucas, São Paulo - SP, 05735-110. JÁ TEM cardápio/pedido online no anota.ai (pedido.anota.ai/loja/oliver-house-burguer): conferir antes de enviar. Instagram não encontrado.
+
+## id: vflanches-jardim-sao-roque-morro-da-lua
+- Nome: VFLANCHES
+- Ramo: Hamburgueria (delivery noturno)
+- Bairro/cidade: Jardim São Roque ("Morro da Lua"), São Paulo (zona sul)
+- O que vende ou faz: Hambúrguer artesanal; Combo Kids (X-Burguer com pão, molho big jack, hambúrguer artesanal e queijo cheddar + batata smile + suco natural 300 ml); suco natural; batata frita com molho; refrigerantes; preços não publicados
+- Horário: Todos os dias, das 18h às 03h (Instagram; Maps confirma quarta 18:00–03:00)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Preto (#111111), laranja/dourado (#F29F1D) e branco (logo); feed com cozinha inox
+- Logo/personagem/mascote: Círculo preto com "VF" grande em laranja, faixa com "LANCHES" em branco, estrelinhas e uma chama no topo
+- Frases e palavras da loja: "Hambúrguer artesanal e muito sabor"; "Melhor da região zona sul"; "Novidade na vflanches: temos suco natural"; "Seu pedido está a um clique!"
+- Estilo da loja: Hamburgueria delivery noturna; feed com fotos reais dos lanches, cozinha e geladeira de bebidas
+- Links de fotos: Maps: https://www.google.com/maps/place/VFLANCHES/data=!4m7!3m6!1s0x94ce510042d26c03:0x716b2974a7c565ce!8m2!3d-23.6317844!4d-46.7447652!16s%2Fg%2F11zgn3pdy8!19sChIJA2zSQgBRzpQRzmXFp3Qpa3E | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wgt7cFLh124G_v1vB8zpDlkSUstsNgI447g65ZA5Ouu4RCNEqT_0WjtiMT-WhhyOwRMtSJDDZ4IX28cqoDcXPjRdteEfBEw5jg5dGKod-HZ_Emxuf5npALI4hyYd4N0oSumNL5LgeW6kM7T=w1200-h1200-k-no | Instagram: https://www.instagram.com/vflanches01/ | bio: https://bio.site/VFlanches
+- Destaques: não encontrado (Instagram tem destaque "feedback" com prints de clientes)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Alexandre Bening, 560 - Jardim Sao Roque, São Paulo - SP, 05736-040. JÁ VENDE pelo iFood (link no bio.site) e a bio do Instagram diz "Peça pelo cardápio digital": conferir antes de enviar. Existe também @vflanches02 ligado ao bio.site.
+
+## id: big-hamburgueria-jardim-macedonia
+- Nome: Big Hamburgueria
+- Ramo: Hamburgueria
+- Bairro/cidade: Jardim Macedônia, São Paulo (zona sul)
+- O que vende ou faz: Hambúrgueres artesanais 120 g no brioche; Mini Rodízio (4 mini burgers, 6 anéis de cebola, 6 chickens, batata com cheddar e cebola crispy, 3 molhos, serve 4) R$ 69,90; X-Salada R$ 14,00; Big Hamburguer Nº1 a partir de R$ 26,90; Combo Solteiro + refrigerante R$ 37,50; Combo 2 Big Bacon R$ 49,90; Combo de Casal + refri 1 L (preços do cardápio Brendi)
+- Horário: Quarta a domingo, 18:00 às 23:30 (Instagram; Maps quarta 18:00–00:00)
+- Nota no Google: 4,9 (número de avaliações não aparece)
+- Cores dominantes: Vermelho (#C1121F), preto (#111111), amarelo/dourado (#F4B41A) e branco
+- Logo/personagem/mascote: Círculo vermelho com "Big" em branco (letra cursiva grossa) e "Hamburgueria", com meio pão amarelo atrás
+- Frases e palavras da loja: "A Suculência do Burguer é Aqui!"; "Aqui é agilidade!"; "Mini Rodízio"; "Campeão de vendas"; "Produzido com carinho pra você"; "Mais de 7 anos no mercado"; "Sabor que chega rápido"
+- Estilo da loja: Artes profissionais em vermelho e preto, fotos de burger com fumaça, equipe de boné e camiseta preta com logo
+- Links de fotos: Maps: https://www.google.com/maps/place/Big+Hamburgueria/data=!4m7!3m6!1s0x94ce53eedd691f83:0x1e83cc44f74b8e65!8m2!3d-23.6552831!4d-46.792502!16s%2Fg%2F11sytzb8qb!19sChIJgx9p3e5TzpQRZY5L90TMgx4 | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wj0L_L6QKNPe-MPydKT2ZlyOy-lN6OJgVbF7QKQvNnkduFwr42e2u_CCY63YhuqnPpfBLhb_8MgokVihHA2oPyIcJI7JDrpETuTdfzwTRP33LFCpjtWIT30OreMldwaFYc8sxDI6BRIf4A=w1200-h1200-k-no | Instagram: https://www.instagram.com/hamburgueria_big/ | Brendi: https://menu.brendi.com.br/big-hambuegueria-jardim-macedonia
+- Destaques: "Sempre compro e cada vez mais gosto dos lanches, minha família adora"; "Hambúrgueres excelentes e atendimento de primeira" (avaliações do Google via Restaurant Guru)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Agostinho de Paiva, 763 - Jardim Macedonia, São Paulo - SP, 05894-230. JÁ TEM cardápio digital Brendi com pedido online (pedido mínimo R$ 35, entrega 30–59 min) e aparece também instadelivery/anota.ai: provavelmente má escolha. Aceita débito, crédito e Pix. Empresa que acolhe a comunidade LGBTQ+. 2,1 mil seguidores.
+
+## id: bunnker-snack-bar-parque-regina
+- Nome: Bunnker Snack Bar
+- Ramo: Hamburgueria / lounge bar com eventos
+- Bairro/cidade: Parque Regina, São Paulo (zona sul)
+- O que vende ou faz: Lanches e hambúrgueres, drinks, chopp, tabacaria e festas com DJs (psytrance, high BPM, trap, techno); preços não publicados
+- Horário: Parcial: quarta 17:00–23:00 (festas vão até 05:30 em dia de evento, pelos flyers)
+- Nota no Google: 4,9 (número de avaliações não aparece)
+- Cores dominantes: Preto (#0A0A0A) e vermelho (#C1121F) nos flyers, com detalhes dourados
+- Logo/personagem/mascote: Logo circular com o nome "Bunnker" em vermelho sobre fundo escuro (detalhe pouco legível)
+- Frases e palavras da loja: "A casa da cena underground"; "Sabe aquele rolê completo? Música boa, comida gostosa e chopp gelado"; "Natal Edition"
+- Estilo da loja: Bar noturno underground, flyers de festa escuros, luz baixa
+- Links de fotos: Maps: https://www.google.com/maps/place/Bunnker+Snack+Bar/data=!4m7!3m6!1s0x94ce53005da86edf:0xfaeb2029441e10d4!8m2!3d-23.6387176!4d-46.7565868!16s%2Fg%2F11x6v6n5hm!19sChIJ326oXQBTzpQR1BAeRCkg6_o | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WgIOLZBM-nQvNDJ9N5pashIxflmMLVznoZlJePqfIYVhqjr1n7PttTx_DuA37u797TC5VJT3zl_Un99H7042PCfKCVRKrOtRJKUQufIqccybTNlJILsSyF8VLyjmu_AOK1Eq1HPP5pOM8Pt=w1200-h1200-k-no | Instagram: https://www.instagram.com/bunnker_/
+- Destaques: "Ambiente agradável, atendimento personalizado, lanche muito saboroso!"; "Ambiente muito aconchegante, hambúrguer maravilhoso"; "Ótimo atendimento e comida excelente" (avaliações do Google via Restaurant Guru)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Padre Justino, 334 - Parque Regina, São Paulo - SP, 05772-060. Maps mostra botão "Pedir on-line" (plataforma não conferida). Instagram 2,5 mil seguidores, foco em festas; gasto médio R$ 40–60 por pessoa (Restaurant Guru).
+
+## id: umbrella-burger-jardim-maria-sampaio
+- Nome: Umbrella burger
+- Ramo: Hamburgueria
+- Bairro/cidade: Jardim Maria Sampaio, São Paulo (zona sul)
+- O que vende ou faz: Hambúrgueres com batata frita (foto do Maps, parece imagem ilustrativa); preços não publicados
+- Horário: Parcial: aberto na quarta, fecha às 23:00
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Foto: pão dourado, queijo amarelo e madeira escura (#3B2A20)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: Maps: https://www.google.com/maps/place/Umbrella+burger/data=!4m7!3m6!1s0x94ce5501592a0799:0xbe2c774ceb14206b!8m2!3d-23.643906!4d-46.7878413!16s%2Fg%2F11lfqxrwgz!19sChIJmQcqWQFVzpQRayAU60x3LL4 | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wi6vbbInG74a0Iyq69nhmpiuunNzVIOo-JLdX2eIq3MtKgov3ioXAqohKAnkqJsLEjkIho83EWSzOILHa3-SSISAsqMjgeZzeM7-tCgWt5QVcO2YmlQfAqt4ZBPksb09XLKFP0=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Av. Augusto Barbosa Tavares, 821 - Jardim Maria Sampaio, São Paulo - SP, 05790-140. Instagram não encontrado (os resultados "Umbrella Burger" são de uma rede do Canadá, NÃO usar). iFood não conferido.
+
+## id: marmitaria-da-luh-parque-esmeralda
+- Nome: Marmitaria da Luh
+- Ramo: Marmitaria
+- Bairro/cidade: Parque Esmeralda, São Paulo (zona sul)
+- O que vende ou faz: Marmitas de almoço/jantar com delivery; kits de marmitinhas congeladas (linhas Dia a Dia, Fitness, Low Carb e Vegetariana); Marmitex Fitness; pratos vistos: arroz com cenoura e frango ao molho, purê com frango desfiado; preços não publicados
+- Horário: Parcial: quarta 10:00–23:00
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Amarelo (#FFE500), preto e laranja (#F7A600) nas artes
+- Logo/personagem/mascote: Círculo amarelo com ilustração de mulher negra de turbante colorido (vermelho, verde e amarelo) e o nome "Marmitaria da Lú" em marrom cursivo
+- Frases e palavras da loja: "Refeições, Kits, Marmitinhas Congeladas"; "Marmitinhas congeladas com gostinho caseiro"; "Praticidade no freezer, sabor de comida feita em casa"; "Encomende já os seus kits!"; "Marmitex Fitness"
+- Estilo da loja: Comida caseira de delivery, artes em amarelo/preto, fotos reais das marmitas
+- Links de fotos: Maps: https://www.google.com/maps/place/Marmitaria+da+Luh/data=!4m7!3m6!1s0x94ce55592acb273d:0x2678d71443a7b5b0!8m2!3d-23.6212559!4d-46.7606491!16s%2Fg%2F11s98n82pp!19sChIJPSfLKllVzpQRsLWnQxTXeCY | Instagram: https://www.instagram.com/marmitariada_luh/
+- Destaques: "A comida melhor do que a da minha vó"; "bem caseira, ótimo atendimento"; "funcionários super simpáticos"; "os melhores da região" (avaliações do Google via Restaurant Guru)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Padre José Antônio Romano, 155 - Parque Esmeralda, São Paulo - SP, 05784-120. Pedidos só pelo WhatsApp (link da bio vai pro WhatsApp); sem cardápio digital visto. Instagram confirmado pelo telefone, 1,1 mil seguidores.
+
+## id: coxinhas-da-val-parque-esmeralda
+- Nome: COXINHAS DA VAL
+- Ramo: Lanchonete / salgados
+- Bairro/cidade: Parque Esmeralda, São Paulo (zona sul)
+- O que vende ou faz: Coxinhas e salgados, com entrega e retirada; preços não publicados
+- Horário: Parcial: quarta 11:00–19:00
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (sem foto no Maps)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: Maps: https://www.google.com/maps/place/COXINHAS+DA+VAL/data=!4m7!3m6!1s0x94ce55ceade07e53:0x4478a439a3438718!8m2!3d-23.6216403!4d-46.7613577!16s%2Fg%2F11jc9wypdb!19sChIJU37grc5VzpQRGIdDozmkeEQ | Restaurant Guru: https://restaurantguru.com.br/COXINHAS-DA-VAL-Sao-Paulo
+- Destaques: "Melhor coxinha do mundo! E ótimo atendimento"; "Os melhores salgados da região"; "qualidade e preço justo, tudo feito com muito capricho e sabor" (avaliações do Google via Restaurant Guru)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Prof. Joaquim Onofre de Araújo, 89 - Parque Esmeralda, São Paulo - SP, 05784-140. Sem foto e sem Instagram encontrados. Aceita cartão.
+
+## id: point-da-kah-jardim-umarizal
+- Nome: Point da Kah
+- Ramo: Hamburgueria
+- Bairro/cidade: Jardim Umarizal, São Paulo (zona sul)
+- O que vende ou faz: Hambúrgueres/lanches; cardápio e preços não encontrados
+- Horário: Parcial: quarta 15:30–03:00
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (sem foto no Maps)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: Maps: https://www.google.com/maps/place/Point+da+Kah/data=!4m7!3m6!1s0x94ce575d8f04d98d:0x8a907d5d3834466a!8m2!3d-23.6253019!4d-46.751608!16s%2Fg%2F11v0__dqwg!19sChIJjdkEj11XzpQRakY0OF19kIo
+- Destaques: não encontrado
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Cauaburi, 20 - Jardim Umarizal, São Paulo - SP, 05756-260. Sem foto, sem avaliações em texto e sem Instagram. O Restaurant Guru mostra outro endereço (R. Augusto Franco, 473) e horário 12–18: conferir se é o mesmo lugar.
+
+## id: pinscher-food-jardim-maria-sampaio
+- Nome: Pinscher Food
+- Ramo: Lanches delivery
+- Bairro/cidade: Jardim Maria Sampaio, São Paulo (zona sul)
+- O que vende ou faz: Lanches/hambúrgueres para entrega (logo com hambúrguer); cardápio e preços não encontrados
+- Horário: Parcial: fechado na quarta
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Preto (#1A1A1A), caramelo/laranja (#D9822B), amarelo mostarda (#F2B134), verde alface e branco
+- Logo/personagem/mascote: Cabeça de cachorro pinscher (preto e caramelo) mordendo um hambúrguer, ilustração flat
+- Frases e palavras da loja: "Pinscher Food"
+- Estilo da loja: Marca de delivery com mascote divertido
+- Links de fotos: Maps: https://www.google.com/maps/place/Pinscher+Food/data=!4m7!3m6!1s0x94ce53cc805a16c3:0x2d08560a9edfcdef!8m2!3d-23.6406765!4d-46.7853479!16s%2Fg%2F11n3lrzlbp!19sChIJwxZagMxTzpQR783fngpWCC0 | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Win4AVU95RiKK11Wxxof1-lQzJzttzqeu_u5VY_rUV_2lqYcv0FWzqh2Zu_CJAsU9YIGAEL2M2FGJ0xPA9nsaO5SHjtT8XHOrF9w_Qm-fnJz0JBntZmaIvW-rPTIl3Y5uLhBmfA7unGE2k=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Dr. Antônio Barbosa da Cunha - Jardim Maria Sampaio, São Paulo - SP, 05790-210. Endereço sem número no Maps. Instagram não encontrado. iFood não conferido.
+
+## id: boteco-campo-limpo-bar-e-restaurante-campo-limpo
+- Nome: Boteco Campo Limpo Bar e Restaurante
+- Ramo: Bar e restaurante (boteco)
+- Bairro/cidade: Campo Limpo, São Paulo (zona sul)
+- O que vende ou faz: Almoço com buffet self-service de saladas e pratos quentes; grande variedade de porções (pastéis com molho verde, carne acebolada); drinks (caipirinha, sangria de frutas vermelhas); cerveja 600 ml a partir de R$ 10,00; música ao vivo
+- Horário: Parcial: quarta 07:00–23:50
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Vermelho (#C8102E), branco e creme (#F3E3C3) no logo; ambiente com parede de tijolinho branco e luzes coloridas à noite
+- Logo/personagem/mascote: Senhor sorridente de chapéu de palha dentro de moldura oval vermelha com espigas, faixa vermelha escrito "BOTECO Seu COSME"
+- Frases e palavras da loja: "O mais novo restaurante da Estrada do Campo Limpo"; "Cerveja 600ml a partir de R$10,00"; "Servimos almoço e temos grande variedade de porções"; "Drinks refrescantes, cerveja gelada, comida boa, música ao vivo"; "#novadireção"
+- Estilo da loja: Boteco popular: buffet no almoço, música ao vivo e drinks à noite
+- Links de fotos: Maps: https://www.google.com/maps/place/Boteco+Campo+Limpo+Bar+e+Restaurante/data=!4m7!3m6!1s0x94ce557dae755c3b:0x7343fb4745fe31e3!8m2!3d-23.6241102!4d-46.7645022!16s%2Fg%2F11zyzz11k0!19sChIJO1x1rn1VzpQR4zH-RUf7Q3M | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WhQTmo8ieX5cBxJNXy8gBJPBL_5XpnYjWV6olaB9XWy9p5DOSq_5DEK_WNRKHA0g-a1OVHIwwg4HorKtLvbgV26MLTLzpsD_2NdYMTL3ODSWgKkS9fdgvpSFAzfw78dJPAMHP7erdHpI3-A=w1200-h1200-k-no | Instagram: https://www.instagram.com/boteco_seucosme/ | Instagram 2: https://www.instagram.com/botecoseucosme1/
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Estr. do Campo Limpo, 4609 - Campo Limpo, São Paulo - SP, 05787-000. No Instagram a casa se chama "Boteco seu Cosme" (3,1 mil seguidores; o perfil @botecoseucosme1 tem o mesmo endereço). Maps: empresa de empreendedoras e que acolhe a comunidade LGBTQ+. Sem cardápio digital visto.
+
+## id: cheiro-de-alecrim-gastronomia-jardim-umuarama
+- Nome: Cheiro de Alecrim Gastronomia
+- Ramo: Restaurante (comida caseira)
+- Bairro/cidade: Jardim Umuarama, São Paulo (zona sul)
+- O que vende ou faz: Refeições caseiras; pratos e preços não encontrados
+- Horário: Parcial: quarta 09:00–17:00
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (sem foto no Maps)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: Maps: https://www.google.com/maps/place/Cheiro+de+Alecrim+Gastronomia/data=!4m7!3m6!1s0x94ce53d20d90bc73:0xc371096dd9be894!8m2!3d-23.6452783!4d-46.7707435!16s%2Fg%2F11qt43jw0p!19sChIJc7yQDdJTzpQRlOib3ZYQNww | Restaurant Guru: https://restaurantguru.com.br/Cheiro-de-Alecrim-Gastronomia-Sao-Paulo
+- Destaques: "A comidinha sempre saborosa!!!! O atendimento muito bom"; "A melhor chef de todas, uma equipe maravilhosa" (avaliações do Google via Restaurant Guru)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Odemis, 260 - Jardim Umuarama, São Paulo - SP, 05783-180. Sem foto e sem Instagram encontrados. Aceita cartão.
+
+## id: cantina-dos-amigos-comida-caseira-parque-reboucas
+- Nome: Cantina dos Amigos (Comida Caseira)
+- Ramo: Restaurante (comida caseira)
+- Bairro/cidade: Parque Rebouças, São Paulo (zona sul)
+- O que vende ou faz: Comida caseira no almoço; foto do Maps é espaguete ao sugo com manjericão (parece ilustrativa); gasto médio R$ 1–20 por pessoa (avaliação)
+- Horário: Parcial: quarta 11:00–15:00
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Foto: vermelho tomate (#D2452B), amarelo massa e verde manjericão
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: "Comida Caseira"
+- Estilo da loja: não encontrado
+- Links de fotos: Maps: https://www.google.com/maps/place/Cantina+dos+Amigos+%28Comida+Caseira%29/data=!4m7!3m6!1s0x94ce532d05d4e67d:0x1295b694907a7ef6!8m2!3d-23.6297885!4d-46.7500394!16s%2Fg%2F11vlt0jgn9!19sChIJfebUBS1TzpQR9n56kJS2lRI | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WgqjdYjPQplVZtYdZU2bdMe5Q3O6HNhqbenCBL35W012fUA5BQ63_3or_g7EXPWKR-64swxfIUNEshy_b7E0ZLYzVsfvN3IenkzUafkv_sp6hN7UeLKEDCWC-y9ZtsSsWsERi_T=w1200-h1200-k-no | Restaurant Guru: https://restaurantguru.com.br/Cantina-dos-Amigos-Comida-Caseira-Sao-Paulo
+- Destaques: "Muito bom" (avaliação do Google via Restaurant Guru)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Carlos Magalhães, 341-337 - Parque Reboucas, São Paulo - SP, 05735-030. Fica dentro do Condomínio Residencial Real (Maps). Instagram não encontrado: @cantinhodosamigosrestaurante é de São Luiz do Paraitinga, NÃO usar.
+
+## id: cantina-da-fran-jardim-olinda
+- Nome: Cantina da Fran
+- Ramo: Restaurante brasileiro (comida caseira)
+- Bairro/cidade: Jardim Olinda, São Paulo (zona sul)
+- O que vende ou faz: Comida caseira, feijoada (muito elogiada), delivery; gasto médio R$ 20–40 por pessoa; preços não publicados
+- Horário: Parcial: quarta 07:00–16:00 (Restaurant Guru); Maps: abre quinta às 07:00
+- Nota no Google: 4,9 (número de avaliações não aparece)
+- Cores dominantes: Rosa pink (#E8358A) no logo; mural de asas coloridas (rosa, azul, verde, amarelo) com borboleta laranja
+- Logo/personagem/mascote: Logo "Cantina da Fran" em rosa pink com letras brancas; parede instagramável com asas grafitadas
+- Frases e palavras da loja: "Vem pra cá!"; "Cardápio"
+- Estilo da loja: Restaurante caseiro acolhedor, colorido, com parede de asas pra foto
+- Links de fotos: Maps: https://www.google.com/maps/place/Cantina+da+Fran/data=!4m7!3m6!1s0x94ce53ba32c239df:0xecdd4b701f761d74!8m2!3d-23.6317257!4d-46.7579031!16s%2Fg%2F11fmb4v44s!19sChIJ3znCMrpTzpQRdB12H3BL3ew | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WgSLg1J6Z7yKNcLwGoz9uPmM14rjEspey4lk-3ZsKjOxWUQ3hoxEmw2pmjPH3eOLfTdtv21oh4PRK3R08tv4-7Z4D_7SfcnmzmItsvV2lQ4gQHxwRn-7eM6BsQx5pQxbfnpCfZEh_Ah9X9z=w1200-h1200-k-no | Restaurant Guru: https://restaurantguru.com.br/Cantina-da-Fran-Sao-Paulo
+- Destaques: "A feijoada é a melhor da região"; "comida super saborosa, ambiente agradável para levar a família e os amigos"; "delivery super rápido"; "tempero tipo caseiro"; "qualidade e bom atendimento" (Restaurant Guru, ~51 avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Campos Elísios, 2a - Jardim Olinda, São Paulo - SP, 05765-160. JÁ TEM pedido online no Takeat (pedido.takeat.app/cantinadafran), apareceu um cardápio Datacaixa (link fora do ar), pede pelo Keeta e o Maps mostra "Pedir on-line": provavelmente má escolha. Empresa de empreendedoras e que acolhe a comunidade LGBTQ+. Aceita reserva, tem área externa e wi-fi.
+
+## id: bistro-da-ju-jardim-macedonia
+- Nome: Bistrô da Jú
+- Ramo: Restaurante
+- Bairro/cidade: Jardim Macedônia, São Paulo (zona sul)
+- O que vende ou faz: Restaurante/bistrô; pratos e preços não encontrados
+- Horário: Parcial: quarta 11:00–19:00
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Fachada laranja (#F08A24) com letreiro azul-turquesa (#2BB7C9) e letras escuras
+- Logo/personagem/mascote: Letreiro turquesa com o nome "Bistro da Ju"; mascote não encontrado
+- Frases e palavras da loja: "Bistro da Ju"
+- Estilo da loja: Pequeno restaurante de esquina, mesinhas na entrada, porta de aço
+- Links de fotos: Maps: https://www.google.com/maps/place/Bistr%C3%B4+da+J%C3%BA/data=!4m7!3m6!1s0x94ce530120366ffd:0x8f33eeea843b926f!8m2!3d-23.6529623!4d-46.7912306!16s%2Fg%2F11nv0w26q4!19sChIJ_W82IAFTzpQRb5I7hOruM48 | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8Wjs_oePM8M_n8RiEp_UFAvsKITqmsFHXSaIfWpxbqIl5WMu6Of7LjI4L1HgunutUsPCGHIqex_ulgOlqEfaKJEGmBa8P-X5MjIFFpXqluJ99UUSnfL5vmtpWGSeLgkiNTfMxJsty9XwiE9R=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. José Botelho Carvalho, 109 - Jardim Macedonia, São Paulo - SP, 05894-340. Instagram não encontrado. A foto da fachada mostra contatos pintados na parede (não copiar).
+
+## id: sabores-da-sandra-jardim-macedonia
+- Nome: Sabores da Sandra
+- Ramo: Restaurante brasileiro (comida caseira)
+- Bairro/cidade: Jardim Macedônia, São Paulo (zona sul)
+- O que vende ou faz: Comida caseira com entrega e retirada; foto: arroz, carne ao molho, ovo, cebolinha e bolinho; gasto médio R$ 20–40 por pessoa; preços não publicados
+- Horário: Parcial: quarta 11:30–15:00 (Restaurant Guru); Maps: abre quinta às 11:30
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Foto: toalha vermelha (#D7262E) com bolinhas brancas e prato branco
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Comida caseira de almoço, simples e farta
+- Links de fotos: Maps: https://www.google.com/maps/place/Sabores+da+Sandra/data=!4m7!3m6!1s0x94ce5d32a42cc3d3:0xb6af28883a0f685!8m2!3d-23.6538679!4d-46.7886885!16s%2Fg%2F11w7c_xkk1!19sChIJ08MspDJdzpQRhfagg4jyags | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WhWPjkObDU6CAlwJODNCFQk6Ka7x5zisQ39Xtf2lhix37i1xcOA4lJ33X9v3m3gZQ4Gv-zA_M7iwIwGLJL5MgfmUsHJCjglWY32HvzqEeXjjMnix4gJKOkyA797mINH9XtVwqWZ9Q=w1200-h1200-k-no | Restaurant Guru: https://restaurantguru.com.br/Sabores-da-Sandra-Sao-Paulo
+- Destaques: "Comida maravilhosa, caseira", muito caprichosa; "tempero muito bom, atendimento excelente"; "ambiente agradável, ótimo atendimento" (avaliações do Google via Restaurant Guru)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua Severino Cardoso, N° 126 - Jardim Macedonia, São Paulo - SP, 05894-430. Tem link de WhatsApp no Maps. Instagram não encontrado. Aceita cartão.
+
+## id: sabor-caseiro-quentinha-jardim-maria-sampaio
+- Nome: Sabor caseiro quentinha.
+- Ramo: Marmitaria / quentinhas
+- Bairro/cidade: Jardim Maria Sampaio, São Paulo (zona sul)
+- O que vende ou faz: Marmitex/quentinhas caseiras; feijoada elogiada; foto: carne com osso (tipo rabada) ao molho com arroz; preços não publicados
+- Horário: Parcial: quarta 11:00–17:00
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Foto: prato branco sobre toalha azul e branca estilo azulejo português (#2F5DA8)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Comida caseira de delivery
+- Links de fotos: Maps: https://www.google.com/maps/place/Sabor+caseiro+quentinha./data=!4m7!3m6!1s0x94ce53f6e417e8a3:0x13057fa075fb4a7b!8m2!3d-23.6393403!4d-46.7827915!16s%2Fg%2F11ssrcdnv3!19sChIJo-gX5PZTzpQRe0r7daB_BRM | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WjcRyGtCJDshIh7rTOf-gotWKcgN6USOxlbi4BzawDqYJgLrJF-IIcqoGE62Evs1JrwyVvofdo0peTcezuMt9cCMcUxJn_GpIAzAOFsqxNzkugsW4LZy-l8-2VkwF7nXwP4yIFF0g=w1200-h1200-k-no | Restaurant Guru: https://restaurantguru.com.br/Sabor-caseiro-quentinha-Sao-Paulo
+- Destaques: "Comida maravilhosa, atendimento ótimo"; "o marmitex veio bem caprichado"; "feijoada top demais" (avaliações do Google via Restaurant Guru)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Henrique Moreira, 114 - Jardim Maria Sampaio, São Paulo - SP, 05790-300. Instagram não encontrado: @quentina_sabor_caseiro é de outro estado (DDD 22), NÃO usar.
+
+## id: barbearia-benjamin-vila-nova-das-belezas-vila-prel
+- Nome: Barbearia Benjamin
+- Ramo: Barbearia
+- Bairro/cidade: Vila Nova das Belezas (Vila Prel), São Paulo (zona sul); 2ª unidade no Capão Redondo
+- O que vende ou faz: Corte social/degradê/navalhado R$ 45 (ter–qui) / R$ 50 (sex–sáb); barbaterapia R$ 40 / R$ 45; hidratação a partir de R$ 35; sobrancelha R$ 15; platinado a partir de R$ 120; corte + barba R$ 75 / R$ 85; pacotes mensais (4 cortes + 4 barbaterapias R$ 270 / R$ 306); infantil (site próprio)
+- Horário: Terça a sexta 10h–20h, sábado 8h–18h (Instagram)
+- Nota no Google: 4,7 (número de avaliações não aparece)
+- Cores dominantes: Branco, azul-marinho (#1F2A5A) e dourado/caramelo (#B8862B); interior com jardim vertical verde, tijolinho e cadeiras bordô (#7A1F2B); poste de barbeiro vermelho/azul/branco
+- Logo/personagem/mascote: Círculo branco com "Barbearia" em azul-marinho cursivo e "Benjamin" em dourado, com bigode e poste de barbeiro
+- Frases e palavras da loja: "Inovamos o conceito de barbearia"; "Mais que um corte. É atitude."; "Corte na régua, barba desenhada e atendimento de respeito"; "Sem fila, sem espera"
+- Estilo da loja: Barbearia moderna e caprichada, ambiente com plantas e madeira, equipe de uniforme verde-oliva
+- Links de fotos: Maps: https://www.google.com/maps/place/Barbearia+Benjamin/data=!4m7!3m6!1s0x94ce532f8f05a73d:0x93d7e75c67a49883!8m2!3d-23.6455834!4d-46.7540364!16s%2Fg%2F11f68fwtd0!19sChIJPacFjy9TzpQRg5ikZ1zn15M | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WhN4Vb4_HK5pElodeQ_VeX4pO5gXNZjUte7JSE8aYaaWKPBVtS5-Khzc9ZRfK7bUWIVxA1vNBD5zRPgJxJmeRKytf88esE6pFhEcKfnImNJZrNcA6UxIeVAA6sXm9gQ3Nt3ti22962tMpg=w1200-h1200-k-no | Instagram: https://www.instagram.com/barbeariabenjamin/ | site: https://www.barbeariabenjamin.com.br/
+- Destaques: não encontrado (Maps sem login não mostra avaliações; o site cita 8+ anos e 20 mil+ cortes)
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Praia de Carreiros, 224 - Vila Nova das Belezas, São Paulo - SP, 05777-130. JÁ TEM site próprio (barbeariabenjamin.com.br) com preços e agendamento pelo app Avec e WhatsApp: provavelmente má escolha. 9,5 mil seguidores, duas unidades.
+
+## id: barbearia-vn-cort-s-jardim-olinda-campo-limpo
+- Nome: BARBEARIA VN CORT'S
+- Ramo: Barbearia
+- Bairro/cidade: Jardim Olinda (Campo Limpo), São Paulo (zona sul)
+- O que vende ou faz: Corte, barba e acabamento (Fresha lista "aparar a barba", lista automática não confirmada); preços não encontrados
+- Horário: Seg fechado; ter a sáb 10:00–20:00; dom 10:00–14:00 (Fresha, dados públicos do Google; Maps confirma quarta 10–20)
+- Nota no Google: 4,7 (número de avaliações não aparece)
+- Cores dominantes: Marrom-escuro (#3B2A1E) e bege (#E8D3A8) no logo, com listras de barbeiro vermelho (#C62828), azul-marinho (#1F2A5A) e branco
+- Logo/personagem/mascote: Losango com "V" em cima e "N" embaixo, tesoura e navalha cruzadas no meio, sobre faixa de listras diagonais de barbeiro
+- Frases e palavras da loja: "BARBEARIA VN CORT'S"
+- Estilo da loja: Barbearia de bairro com quadros e luminárias na parede
+- Links de fotos: Maps: https://www.google.com/maps/place/BARBEARIA+VN+CORT%27S/data=!4m7!3m6!1s0x94ce53a24c9b0465:0x3500bbc15c612e49!8m2!3d-23.6297933!4d-46.7550821!16s%2Fg%2F11jl49tfp3!19sChIJZQSbTKJTzpQRSS5hXMG7ADU | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WhwndkWKuzXSEzWvynyLlrOBOL88uR2_DThUiV0mPNlg6VsxAifnESvPiNHw-i-tKRhLMZhUD5E5rnchzjTfX-p1e_2QQMHiALuzzHWHYcZNISaQvSBwCoDyjVawaA_Mb68Xg=w1200-h1200-k-no | Fresha: https://www.fresha.com/pt/lvp/barbearia-vn-corts-rua-campos-elisios-Kz23JE
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: Campo limpo Zona sul - R. Campos Elísios, N°70 - Jardim Olinda, São Paulo - SP, 05765-160. Instagram não encontrado. Sem agendamento online visto.
+
+## id: jc-pizza-delivery-jardim-olinda-campo-limpo
+- Nome: JC PIZZA DELIVERY
+- Ramo: Pizzaria delivery
+- Bairro/cidade: Jardim Olinda (Campo Limpo), São Paulo (zona sul)
+- O que vende ou faz: Pizzas e beirute (citados em avaliação), opção de escolher três ingredientes; delivery; gasto médio R$ 20–40 por pessoa; preços não publicados
+- Horário: Parcial: quarta 19:00–00:00
+- Nota no Google: 4,8 (número de avaliações não aparece)
+- Cores dominantes: Vermelho (#C8102E), preto (#111111) e amarelo/laranja das pizzas; fachada com letreiro preto e parede cinza listrada
+- Logo/personagem/mascote: Mascote forno de pizza com chapéu de chef (preto e branco) e "PIZZA DELIVERY Nº286A"
+- Frases e palavras da loja: "Hoje tem pizza"; "Nosso trabalho feito com muito amor e carinho"; "Nós da JC Pizza agradecemos pela preferência e confiança"; "Seja bem-vindo"
+- Estilo da loja: Pizzaria delivery de bairro, artes vermelhas e pretas com fotos de pizza
+- Links de fotos: Maps: https://www.google.com/maps/place/JC+PIZZA+DELIVERY/data=!4m7!3m6!1s0x94ce5555d5c424eb:0xac50590294c52de2!8m2!3d-23.6288385!4d-46.7587609!16s%2Fg%2F11sw_9_ynz!19sChIJ6yTE1VVVzpQR4i3FlAJZUKw | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WixB11ymSqaveCJ37M4Pq3Kk7GNWg4WR16YI67bXApV7twYnMrQi6mIIfgUZdXl-rh6KjGjNLQRUSwYxkILwzNCWrkuFtmijp9ySBILvqhV2qe9gzSc2Au0yKivUs95aYdj2fA=w1200-h1200-k-no | Instagram: https://www.instagram.com/jc_pizza_/
+- Destaques: "Beirute e pizzas deliciosos, ingredientes de qualidade, preço justo e cheio de sabor, atendimento muito bom"; "Excelente produto de qualidade" (avaliações do Google via Restaurant Guru)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Cintra Pimentel, 284 - Jardim Olinda, São Paulo - SP, 05765-220. ATENÇÃO: a foto de perfil do Instagram diz "AVISO IMPORTANTE: ESTAREMOS FECHADO POR TEMPO INDETERMINADO", então pode estar fechada (o Maps ainda mostra horário). Conferir antes de enviar. Endereço no Instagram: Rua Cintra Pimentel, 286 A.
+
+## id: timo-cucina-reboucas-pinheiros
+- Nome: Timo Cucina Rebouças
+- Ramo: Restaurante italiano
+- Bairro/cidade: Pinheiros, São Paulo (fora da zona sul)
+- O que vende ou faz: Culinária italiana contemporânea: à la carte, buffet e caffè; massas frescas; preços não publicados
+- Horário: Parcial: quarta 11:30–15:30 e 19:00–23:00
+- Nota no Google: 4,8 (número de avaliações não aparece)
+- Cores dominantes: Vermelho (#B0172A), creme/bege (#F2E8D5) e madeira; fachada de vidro com letreiro vermelho
+- Logo/personagem/mascote: Círculo creme com "TIMO" e "CUCINA" em letra serifada escura
+- Frases e palavras da loja: "Culinária Italiana Contemporânea"; "À la carte • Buffet • Caffè"; "Massas frescas"; "Juntos à mesa"; "Clique e faça sua reserva"
+- Estilo da loja: Restaurante sofisticado e moderno, fachada envidraçada, fotos de pratos bem produzidas
+- Links de fotos: Maps: https://www.google.com/maps/place/Timo+Cucina+Rebou%C3%A7as/data=!4m7!3m6!1s0x94ce57643a86a4f9:0xb4bf6137825ac6b0!8m2!3d-23.5674098!4d-46.6843153!16s%2Fg%2F11nvgwzfqx!19sChIJ-aSGOmRXzpQRsMZagjdhv7Q | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WgCJqRf8OjDdAh1HEdxbKz_hOAWBXFKoRMbXDbEGxwmFA-z0eB7d7EvybO35ZHyhES1C2_P2rsGB7CKSYuJOKSl-N_Na1Lk9rmBu6CyxRrPVIAOp0pvv5fd8s_q3_qXoIesuI6LPh7_k7Y=w1200-h1200-k-no | Instagram: https://www.instagram.com/timocucina/
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Av. Rebouças, 2516 - Pinheiros, São Paulo - SP, 05402-300. Rede com 3 unidades (Rebouças, JK e Barão de Piracicaba), 14 mil seguidores e já tem reserva online: fora da região e provavelmente má escolha.
+
+## id: espaco-qualibela-vila-prel
+- Nome: Espaço QualiBela
+- Ramo: Salão de beleza, estética e spa
+- Bairro/cidade: Vila Prel, São Paulo (zona sul)
+- O que vende ou faz: Cabelos (cachos, loiros/mechas, noivas), unhas, embelezamento do olhar, estética, depilação; preços não encontrados
+- Horário: Seg fechado; ter a sáb 08:00–19:00; dom fechado (Fresha, dados públicos do Google; Maps confirma quarta 08–19)
+- Nota no Google: 4,9 (número de avaliações não aparece)
+- Cores dominantes: Bordô/vinho (#6B2335) na fachada, lilás/rosa (#C77DBA) nas asas, branco; Instagram com fundo preto
+- Logo/personagem/mascote: Par de asas lilás/rosa abertas acima do nome "QualiBela" em branco serifado
+- Frases e palavras da loja: "Atendimento personalizado"; "Salão de Beleza - Estética - Spa"; "Espaço de beleza, saúde e bem estar"; "Cabelos | Unhas | Embelezamento do olhar | Estética"
+- Estilo da loja: Salão feminino elegante, fotos de antes/depois de cabelo (loiros e cachos)
+- Links de fotos: Maps: https://www.google.com/maps/place/Espa%C3%A7o+QualiBela/data=!4m7!3m6!1s0x94ce51fca2a34ffd:0x5b6793c33d2f4861!8m2!3d-23.6491992!4d-46.7511465!16s%2Fg%2F11k0w4lfsy!19sChIJ_U-jovxRzpQRYUgvPcOTZ1s | foto Maps: https://lh3.googleusercontent.com/grass-cs/AL4_8WjVIIQxY52zcVnunPQ-pdMfY7t6_cHW3us2BEQJuD5kS0Kmc60kjCQKYUCH4e69-GSR4m7ehdLg5HDgXsiGQ0cgC60hbpF1tTuGKiUwkwQJ7s-vuCOVcY4rNwSBWCrCXjVxaCeozg=w1200-h1200-k-no | Instagram: https://www.instagram.com/espacoqualibela/ | Facebook: https://www.facebook.com/espacoqualibela/
+- Destaques: não encontrado (Maps sem login não mostra avaliações; destaques do Instagram: Cachos, Unhas, Hair, Loiros, Noivas, Depilação)
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: Estr. de Itapecerica, 1852 - Vila Prel, São Paulo - SP, 05835-004. Agendamento pelo WhatsApp (link na bio); tinha um site Google negocio.site (provavelmente desativado). Empresa de empreendedoras e que acolhe a comunidade LGBTQ+. 1,7 mil seguidores.
