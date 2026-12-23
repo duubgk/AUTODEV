@@ -2628,3 +2628,371 @@ Quando o site estiver no ar, o Duet escreve o id e o link no prontos.md (ou ERRO
 - Destaques: Textos das avaliações não aparecem no Maps sem login
 - Seções: início, cardápio, sobre, avaliações, localização, contato
 - Observações: A primeira mensagem pro cliente promete: um exemplo de cardápio online com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Francisco Antônio da Luz, 307 - Jardim Macedonia, São Paulo - SP, 05894-310. Sem horário no Google, sem Instagram e sem delivery encontrados.
+
+## id: mori-s-burgers-jardim-mitsutani
+- Nome: Mori´s Burgers
+- Ramo: Hamburgueria (delivery e retirada)
+- Bairro/cidade: Jardim Mitsutani, São Paulo - SP
+- O que vende ou faz: Burgers em pão brioche e combos com batata crinkle e refri: Burger Costela Mori´s R$ 49,90; Pickle Smash R$ 29,90; Combo Cheesburguer R$ 39,90; Combo Bacon Mori´s R$ 55,90; Combo Salada Clássico R$ 43,90; Combo Chicken Empanado R$ 44,90; Combo Choripan R$ 45,90; Combo Smash Duo R$ 41,90; Combo Smash Bacon Boss R$ 47,99; Combo Burger Imperial R$ 59,90; Duo´s Kids R$ 35,90 (preços do cardápio online deles)
+- Horário: Instagram: seg a sex 11:00 às 00:00; sex e sáb 00:00 às 04:00; dom 18:00 às 00:00 (Google hoje, quarta: 11:00 a 00:00)
+- Nota no Google: não encontrado (sem nota visível no Google Maps)
+- Cores dominantes: Verde-escuro do logo (#0B3B2A), branco, detalhe rosa (#E8919B); fotos com azulejo preto tipo metrô
+- Logo/personagem/mascote: Círculo verde-escuro com 'MORI'S' em branco, 'BURGERS' embaixo e sublinhado rosa
+- Frases e palavras da loja: "Peça o seu"; "Jardim Mitsutani - São Paulo"; "NOVIDADE"
+- Estilo da loja: Hamburgueria artesanal moderna, vídeos de burger sendo montado, pão brioche brilhante, fundo de azulejo preto
+- Links de fotos: https://www.google.com/maps/place/Mori%C2%B4s+Burgers ; https://www.instagram.com/morisburgers/ ; https://app.cardapioweb.com/moris_burgers
+- Destaques: não encontrado (Maps sem login não mostra avaliações; sem nota visível)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Giovanni da Milano, 327 - Jardim Mitsutani, São Paulo - SP, 05791-090. Instagram @morisburgers (~700 seguidores). ATENÇÃO: já tem cardápio digital com carrinho no CardápioWeb (app.cardapioweb.com/moris_burgers) e pedido online pelo Google via Keeta; o pitch de cardápio com carrinho perde força. Maps sem foto.
+
+## id: joao-fashion-hair-parque-esmeralda
+- Nome: João Fashion Hair
+- Ramo: Salão de beleza unissex (cabelo e química)
+- Bairro/cidade: Parque Esmeralda, São Paulo - SP
+- O que vende ou faz: Cortes masculino e feminino, química em geral, soltura de cachos com realce, mechas/loiro iluminado, alisamento/lisoterapia; trabalha com a linha Sarah K Professional Hair ("Aqui tem SK"); preços não publicados
+- Horário: Parcial: quarta 09:00 a 20:00 (Google); demais dias não encontrado
+- Nota no Google: não encontrado (sem nota visível no Google Maps)
+- Cores dominantes: Preto dos banners (#111111), dourado/loiro (#C9A063), madeira avermelhada (#8B3A1E) no interior, fachada cinza-concreto; letreiro de LED vermelho
+- Logo/personagem/mascote: Banners pretos com 'Fashian Hair' em letra cursiva branca; selo redondo preto 'Aqui tem SK'
+- Frases e palavras da loja: "Masculino & Feminino"; "Química em geral"; "Soltura de Cachos com Realce"; "Aqui tem SK"; letreiro LED "QUÍMICAS"
+- Estilo da loja: Salão de rua pequeno, porta de vidro, banners grandes de modelos com cabelo loiro e cacheado, vasos de palmeira na entrada
+- Links de fotos: https://www.google.com/maps/place/Jo%C3%A3o+Fashion+Hair ; https://lh3.googleusercontent.com/grass-cs/AL4_8WiPEHPIz-uAWSZHG5ih4sguroxXDQPGKKDmCmqqaZfcq3brHszg8sGzkQAaXwpsArMqrygB_Nja3axbp3tgfHVjC6i2vYMn8UOuQLwT7VgiAq6A9KRCSOve8qUXXvKAUbfggpTncUsQtjHr=w1200-h1200-k-no ; https://www.instagram.com/joaofashionhair/
+- Destaques: não encontrado (sem nota visível; Instagram mostra cursos e antes/depois de cachos)
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Prof. Joaquim Onofre de Araújo, 48 - Parque Esmeralda, São Paulo - SP, 05784-140. Instagram pessoal do profissional @joaofashionhair (800 seguidores, ~2.500 posts): posts de cortes, cachos, antes/depois e turmas de curso Sarah K. Foto da fachada no Maps é boa para o topo.
+
+## id: espaco-edy-salao-de-beleza-jardim-umarizal
+- Nome: Espaço EDY- Salão de Beleza
+- Ramo: Salão de beleza / unhas
+- Bairro/cidade: Jardim Umarizal, São Paulo - SP
+- O que vende ou faz: Unhas (esmaltação, francesinha, unhas decoradas, alongamento aparente nas fotos do possível Instagram); demais serviços e preços não encontrados
+- Horário: Google mostra 'Atendimento 24 horas' (provável erro de cadastro); horário real não encontrado
+- Nota no Google: não encontrado (sem nota visível no Google Maps)
+- Cores dominantes: não encontrado (sem foto no Maps); possível Instagram usa rosa, lilás e branco
+- Logo/personagem/mascote: não encontrado (possível Instagram tem avatar com esmaltes e a frase 'Qual a sua cor hj?')
+- Frases e palavras da loja: Possível Instagram: "Qual a sua cor hj?"
+- Estilo da loja: não encontrado
+- Links de fotos: https://www.google.com/maps/place/Espa%C3%A7o+EDY-+Sal%C3%A3o+de+Beleza ; https://www.instagram.com/espacoedy/ (não confirmado)
+- Destaques: não encontrado (sem nota e sem avaliações visíveis)
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. Coatinga, 11 - Sl 02 - Jardim Umarizal, São Paulo - SP, 06766-340. Possível Instagram @espacoedy ('espaço Edy unhas', 32 seguidores, fotos de unhas) — não confirmado que é o mesmo endereço. Sala 02 no endereço. Pouca informação: usar visual delicado de salão/unhas.
+
+## id: o-refugio-beauty-jardim-bom-refugio
+- Nome: O refúgio beauty
+- Ramo: Salão de beleza
+- Bairro/cidade: Jardim Bom Refúgio, São Paulo - SP
+- O que vende ou faz: não encontrado
+- Horário: Parcial: quarta 09:30 a 21:00 (Google); demais dias não encontrado
+- Nota no Google: não encontrado (sem nota visível no Google Maps)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: https://www.google.com/maps/place/O+ref%C3%BAgio+beauty
+- Destaques: não encontrado (sem nota e sem avaliações visíveis)
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site, com os serviços, os preços e um botão pra marcar horário pelo WhatsApp. Endereço: R. José Viriato de Castro, 26 - Jardim Bom Refugio, São Paulo - SP, 05788-310. Perfil do Google ainda não reivindicado ('Reivindicar esta empresa'), sem foto, sem site e sem Instagram encontrado (@orefugiobeauty não existe). Muito pouca informação: o Duet terá de usar visual genérico de salão.
+
+## id: jack-pizzas-jardim-mitsutani
+- Nome: Jack Pizzas
+- Ramo: Pizzaria delivery
+- Bairro/cidade: Jardim Mitsutani, São Paulo - SP
+- O que vende ou faz: Pizzas salgadas e doces (calabresa, mussarela, portuguesa, brócolis com bacon, pizza de chocolate com uva e chocolate branco); flyers anunciam "Promoções de Pizzas R$ 24,99"; cardápio completo nos destaques do Instagram (preços atuais não lidos)
+- Horário: Instagram: dom, seg, qua e qui 18h às 00h; sex e sáb 18h às 02h (terça não aparece, provável folga)
+- Nota no Google: não encontrado (sem nota visível no Google Maps)
+- Cores dominantes: Preto (#111111), branco e cinza; flyers com amarelo (#F5C518) e vermelho
+- Logo/personagem/mascote: Círculo preto com borda branca, 'JACK' em letras brancas e 'Pizzas' embaixo, ícone de fatia de pizza no topo
+- Frases e palavras da loja: "Aproveite nossas Promoções de Pizzas R$ 24,99"; "DELIVERY"; "Segunda também é dia de pizza"; "Faça seu pedido via wpp"
+- Estilo da loja: Pizzaria de delivery de bairro, fotos de pizza na caixa, flyers escuros com letras grandes
+- Links de fotos: https://www.google.com/maps/place/Jack+Pizzas ; https://lh3.googleusercontent.com/grass-cs/AL4_8WixErTEomazZiAR2ta57shZgBguYwjox86JvO8WFiHRxf6hF7PYqiMR7c47OamJAX6c0mXRB0_lYm-ItR28qEB7piGYY0pIjEl1OTJlV4NA8Hg9UxgXpqrigcPQX13wRt5FSjk=w1200-h1200-k-no ; https://www.instagram.com/jackpizzas2021/
+- Destaques: não encontrado (sem nota visível)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Abilheira, 500 - Jardim Mitsutani, São Paulo - SP, 05791-020. Instagram @jackpizzas2021 (~400 seguidores), destaques 'cardápio', 'Feedbacks', 'Novidades'. Site no Google é bit.ly que leva ao WhatsApp. Não achei cardápio digital/plataforma.
+
+## id: brisa-e-sabor-jardim-macedonia
+- Nome: Brisa e sabor
+- Ramo: Hamburgueria / lanchonete
+- Bairro/cidade: Jardim Macedônia, São Paulo - SP
+- O que vende ou faz: não encontrado
+- Horário: Google mostra 'Atendimento 24 horas' (provável erro de cadastro); horário real não encontrado
+- Nota no Google: não encontrado (sem nota visível no Google Maps)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: https://www.google.com/maps/place/Brisa+e+sabor
+- Destaques: não encontrado (sem nota e sem avaliações visíveis)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Agostinho de Paiva, 111 - Jardim Macedonia, São Paulo - SP, 05894-230. Perfil do Google não reivindicado, sem foto. Existe um @brisaesabor no Instagram (churrascaria/petiscaria) mas parece de outra cidade — NÃO usar. Pouca informação.
+
+## id: bacana-s-burguer-parque-regina
+- Nome: Bacana´s Burguer
+- Ramo: Hamburgueria
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: não encontrado
+- Horário: Parcial: fechado na quarta (Google); demais dias não encontrado
+- Nota no Google: não encontrado (sem nota visível no Google Maps)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: https://www.google.com/maps/place/Bacana%C2%B4s+Burguer
+- Destaques: não encontrado (sem nota e sem avaliações visíveis)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Rua Professor Leitão da Cunha, 1319 - Parque Regina, São Paulo - SP, 05775-200. Sem foto no Maps e sem Instagram confirmado (@bacanasburguer é de outra cidade, não usar). Pouca informação.
+
+## id: deli-burguer-jardim-inga
+- Nome: Deli_Burguer
+- Ramo: Hamburgueria
+- Bairro/cidade: Jardim Ingá, São Paulo - SP
+- O que vende ou faz: não encontrado
+- Horário: Parcial: quarta 18:00 a 23:30 (Google); demais dias não encontrado
+- Nota no Google: não encontrado (sem nota visível no Google Maps)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: https://www.google.com/maps/place/Deli_Burguer
+- Destaques: não encontrado (sem nota e sem avaliações visíveis)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Constantino de Oliveira Ledo, 635 - Jardim Inga, São Paulo - SP, 05774-280. Sem foto no Maps. O @deli_burguer do Instagram é da Colômbia (preços em pesos), NÃO usar. Pouca informação.
+
+## id: restaurante-alianca-grill-ii-vila-pirajussara
+- Nome: Restaurante Aliança grill II
+- Ramo: Restaurante (almoço)
+- Bairro/cidade: Vila Pirajussara, São Paulo - SP
+- O que vende ou faz: não encontrado
+- Horário: Parcial: quarta 11:30 a 16:00 (Google); demais dias não encontrado
+- Nota no Google: não encontrado (sem nota visível no Google Maps)
+- Cores dominantes: não encontrado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Restaurante de almoço (pelo horário); visual não encontrado
+- Links de fotos: https://www.google.com/maps/place/Restaurante+Alian%C3%A7a+grill+II
+- Destaques: não encontrado (sem nota e sem avaliações visíveis)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Av. Augusto Barbosa Tavares, 540 - Vila Pirajussara, São Paulo - SP, 05790-140. Perfil do Google não reivindicado, sem foto e sem Instagram encontrado. Funciona só no almoço: cardápio do dia/marmitex combina.
+
+## id: pizzaria-restaurante-nonato-jardim-macedonia
+- Nome: Pizzaria Restaurante Nonato
+- Ramo: Pizzaria e restaurante
+- Bairro/cidade: Jardim Macedônia, São Paulo - SP
+- O que vende ou faz: Pizzas e pratos feitos (foto: prato com bisteca, linguiça, torresmo, ovo frito, arroz, couve e feijão tropeiro); preços não encontrados
+- Horário: Parcial: quarta 18:00 a 00:00 (Google); demais dias não encontrado
+- Nota no Google: 3,1 (número de avaliações não aparece)
+- Cores dominantes: Preto (#111111), branco, toalha bege; mascote com tons de vermelho e laranja
+- Logo/personagem/mascote: Mascote de cozinheiro (chef de chapéu branco) com a palavra 'NONATO' embaixo, num porta-guardanapo preto
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Restaurante caseiro de bairro, comida brasileira farta, mesa com jogo americano preto
+- Links de fotos: https://www.google.com/maps/place/Pizzaria+Restaurante+Nonato ; https://lh3.googleusercontent.com/grass-cs/AL4_8Whx0vkRW0T363d-QPv0MaiuUemn1R0LwOcQZXdAdRPLB1CCju_krorxr68YKvWGNKXBMR6bT_kNk3k5DQ7RyMB4viwy3pgP6LzWnMCBZr75BdsSPl7QS5i0QTB2UZkt6CNmWGk=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Soriano de Albuquerque, 205 - Jardim Macedonia, São Paulo - SP, 05894-440. Faz pedido online pelo Google via Keeta. ATENÇÃO: o Instagram @pizzarianonato (2 mil seguidores, usa Anota AI) é de outra Pizzaria Nonato na zona norte (Vila Portuguesa) — NÃO usar.
+
+## id: lemes-burger-jardim-germania
+- Nome: Lemes Burger
+- Ramo: Hamburgueria
+- Bairro/cidade: Jardim Germânia, São Paulo - SP
+- O que vende ou faz: Hambúrgueres com bacon, cebola, queijo e molho branco (foto de cliente); cardápio e preços não encontrados
+- Horário: não encontrado
+- Nota no Google: 3,1 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (só foto de lanche, tons de pão dourado e bacon)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: não encontrado
+- Links de fotos: https://www.google.com/maps/place/LEMES+BURGER ; https://lh3.googleusercontent.com/grass-cs/AL4_8WjAFKh9aHZrsPl0J8U9Gj9Fsos6PoBKZHNGPABYTueSbZYpNV-fvRG3ZzdEI81ggPnw6cVq5VSqYZuzdjrM44PCpvGthi4WMiLGRUy906zsmwfw5t9MWOhl9R1MzFrEVDQetcs-M214w8Nx=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Av. Agostinho Rubin, 236 - Jardim Germania, São Paulo - SP, 05848-000. ATENÇÃO: o botão 'Pedir on-line' do Google leva ao Anota AI, ou seja, provavelmente já tem cardápio digital com pedido; o pitch perde força. Perfil do Google não reivindicado; sem Instagram encontrado.
+
+## id: la-villa-2-pizzaria-jardim-olinda
+- Nome: La Villa 2 pizzaria
+- Ramo: Pizzaria (delivery e balcão)
+- Bairro/cidade: Jardim Olinda, São Paulo - SP
+- O que vende ou faz: Pizzas artesanais salgadas e doces, todas com borda recheada (sabores vistos: mussarela, calabresa, chocolate com uva, chocolate com morango e confeito, chocolate branco); promoção 'Caixa Premiada: 1 vale pizza com Dolly'; preços não publicados
+- Horário: Parcial: quarta 18:00 a 00:00 (Google); demais dias não encontrado
+- Nota no Google: 2,3 (número de avaliações não aparece)
+- Cores dominantes: Preto (#0D0D0D) da fachada, vermelho (#E01E26) do letreiro, branco; verde-branco-vermelho da bandeira italiana no mascote
+- Logo/personagem/mascote: Mascote: pizzaiolo bigodudo de chapéu de chef e lenço vermelho, fazendo sinal de 'ok' e segurando pizza, num círculo com as cores da Itália; 'La Villa II' em vermelho e 'PIZZARIA' embaixo
+- Frases e palavras da loja: "Pizzas artesanais | Qualidade premium"; "Todas com bordas recheadas"; "Sabor irresistível!"; "Pizza de quê? Pizza sempre!"; "A melhor escolha, em qualquer hora!"; "Bordas recheadas grátis"; "Assadas na hora, feitas com amor, entrega rápida"
+- Estilo da loja: Fachada preta com letreiro vermelho iluminado, pilares com faixas vermelhas e verdes, calçada de pedra portuguesa; posts com artes escuras e douradas
+- Links de fotos: https://www.google.com/maps/place/La+Villa+2+pizzaria ; https://lh3.googleusercontent.com/grass-cs/AL4_8WhxHdJ28Y-17K1E3i_yjs-Ko1eR1tSZTQqJWB1HFPEpg7i7cRBg3s3P6_7RAmPufH5QL4fMfgfLRJqWUDCuCJklq6XKNe2Lu9tUdbkrsbjLoV3L8AU-exrgN3fZKKSLNWmhixeWT9ZkSHjU=w1200-h1200-k-no ; https://www.instagram.com/lavilla2_pizzaria/
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Carualina, 31 - Jardim Olinda, São Paulo - SP, 05765-200. Instagram @lavilla2_pizzaria (~1.200 seguidores), pedido pelo WhatsApp. As caixas mostram iFood, 99Food e Keeta; Google tem pedido online via Keeta. Não achei cardápio digital próprio.
+
+## id: gastro-burger-vila-prel
+- Nome: Gastro Burger
+- Ramo: Hamburgueria
+- Bairro/cidade: Vila Prel, São Paulo - SP
+- O que vende ou faz: Hambúrguer com cheddar, bacon, alface e maionese, servido com batata frita (foto do Maps); cardápio e preços não encontrados
+- Horário: não encontrado
+- Nota no Google: 2,7 (número de avaliações não aparece)
+- Cores dominantes: Tons escuros (preto/marrom) com branco; embalagem de batata branca estilo tijolinho com vermelho (#C8102E)
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: Embalagem da batata: "Tanto sabor que nem deu para aguentar"; "Não espere, agarre o seu!" (pode ser embalagem genérica)
+- Estilo da loja: Hamburgueria artesanal, pão brioche brilhante, fotos com fundo escuro
+- Links de fotos: https://www.google.com/maps/place/Gastro+Burger ; https://lh3.googleusercontent.com/grass-cs/AL4_8WjsGGpgaL581dIuQ64dkqhTEGmz2zgAPRuoT37Bb64vmcAD1fy1F8MOW4-IBdqmBer_yq29-hN7Sv45oWdfpr0bgSxYrsxyce3GZIEVqMkSrnCVuYZCPWmY7MHQ_0qqdZCO3dA=w1200-h1200-k-no ; https://linklist.bio/gastroburgersp
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Estr. de Itapecerica, 850 - Vila Prel, São Paulo - SP, 05835-002. Site no Google é linklist.bio/gastroburgersp (bloqueado para leitura); Instagram não encontrado.
+
+## id: pizza-trem-campo-limpo
+- Nome: Pizza trem
+- Ramo: Pizzaria
+- Bairro/cidade: Campo Limpo, São Paulo - SP
+- O que vende ou faz: Pizza retangular grande com sabores divididos (vistos na foto: camarão, marguerita com manjericão, calabresa/presunto com cebola e ovo, e um sabor com catupiry); preços não encontrados
+- Horário: Google mostra 'Atendimento 24 horas' (provável erro de cadastro); horário real não encontrado
+- Nota no Google: 2,3 (número de avaliações não aparece)
+- Cores dominantes: Caixa colorida com blocos amarelo (#FFD500), rosa/lilás (#D9A6E8), vermelho (#E63B2E), azul (#2B4BD8) e verde (#1E7A3C), detalhe preto
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: Na caixa (provavelmente genérica): "Feita com amor"; "Deliciosa"; "Espetacular"; "Você não é pizza ♥"
+- Estilo da loja: Pizzaria de delivery, pizza longa estilo 'trem' (formato retangular)
+- Links de fotos: https://www.google.com/maps/place/Pizza+trem ; https://lh3.googleusercontent.com/grass-cs/AL4_8Wjd20n2DuZ75xb434k0lOnSWfTUi5w38Km87Xc-fcSLpjMDwEDv-demteNLRJEuaqrSzj_mFfrbLNWirOwVz9a5lixp5UO4drsVmpCI9KyYXKjE9cm1cn2I0_iIzfhzwcUydVE=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Av. Anacé, 780 - Campo Limpo, São Paulo - SP, 05755-090. Sem Instagram confirmado (@pizzatrem é de outro negócio, sem posts). O formato de pizza retangular combina com o nome: vale usar no visual.
+
+## id: golden-burger-jardim-eledy
+- Nome: Golden burger
+- Ramo: Hamburgueria (noturna)
+- Bairro/cidade: Jardim Eledy, São Paulo - SP
+- O que vende ou faz: Hambúrguer com bacon e cebola caramelizada (foto do Maps); cardápio e preços não encontrados
+- Horário: Parcial: quarta 22:30 a 05:00 (Google); demais dias não encontrado
+- Nota no Google: 2,3 (número de avaliações não aparece)
+- Cores dominantes: Tons de tijolo (marrom/terracota) e dourado do pão; nada de marca confirmado
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Hamburgueria de madrugada; visual próprio não encontrado
+- Links de fotos: https://www.google.com/maps/place/Golden+burger ; https://lh3.googleusercontent.com/grass-cs/AL4_8Wid-kllRFXwz9NdsxmCrWC9J40VfyAC988dL-JFm6wwcSA7z2jI3Tf5xchuMkCW2TzQTfD9PHEGVI73QUpFKoqZHexYILuO2SYyDlzaF5H3PAa8yVRvXjRCj6BwRV3O7OAGc-bm=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Francesco Martini - Jardim Eledy, São Paulo - SP, 05856-060. Endereço sem número no Google. Sem Instagram encontrado. Funciona de madrugada: destacar 'aberto até tarde'.
+
+## id: amora-restaurante-jardim-germania
+- Nome: Amora Restaurante
+- Ramo: Restaurante / hamburgueria (delivery)
+- Bairro/cidade: Jardim Germânia, São Paulo - SP
+- O que vende ou faz: Hambúrgueres (smash com cheddar), saladas e bowls, caixas de lanche, pratos com arroz, frango à parmegiana, purê, batata frita e legumes, sobremesas no pote (bolo de pote com KitKat); preços não encontrados
+- Horário: Instagram: 10:00 às 02:00
+- Nota no Google: 2,0 (número de avaliações não aparece)
+- Cores dominantes: Vinho escuro (#5A1A33), rosa (#E8708F), verde-folha; fachada azul-petróleo (#1F7A8C) com faixa terracota
+- Logo/personagem/mascote: Círculo vinho com um 'a' rosa grande coberto por uma amora (frutinha) e folhinha verde
+- Frases e palavras da loja: "Comida para todos os momentos"; "Hambúrgueres • Saladas e bowls"; "Caixas de lanche"; "Peça pelo link abaixo"; "Dá água na boca, né?"
+- Estilo da loja: Delivery moderno, fotos de pratos em potes brancos sobre bancada inox
+- Links de fotos: https://www.google.com/maps/place/Amora+Restaurante ; https://lh3.googleusercontent.com/grass-cs/AL4_8WiNQtqNm-OkZiYUxeaLcHCVwleoD0llJVHgTkN4tZxpLS-3DROC-9AeFiROHCHvDhxxeujwaiD452pT-6PpIBEPh_aeAKGnaQV6Lte_DNyl4MrXxCIZXEa9tZSonY7MaA5xUiwTyf28upS2=w1200-h1200-k-no ; https://www.instagram.com/amora.restaurante_/
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: R. Barão Nicolino Barra, 189 - Jardim Germania, São Paulo - SP, 05849-190. Instagram @amora.restaurante_ (287 seguidores), link beacons.ai na bio (bloqueado para leitura). ATENÇÃO: um post mostra o imóvel do nº 189 com placa 'VENDE-SE' — o restaurante pode ter mudado ou fechado; confirmar antes.
+
+## id: assuncao-burger-campo-limpo
+- Nome: Assunção Burger
+- Ramo: Hamburgueria (delivery)
+- Bairro/cidade: Campo Limpo, São Paulo - SP
+- O que vende ou faz: Hambúrgueres artesanais (com cheddar, bacon, cebola caramelizada, maionese verde), onion rings, nuggets, batata com cheddar e bacon, combos para festas/eventos; preços não encontrados
+- Horário: Instagram: quarta a domingo, 18h às 00h30 (Google hoje, quarta: 18:00 a 00:00)
+- Nota no Google: 1,4 (número de avaliações não aparece)
+- Cores dominantes: Cinza-escuro (#333333), laranja (#F28C28), branco
+- Logo/personagem/mascote: Círculo cinza-escuro com 'ASSUNÇÃO' em arco laranja, chapéu de chef branco com espátula e faca cruzadas, 'BURGER' em laranja embaixo
+- Frases e palavras da loja: "Bem-vindo ao paraíso dos hambúrgueres!"; "Venha saciar sua fome de sabor conosco!"; "Faça seu pedido!"
+- Estilo da loja: Hamburgueria artesanal de delivery, fotos de burgers em close e mesas cheias de combos
+- Links de fotos: https://www.google.com/maps/place/Assun%C3%A7%C3%A3o+Burger ; https://lh3.googleusercontent.com/grass-cs/AL4_8WhtI1QTxkKOrsk6Mo4pNTyYY0y11D-yl8sijB40DnSY9OTAwqKjVxqp1e5_DsSILTI-5yqya9L3Gb1vNE2VOenkzS3TsSz34zA-lP18H1OxDl_kqqGdv2pnExPWpXbAAeQyEVR7KywYEHla=w1200-h1200-k-no ; https://www.instagram.com/assuncaoburger/
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com carrinho, pedido chegando no WhatsApp e QR code pra mesa. Endereço: Av. Anacé, 556 - Campo Limpo, São Paulo - SP, 05755-090. Instagram @assuncaoburger (~1.560 seguidores), pedido por wa.link, destaques 'Eventos' e 'clientes'. Perfil do Google não reivindicado. Não achei cardápio digital.
+
+## id: restaurante-miruna-jardim-umarizal
+- Nome: Restaurante Miruna
+- Ramo: Restaurante brasileiro (delivery)
+- Bairro/cidade: Jardim Umarizal, São Paulo - SP
+- O que vende ou faz: Pratos feitos/marmitas (foto: arroz, feijão, calabresa acebolada, batata frita e salada); preços não encontrados
+- Horário: Parcial: fecha 21:00 no dia consultado (Google); demais horários não encontrados
+- Nota no Google: 4,5 (número de avaliações não aparece)
+- Cores dominantes: Branco e tons de comida caseira; marca não encontrada
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: Nome no Google: "Pedidos somente pelo iFood, pelo aplicativo Rappi, pelo aplicativo Justo"
+- Estilo da loja: Delivery de comida caseira, sem atendimento no local aparente
+- Links de fotos: https://www.google.com/maps/place/Restaurante+miruna+%28Pedidos+somente+pelo+Iffod,+pelo+aplicativo+Rappi,+pelo+aplicativo+Justo+%29 ; https://lh3.googleusercontent.com/grass-cs/AL4_8Wj7t2I-Yjf547kKr8RiIowCgcFEFjCg1XPvOJbQet4V-3X-en537_y1gq0BqWLEFmvdQSWe79CUsdrVrViQtvQngxWGpKaBpsFtPnaEwxbCJUpdRX1qGxKhJFrO0kKBqPCo1Ygi=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com o pedido chegando direto no WhatsApp, sem comissão por pedido. Endereço: R. Juacema - Jardim Umarizal, São Paulo - SP, 05756-400. Endereço sem número. Vende só por apps (iFood, Rappi, Justo); o 'Pedir on-line' do Google lista Goomer (goomer.app, cardápio digital) e Rappi — pode já ter cardápio digital. Foto do Maps parece de banco de imagens. Sem Instagram encontrado.
+
+## id: estacao-do-burger-jardim-mitsutani
+- Nome: Estação do burger
+- Ramo: Hamburgueria (madrugada/delivery)
+- Bairro/cidade: Jardim Mitsutani, São Paulo - SP
+- O que vende ou faz: Hambúrgueres, onion rings e batata frita com cheddar e bacon (servidos em barquinhas pretas com molho); preços não encontrados
+- Horário: Parcial: quarta 23:00 a 04:00 (Google); demais dias não encontrado
+- Nota no Google: 4,3 (número de avaliações não aparece)
+- Cores dominantes: Preto das barquinhas, laranja do cheddar (#F07F1A), madeira clara
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Lanches de madrugada, porções em barca sobre mesa de madeira
+- Links de fotos: https://www.google.com/maps/place/Esta%C3%A7%C3%A3o+do+burger ; https://lh3.googleusercontent.com/grass-cs/AL4_8WjZ1tGDG6Ulzd7LdY-lEPvUmruGUAyq2Xe12h22WliCknIo1pCc11Hsb52Fs-s_pF5eaBK0kfUo5XCO0u48zNr5UKR46Ep0bvWEREFhgEykBPerpUVrg951qmTH2wbTMYKGfYQ=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com o pedido chegando direto no WhatsApp, sem comissão por pedido. Endereço: R. Jorge Afonso, 14 - Jardim Mitsutani, São Paulo - SP, 05791-110. Já vende por 99Food (site no Google), Rappi e Keeta (pedido online do Google). Google marca 'empresa de empreendedoras' e 'acolhe a comunidade LGBTQ+'. Sem Instagram encontrado.
+
+## id: delicias-do-jean-marmitaria-jardim-umuarama
+- Nome: Delicias do Jean Marmitaria
+- Ramo: Marmitaria / restaurante de almoço
+- Bairro/cidade: Jardim Umuarama, São Paulo - SP
+- O que vende ou faz: Marmitas e almoço no local, frango assado na churrasqueira na calçada; preços não encontrados
+- Horário: Parcial: quarta 10:00 a 16:00 (Google); demais dias não encontrado
+- Nota no Google: 4,3 (número de avaliações não aparece)
+- Cores dominantes: Amarelo-creme (#F3DFA2) e marrom-vinho (#6B2A1A) do logo, verde-folha; toldo cinza, fachada de pedra bege, cadeiras amarelas e brancas
+- Logo/personagem/mascote: Placa redonda amarela com faixa marrom 'Delicias do Jean', ícones de garfo, faca e colher com folhinhas verdes
+- Frases e palavras da loja: "Delicias do Jean"
+- Estilo da loja: Restaurante simples de bairro, salão aberto com mesas de toalha escura e churrasqueira na entrada
+- Links de fotos: https://www.google.com/maps/place/Delicias+do+Jean+Marmitaria ; https://lh3.googleusercontent.com/grass-cs/AL4_8Why5BbtzITr6IkyWMf2VD-oKDEjfUAVcY2GA_S9I83Ch-wmHkrh0_A_E3IbEVRWWZXNIsAxmrHU5sqYmvSA5yf4OS8Odcfhu6CEIf_LwhojBtsU-s-onTY8sOSWHMGQAy4v_4oUTHkvAAEE=w1200-h1200-k-no
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com o pedido chegando direto no WhatsApp, sem comissão por pedido. Endereço: R. Monforte de Lemos, 1530 - Jardim Umuarama, São Paulo - SP, 05796-070. Já vende por iFood, 99Food (site no Google) e Keeta (adesivo na fachada); 'Pedir on-line' do Google também aponta WhatsApp. Google marca 'empresa de empreendedoras'. Sem Instagram confirmado.
+
+## id: barbearia-reis-parque-regina
+- Nome: Barbearia Reis
+- Ramo: Barbearia
+- Bairro/cidade: Parque Regina, São Paulo - SP
+- O que vende ou faz: Cortes masculinos (degradê, afro, disfarçado), barba; agendamento online e plano de assinatura no Cashbarber ('A mais nova barbearia por assinatura'); preços não encontrados
+- Horário: Instagram: terça a sábado, 10h às 19h (domingo e segunda fechado)
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: Preto (#111111) da fachada, letreiro creme/dourado (#E8D9B0), detalhes amarelo (#F2B705) no wind banner, vermelho/branco/azul do poste de barbeiro
+- Logo/personagem/mascote: 'Barbearia Reis' em letra cursiva clara sobre preto; no Instagram, logo branco redondo com o nome em cursiva preta e listras de poste de barbeiro
+- Frases e palavras da loja: "Há 9 anos entregando serviço de qualidade"; "Mais do que corte, um compromisso com a sua imagem"; "A mais nova barbearia por assinatura"
+- Estilo da loja: Barbearia moderna de fachada preta, porta de vidro, wind banner 'BARBEARIA' e poste de barbeiro
+- Links de fotos: https://www.google.com/maps/place/Barbeariareis_2018 ; https://lh3.googleusercontent.com/grass-cs/AL4_8WjB2JJKZeP9n8sGlrQsQBFqsBBkcg9gq9zqTk8CeR9sTcBovbWCft_QR3gHBuyvNIKupF3RHlW8Lb6t8tGWQrMO47CLDl7jqYAWXQ_-_TOkweuoasppfeHW9G-thZ3Z_wTKS8IyBR8eWqMa=w1200-h1200-k-no ; https://www.instagram.com/barbeariareis_2018/ ; https://cashbarber.com.br/BBARBEARIAREIS
+- Destaques: não encontrado (Maps sem login não mostra avaliações)
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site, com os serviços, os preços e o link de agendamento que vocês já usam. Endereço: Rua professor Leitão da cunha, Rotatoria, numero 86 - Parque Regina, São Paulo - SP, 05775-200. Instagram @barbeariareis_2018 (~1.800 seguidores), destaques 'Agende aqui', 'Localização', 'Cortes', 'Clientes'. Já agenda por Cashbarber (cashbarber.com.br/BBARBEARIAREIS) e Trinks: o site deve levar a esse link. Google marca 'acolhe a comunidade LGBTQ+'.
+
+## id: studio-butterfly-beauty-jardim-olinda
+- Nome: Studio Butterfly Beauty
+- Ramo: Nail designer (alongamento de unhas)
+- Bairro/cidade: Jardim Olinda, São Paulo - SP
+- O que vende ou faz: Alongamento Molde F1 R$ 130; Alongamento Fibra de Vidro no Molde F1 R$ 150; Alongamento Soft Gel R$ 130; Banho de Gel R$ 120; Banho de Fibra; Manutenção do Molde F1 R$ 110 a R$ 140; Manutenção Fibra R$ 120 (15-20 dias) / R$ 130 (20-30 dias); Remoção R$ 50; Remoção + Aplicação R$ 30 (preços do Booksy)
+- Horário: Booksy: horários marcados a partir das 07:00 até 21:20 (dia consultado); Google quarta 07:00 a 19:00
+- Nota no Google: 5,0 (número de avaliações não aparece)
+- Cores dominantes: não encontrado (sem foto no Maps); tema borboleta com branco 🤍 e brilho ✨ no Booksy
+- Logo/personagem/mascote: não encontrado (nome com borboleta; emojis 🦋✨ no Booksy)
+- Frases e palavras da loja: "Olá Borboletinha"; "No nosso espaço trabalhamos com os serviços de Alongamento de Unhas"; "Tabela de valores 💅🏾🦋"
+- Estilo da loja: Studio de unhas delicado, tema borboleta
+- Links de fotos: https://www.google.com/maps/place/Studio+Butterfly+Beauty ; https://booksy.com/pt-br/334962_studio-butterfly-beauty_manicure-nail-designer_1047773_sao-paulo
+- Destaques: No Booksy, 5,0 com 126 avaliações: "A melhor nail designer que existe!! Atenciosa, gentil e talentosa!", "Ela faz qualquer arte que pedimos", "como sempre ela arrasa", "cliente há quase 2 anos"
+- Seções: início, serviços/produtos, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: site, com os serviços, os preços e o link de agendamento que vocês já usam. Endereço: R. Catuira, 279 - Jardim Olinda, São Paulo - SP, 05766-330. Já agenda pelo Booksy (e 'Agendar on-line' no Google): o site deve levar ao link do Booksy. Booksy mostra outro endereço: Rua Canori 01, 'ao lado Mari lanches'. Comodidades: estacionamento, cartão de crédito, Wi-Fi. O @studiobutterflybeauty do Instagram é de Crateús-CE, NÃO usar. Google marca 'acolhe a comunidade LGBTQ+'.
+
+## id: burgue-samvic-parque-reboucas
+- Nome: Burgue Samvic
+- Ramo: Hamburgueria (delivery)
+- Bairro/cidade: Parque Rebouças, São Paulo - SP
+- O que vende ou faz: Hambúrguer duplo com cheddar, bacon e molho (foto do Maps); cardápio e preços não encontrados (iFood bloqueado para leitura)
+- Horário: Google mostra 'Atendimento 24 horas' (provável erro de cadastro); horário real não encontrado
+- Nota no Google: não encontrado (sem nota visível no Google Maps)
+- Cores dominantes: Tons de pão dourado, cheddar e prato branco; marca não encontrada
+- Logo/personagem/mascote: não encontrado
+- Frases e palavras da loja: não encontrado
+- Estilo da loja: Hamburgueria de delivery caseira
+- Links de fotos: https://www.google.com/maps/place/Burgue+Samvic ; https://lh3.googleusercontent.com/grass-cs/AL4_8WhNRlBlDsnfsjuRVvtKqcABnk6CpFk7P3eAj_ZnfvGlvPokPWSOAcVMpK6EpFSbBM7FuzJTMz5f7ri7lb6N8hc7WEDRlNytg0A0erky3LFYClVvA6s7DFdjK-9cio5iLKGqrGI=w1200-h1200-k-no
+- Destaques: não encontrado (sem nota visível)
+- Seções: início, cardápio, sobre, avaliações, localização, contato
+- Observações: A primeira mensagem pro cliente promete: cardápio online, com o pedido chegando direto no WhatsApp, sem comissão por pedido. Endereço: Rua Gil Simões da Costa, 49 - Parque Reboucas, São Paulo - SP, 05735-130. Já vende pelo iFood (site no Google aponta para a loja 'Burguer Samvic' no iFood): o pitch 'sem comissão' faz sentido. Sem Instagram encontrado.
